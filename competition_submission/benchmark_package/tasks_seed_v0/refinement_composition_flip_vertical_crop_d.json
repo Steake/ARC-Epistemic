@@ -1,0 +1,25 @@
+{
+  "task_id": "refinement_composition_flip_vertical_crop_d",
+  "train": [
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 4, 4, 4, 0], [0, 4, 4, 0, 0], [0, 0, 0, 0, 0]],
+      "output": [[4, 4, 0], [4, 4, 4]]
+    },
+    {
+      "input": [[0, 0, 0, 0, 0], [5, 5, 0, 0, 0], [5, 0, 0, 0, 5], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]],
+      "output": [[5, 0, 0, 0, 5], [5, 5, 0, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0, 0, 0], [7, 7, 0, 0, 0], [7, 0, 0, 0, 0], [7, 7, 0, 0, 0], [0, 0, 0, 0, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [[[7, 7], [7, 0], [7, 7]]],
+    "ranking_prefix": [],
+    "notes": "Refinement-composition seed item: crop_to_content followed by flip_vertical should beat either primitive in isolation.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

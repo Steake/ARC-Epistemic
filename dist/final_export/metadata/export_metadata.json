@@ -1,0 +1,9 @@
+{
+  "clean_working_tree_detectable": false,
+  "current_branch": "master",
+  "export_timestamp": "2026-03-19T06:26:20.759564+00:00",
+  "final_verdict_summary": "methodologically_inconclusive: benchmark fixtures, manifests, and thesis-facing report artifacts requested by the brief were not present in the repository snapshot used for this export",
+  "git_commit_hash": null,
+  "methodology_validity_status": "undeterminable_from_repo_contents",
+  "primary_benchmark_dataset": "blind_holdout_v5 (referenced in source; artifacts unavailable in current repo state)"
+}

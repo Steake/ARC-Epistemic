@@ -1,0 +1,27 @@
+{
+  "task_id": "refinement_composition_rotate_crop_a",
+  "train": [
+    {
+      "input": [[0, 0, 0, 0], [0, 1, 0, 0], [0, 1, 1, 0], [0, 0, 0, 0]],
+      "output": [[1, 1], [1, 0]]
+    },
+    {
+      "input": [[0, 0, 0, 0], [0, 0, 2, 0], [0, 2, 2, 0], [0, 0, 0, 0]],
+      "output": [[2, 0], [2, 2]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0, 0], [0, 3, 3, 0], [0, 0, 3, 0], [0, 0, 0, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[0, 3], [3, 3]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Pilot refinement-composition task: intended to reward rotate-plus-crop behavior rather than a single primitive.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

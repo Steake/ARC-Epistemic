@@ -1,0 +1,27 @@
+{
+  "task_id": "selector_divergence_translate_origin_coalition_c",
+  "train": [
+    {
+      "input": [[1, 1, 1], [1, 1, 1], [0, 0, 0]],
+      "output": [[1, 1, 1], [1, 1, 1], [0, 0, 0]]
+    },
+    {
+      "input": [[0, 0, 1], [0, 0, 1], [0, 0, 0]],
+      "output": [[1, 0, 0], [1, 0, 0], [0, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 1], [4, 0, 1], [0, 0, 4]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[1, 0, 0], [1, 0, 4], [4, 0, 0]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence task: a partly aligned training set leaves the single-best selector vulnerable, while the translate_to_origin coalition still points to the exact answer.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

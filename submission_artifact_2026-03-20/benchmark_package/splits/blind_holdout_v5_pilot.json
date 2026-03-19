@@ -1,0 +1,11 @@
+{
+  "split": "blind_holdout_v5_pilot",
+  "task_ids": [
+    "selector_divergence_rotate180_coalition_a",
+    "selector_divergence_crop_coalition_b",
+    "diversity_sensitive_crop_consensus_c",
+    "diversity_sensitive_translate_origin_consensus_a",
+    "refinement_composition_flip_horizontal_crop_a",
+    "refinement_composition_rotate270_crop_e"
+  ]
+}

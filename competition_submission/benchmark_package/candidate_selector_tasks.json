@@ -1,0 +1,5332 @@
+{
+  "attempts": 949,
+  "found": [
+    {
+      "task_id": "selector_search_00003",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "selector_search_00003",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                5,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                5,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                3
+              ]
+            ],
+            "output": [
+              [
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                3
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                4
+              ],
+              [
+                4
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "408abd25b58c802a",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.080156
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "b4306659f811508d",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.080156
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "b4306659f811508d",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.080156
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "b4306659f811508d",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.052983
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00005",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "selector_search_00005",
+        "train": [
+          {
+            "input": [
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                3,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                2,
+                1,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                2,
+                0,
+                3
+              ]
+            ],
+            "output": [
+              [
+                0,
+                2,
+                1,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                2,
+                0,
+                3
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2
+              ],
+              [
+                2
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "448bfd695abf340f",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.15138
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "2047a84e08894f8e",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.15138
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "2047a84e08894f8e",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.15138
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "2047a84e08894f8e",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.178892
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00006",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "selector_search_00006",
+        "train": [
+          {
+            "input": [
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                1,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                1,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                2
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "bc4948ddd2faf56f",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.150386
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "3c632c0b1b302651",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.150386
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "3c632c0b1b302651",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.150386
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "3c632c0b1b302651",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.177759
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00015",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "selector_search_00015",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                2,
+                3
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                5
+              ],
+              [
+                5
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "e0d6410fe8d28abf",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.100377
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "c096a4fb2d989454",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.100377
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "c096a4fb2d989454",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.100377
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "c096a4fb2d989454",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.055745
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00016",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "selector_search_00016",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                4
+              ]
+            ],
+            "output": [
+              [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            ],
+            "output": [
+              [
+                0,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                1
+              ],
+              [
+                1
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "f5c03740b8cf00be",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.102722
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.102722
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.102722
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.153682
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00020",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "selector_search_00020",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3
+              ]
+            ],
+            "output": [
+              [
+                0,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                4,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                2
+              ],
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                2
+              ],
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2
+              ],
+              [
+                2
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "2445d44f811338bc",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.136213
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "2047a84e08894f8e",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.136213
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "2047a84e08894f8e",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.136213
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "2047a84e08894f8e",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.054019
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00023",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "selector_search_00023",
+        "train": [
+          {
+            "input": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                5
+              ]
+            ],
+            "output": [
+              [
+                5,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                5
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                5,
+                0,
+                0,
+                4
+              ]
+            ],
+            "output": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                5,
+                0,
+                0,
+                4
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                5
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "3aef5f1728b03d08",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.151001
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "acdb2f86a40aaf73",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.151001
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "acdb2f86a40aaf73",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.151001
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "3aef5f1728b03d08",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.02849
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00024",
+      "latent_family": "largest_object",
+      "payload": {
+        "task_id": "selector_search_00024",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: largest_object matches identity on mono-object training, multi-object test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "2ff5b020d3fa293e",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "d2616091de1166d9",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "2ff5b020d3fa293e",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "de15abfc3ba90f42",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.028571
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00025",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "selector_search_00025",
+        "train": [
+          {
+            "input": [
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                2,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                2,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                3,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                3,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                5
+              ],
+              [
+                5
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "946eaf88b33a62b0",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.136078
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "c096a4fb2d989454",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.136078
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "c096a4fb2d989454",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.136078
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "c096a4fb2d989454",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.053388
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00034",
+      "latent_family": "largest_object",
+      "payload": {
+        "task_id": "selector_search_00034",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: largest_object matches identity on mono-object training, multi-object test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "027b3de5082a5766",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "25a6874b4b5bd8ce",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "027b3de5082a5766",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "aadfbb45628075da",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.028571
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00093",
+      "latent_family": "largest_object",
+      "payload": {
+        "task_id": "selector_search_00093",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                4,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: largest_object matches identity on mono-object training, multi-object test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "0d627f8d7c8f4163",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "5db2e68ac3ddc2da",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "0d627f8d7c8f4163",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "e138e5d9bb6d38c3",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.028571
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00102",
+      "latent_family": "largest_object",
+      "payload": {
+        "task_id": "selector_search_00102",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: largest_object matches identity on mono-object training, multi-object test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "4287d526d2b65c63",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "d2616091de1166d9",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "4287d526d2b65c63",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "d11b165dcfa9b4c7",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.028571
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00109",
+      "latent_family": "flip_horizontal",
+      "payload": {
+        "task_id": "selector_search_00109",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                3
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                1,
+                3
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                3
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: flip_horizontal matches identity on symmetric training, asymmetric test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "8e54b3bb2f1c1799",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.023892
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "faaf84a452f4121f",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.023892
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "8e54b3bb2f1c1799",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "8e54b3bb2f1c1799",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.008174
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00110",
+      "latent_family": "largest_object",
+      "payload": {
+        "task_id": "selector_search_00110",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: largest_object matches identity on mono-object training, multi-object test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "d057d99fae554558",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "d2616091de1166d9",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "d057d99fae554558",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "314cb8ae9e907702",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.028571
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00119",
+      "latent_family": "largest_object",
+      "payload": {
+        "task_id": "selector_search_00119",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                3,
+                3
+              ],
+              [
+                3,
+                3
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: largest_object matches identity on mono-object training, multi-object test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "90f55ae44787269b",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "d2616091de1166d9",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "90f55ae44787269b",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "db02073cb0732744",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.028571
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00128",
+      "latent_family": "largest_object",
+      "payload": {
+        "task_id": "selector_search_00128",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: largest_object matches identity on mono-object training, multi-object test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "254993f2dbeec822",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "398dd744f9c65abd",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "254993f2dbeec822",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "c5dbdb74ffbc3d44",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.028571
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00147",
+      "latent_family": "largest_object",
+      "payload": {
+        "task_id": "selector_search_00147",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                4,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: largest_object matches identity on mono-object training, multi-object test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "5d5d7c07ef80989c",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "25a6874b4b5bd8ce",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.021277
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "5d5d7c07ef80989c",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "38d6da9b937e1e25",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.028571
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00280",
+      "latent_family": "flip_vertical",
+      "payload": {
+        "task_id": "selector_search_00280",
+        "train": [
+          {
+            "input": [
+              [
+                3,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                4
+              ]
+            ],
+            "output": [
+              [
+                3,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                1,
+                1,
+                4
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                4
+              ]
+            ],
+            "output": [
+              [
+                0,
+                1,
+                1,
+                4
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                4
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                2,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                2,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: flip_vertical matches identity on symmetric training, asymmetric test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "166981e2bb1a8656",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.01278
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "15a6e954abf0cc42",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.01278
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "15a6e954abf0cc42",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.045812
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "166981e2bb1a8656",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00462",
+      "latent_family": "flip_vertical",
+      "payload": {
+        "task_id": "selector_search_00462",
+        "train": [
+          {
+            "input": [
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                3,
+                2
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                2
+              ]
+            ],
+            "output": [
+              [
+                0,
+                3,
+                2
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                2
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: flip_vertical matches identity on symmetric training, asymmetric test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "d39f04fb1117d03b",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.014712
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "60a85e5461fb8424",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.014712
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "d39f04fb1117d03b",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "d39f04fb1117d03b",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00582",
+      "latent_family": "flip_horizontal",
+      "payload": {
+        "task_id": "selector_search_00582",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                4,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                4,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: flip_horizontal matches identity on symmetric training, asymmetric test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "04423ee40f1869b0",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.030826
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "769ca884f198f96c",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.030826
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "04423ee40f1869b0",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "04423ee40f1869b0",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.005749
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00722",
+      "latent_family": "flip_horizontal",
+      "payload": {
+        "task_id": "selector_search_00722",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                4,
+                0
+              ],
+              [
+                3,
+                2,
+                3
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                4,
+                0
+              ],
+              [
+                3,
+                2,
+                3
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                1,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: flip_horizontal matches identity on symmetric training, asymmetric test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "d34445559980d1cc",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.016205
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "eca13d63c0a3df83",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.016205
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "eca13d63c0a3df83",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.016205
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "eca13d63c0a3df83",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.030903
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00749",
+      "latent_family": "flip_horizontal",
+      "payload": {
+        "task_id": "selector_search_00749",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                2
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                2
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: flip_horizontal matches identity on symmetric training, asymmetric test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "89acd01d0cd7b7ae",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.047254
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "d8038b63f355973e",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.047254
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "d8038b63f355973e",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.047254
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "89acd01d0cd7b7ae",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.032601
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00818",
+      "latent_family": "flip_horizontal",
+      "payload": {
+        "task_id": "selector_search_00818",
+        "train": [
+          {
+            "input": [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0,
+                4
+              ]
+            ],
+            "output": [
+              [
+                1,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: flip_horizontal matches identity on symmetric training, asymmetric test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "cc77724bcf3f0084",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.017353
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "d095b8b465a592ef",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.017353
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "25578a030b703bd2",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "d095b8b465a592ef",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.002906
+        }
+      }
+    },
+    {
+      "task_id": "selector_search_00949",
+      "latent_family": "flip_vertical",
+      "payload": {
+        "task_id": "selector_search_00949",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Selector-divergence coalition: flip_vertical matches identity on symmetric training, asymmetric test breaks degeneracy.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "3e73f723923e9101",
+          "selector_differs_from_m0": false,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.035901
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "5baf75ec47045cab",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.035901
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "5baf75ec47045cab",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.035901
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "5baf75ec47045cab",
+          "selector_differs_from_m0": true,
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.08966
+        }
+      }
+    }
+  ]
+}

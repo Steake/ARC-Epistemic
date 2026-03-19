@@ -1,0 +1,20 @@
+{
+  "conviction_level": "high",
+  "diversity_changed_answer": 22,
+  "efficiency_gain": "inconclusive",
+  "falsified": [
+    "diversity-aware selection is not a generally safe replacement for refinement-composition tasks on this benchmark"
+  ],
+  "generated_at_utc": "2026-03-19T12:14:25.544798+00:00",
+  "output_selection_changed_answer": 24,
+  "proven_strongly": [
+    "diversity-aware coalition support has an independent causal effect on diversity_sensitive tasks"
+  ],
+  "selector_divergence_exercised": true,
+  "status": "proven_strongly",
+  "suggestive": [
+    "margin-gated refinement savings are visible but not yet a decisive efficiency claim"
+  ],
+  "summary": "blind_holdout_v5 passed the mechanism-exercise gates. Uncertainty verdict: proven_strongly. Efficiency verdict: inconclusive.",
+  "uncertainty_causal_effect": "proven_strongly"
+}

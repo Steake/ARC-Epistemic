@@ -1,0 +1,3 @@
+branch=master
+commit=unavailable
+clean_working_tree=false

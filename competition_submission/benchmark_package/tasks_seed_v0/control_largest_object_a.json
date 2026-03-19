@@ -1,0 +1,27 @@
+{
+  "task_id": "control_largest_object_a",
+  "train": [
+    {
+      "input": [[1, 0, 0], [0, 2, 2], [0, 2, 2]],
+      "output": [[2, 2], [2, 2]]
+    },
+    {
+      "input": [[0, 3, 0], [4, 4, 4], [0, 0, 0]],
+      "output": [[4, 4, 4]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[5, 5, 0], [0, 0, 6], [0, 0, 6]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[5, 5]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Pilot control task: extract largest connected object.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

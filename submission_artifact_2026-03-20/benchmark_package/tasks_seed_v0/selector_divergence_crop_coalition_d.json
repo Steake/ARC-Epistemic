@@ -1,0 +1,27 @@
+{
+  "task_id": "selector_divergence_crop_coalition_d",
+  "train": [
+    {
+      "input": [[0, 2, 0, 0], [2, 2, 3, 3], [2, 2, 3, 3], [0, 0, 3, 3]],
+      "output": [[0, 2, 0, 0], [2, 2, 3, 3], [2, 2, 3, 3], [0, 0, 3, 3]]
+    },
+    {
+      "input": [[0, 0, 0, 3], [2, 2, 0, 3], [2, 2, 0, 0], [3, 3, 0, 0]],
+      "output": [[0, 0, 0, 3], [2, 2, 0, 3], [2, 2, 0, 0], [3, 3, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0, 0], [0, 0, 0, 4], [0, 0, 0, 4], [0, 0, 0, 4]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[4], [4], [4]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence task: crop_to_content isolates the right-edge bar, and the benchmark labels it as an output-level selection stressor rather than a diversity or refinement test.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "split": "regression",
+  "task_ids": [
+    "control_largest_object_a",
+    "control_tile_2x2_a",
+    "selector_divergence_rotate180_coalition_a",
+    "selector_divergence_translate_origin_coalition_c",
+    "selector_divergence_rotate90_coalition_a",
+    "diversity_sensitive_crop_consensus_b",
+    "diversity_sensitive_translate_origin_consensus_b",
+    "diversity_sensitive_crop_consensus_k",
+    "refinement_composition_flip_horizontal_crop_a",
+    "refinement_composition_rotate180_crop_c",
+    "refinement_composition_rotate180_crop_h"
+  ]
+}

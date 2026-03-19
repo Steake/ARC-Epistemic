@@ -1,0 +1,6773 @@
+{
+  "attempts": 1288,
+  "found": [
+    {
+      "task_id": "refinement_search_00001",
+      "latent_family": "rotate270_crop",
+      "payload": {
+        "task_id": "refinement_search_00001",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                5,
+                6
+              ],
+              [
+                1,
+                0,
+                6,
+                6
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                1
+              ]
+            ],
+            "output": [
+              [
+                2,
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                7,
+                7
+              ],
+              [
+                0,
+                5,
+                7,
+                7
+              ],
+              [
+                6,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate270 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "243629021f02f32a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.666667,
+          "output_entropy": 0.175661,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "243629021f02f32a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.666667,
+          "output_entropy": 0.175661,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "243629021f02f32a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.666667,
+          "output_entropy": 0.175661,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "243629021f02f32a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.666667,
+          "output_entropy": 0.216674,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 1.0,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.0,
+            "runner_up_output_mass": 0.0,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "243629021f02f32a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.666667,
+          "output_entropy": 0.175661,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00002",
+      "latent_family": "rotate90_crop",
+      "payload": {
+        "task_id": "refinement_search_00002",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                3
+              ],
+              [
+                0,
+                5,
+                5,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                8,
+                8,
+                8,
+                0
+              ],
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                8,
+                0,
+                0,
+                8
+              ],
+              [
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                8,
+                8,
+                8,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                3,
+                3,
+                0,
+                1
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate90 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "b7484d5136644c3e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.215154,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "b7484d5136644c3e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.215154,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "b7484d5136644c3e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.215154,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "b7484d5136644c3e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.254591,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 1.0,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.0,
+            "runner_up_output_mass": 0.0,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "b7484d5136644c3e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.215154,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00003",
+      "latent_family": "rotate270_crop",
+      "payload": {
+        "task_id": "refinement_search_00003",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                8,
+                0,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                4,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                4,
+                0
+              ],
+              [
+                4,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                6
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                5
+              ],
+              [
+                6,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                9,
+                7,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                9,
+                0,
+                2
+              ],
+              [
+                9,
+                7,
+                9,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate270 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "01d844cf118f7db4",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.193147,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "01d844cf118f7db4",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.193147,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "01d844cf118f7db4",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.193147,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "01d844cf118f7db4",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.238242,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 1.0,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.0,
+            "runner_up_output_mass": 0.0,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "01d844cf118f7db4",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.607143,
+          "output_entropy": 0.193147,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00006",
+      "latent_family": "flip_vertical_crop",
+      "payload": {
+        "task_id": "refinement_search_00006",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                9,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                9,
+                1
+              ],
+              [
+                0,
+                9
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                8
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                7,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                7,
+                7
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_vertical followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "532cb6863717e190",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.201923,
+          "output_entropy": 0.448883,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "532cb6863717e190",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.201923,
+          "output_entropy": 0.448883,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "532cb6863717e190",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.201923,
+          "output_entropy": 0.448883,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "532cb6863717e190",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.14433,
+          "output_entropy": 0.678653,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_contested",
+            "contested": false,
+            "output_uncertainty": 0.0,
+            "output_entropy": -0.0,
+            "output_margin": 1.0,
+            "selected_outputs": 1,
+            "selected_hypotheses": 1,
+            "top_output_mass": 0.35,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 6
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "532cb6863717e190",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.201923,
+          "output_entropy": 0.448883,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00007",
+      "latent_family": "rotate180_crop",
+      "payload": {
+        "task_id": "refinement_search_00007",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                6
+              ],
+              [
+                8,
+                6
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                9
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate180 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "1ba1eb58fe92ec9b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.61243,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "4a835ba7669c28cd",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.61243,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "4a835ba7669c28cd",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.61243,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "2e3e17a191c68228",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.094293,
+          "output_entropy": 0.716011,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 0.63093,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.95,
+            "runner_up_output_mass": 0.95,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "1ba1eb58fe92ec9b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.61243,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00013",
+      "latent_family": "rotate270_crop",
+      "payload": {
+        "task_id": "refinement_search_00013",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                6,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                6,
+                6,
+                6
+              ],
+              [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                6,
+                6
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                3,
+                0
+              ],
+              [
+                0,
+                3,
+                8
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                8,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                8,
+                0
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                8,
+                8
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate270 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "39c78de95884e82a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.573427,
+          "output_entropy": 0.208571,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "39c78de95884e82a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.573427,
+          "output_entropy": 0.208571,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "39c78de95884e82a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.573427,
+          "output_entropy": 0.208571,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "39c78de95884e82a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.573427,
+          "output_entropy": 0.208571,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 1.0,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 3,
+            "top_output_mass": 0.0,
+            "runner_up_output_mass": 0.0,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 18
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "39c78de95884e82a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.573427,
+          "output_entropy": 0.208571,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00020",
+      "latent_family": "flip_horizontal_crop",
+      "payload": {
+        "task_id": "refinement_search_00020",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                9,
+                5,
+                0
+              ],
+              [
+                0,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                1,
+                1
+              ]
+            ],
+            "output": [
+              [
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                5,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                9,
+                5,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                7
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_horizontal followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "76a51ea1fcd73b1e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.057416,
+          "output_entropy": 0.449436,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "76a51ea1fcd73b1e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.057416,
+          "output_entropy": 0.449436,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "e14578f6a503d483",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.449436,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "76a51ea1fcd73b1e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.20765,
+          "output_entropy": 0.575603,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_contested",
+            "contested": false,
+            "output_uncertainty": 0.0,
+            "output_entropy": -0.0,
+            "output_margin": 1.0,
+            "selected_outputs": 1,
+            "selected_hypotheses": 1,
+            "top_output_mass": 0.433333,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 6
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "76a51ea1fcd73b1e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.057416,
+          "output_entropy": 0.449436,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00022",
+      "latent_family": "flip_vertical_crop",
+      "payload": {
+        "task_id": "refinement_search_00022",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                5,
+                3,
+                0
+              ]
+            ],
+            "output": [
+              [
+                3,
+                5,
+                3
+              ],
+              [
+                3,
+                3,
+                0
+              ],
+              [
+                3,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                8
+              ],
+              [
+                5,
+                5,
+                0
+              ],
+              [
+                5,
+                5,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                2,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_vertical followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "1b1ddeb0fb013e4f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.06993,
+          "output_entropy": 0.62171,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "1b1ddeb0fb013e4f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.06993,
+          "output_entropy": 0.62171,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "3fa3187cf3fec655",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.62171,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "1b1ddeb0fb013e4f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.164975,
+          "output_entropy": 0.792702,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_contested",
+            "contested": false,
+            "output_uncertainty": 0.0,
+            "output_entropy": -0.0,
+            "output_margin": 1.0,
+            "selected_outputs": 1,
+            "selected_hypotheses": 1,
+            "top_output_mass": 0.388889,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 6
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "1b1ddeb0fb013e4f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.06993,
+          "output_entropy": 0.62171,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00025",
+      "latent_family": "rotate90_crop",
+      "payload": {
+        "task_id": "refinement_search_00025",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                0
+              ],
+              [
+                9,
+                9
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                7,
+                7,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                7,
+                7,
+                7
+              ],
+              [
+                7,
+                7,
+                0
+              ],
+              [
+                7,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                5,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate90 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "c4e329b8ce3cc7d0",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.046554,
+          "output_entropy": 0.799951,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "c4e329b8ce3cc7d0",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.046554,
+          "output_entropy": 0.799951,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "8e65c45ef609e8ee",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.799951,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "c4e329b8ce3cc7d0",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.100987,
+          "output_entropy": 0.906307,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 0.737226,
+            "output_entropy": 0.620477,
+            "output_margin": 0.151261,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.380556,
+            "runner_up_output_mass": 0.280556,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "c4e329b8ce3cc7d0",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.046554,
+          "output_entropy": 0.799951,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00027",
+      "latent_family": "flip_horizontal_crop",
+      "payload": {
+        "task_id": "refinement_search_00027",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                4,
+                4,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                4,
+                4,
+                3
+              ],
+              [
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                8,
+                8,
+                8,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                8,
+                8
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                3,
+                0
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_horizontal followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f80d86aa3ab7a76",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.161486,
+          "output_entropy": 0.58569,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f80d86aa3ab7a76",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.161486,
+          "output_entropy": 0.58569,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f80d86aa3ab7a76",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.161486,
+          "output_entropy": 0.58569,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f80d86aa3ab7a76",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.373331,
+          "output_entropy": 0.55719,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 0.58072,
+            "output_entropy": 0.316212,
+            "output_margin": 0.265246,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.4305,
+            "runner_up_output_mass": 0.25,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f80d86aa3ab7a76",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.161486,
+          "output_entropy": 0.58569,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 36
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00029",
+      "latent_family": "rotate270_crop",
+      "payload": {
+        "task_id": "refinement_search_00029",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                8,
+                8,
+                8
+              ],
+              [
+                0,
+                0,
+                1,
+                8,
+                8
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                9,
+                9,
+                0,
+                4,
+                0
+              ],
+              [
+                9,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                9,
+                9
+              ],
+              [
+                9,
+                8,
+                9
+              ],
+              [
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                7
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate270 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "7dd4cdd052b0173b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.636364,
+          "output_entropy": 0.228013,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "7dd4cdd052b0173b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.636364,
+          "output_entropy": 0.228013,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "7dd4cdd052b0173b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.636364,
+          "output_entropy": 0.228013,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "7dd4cdd052b0173b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.636364,
+          "output_entropy": 0.228013,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 1.0,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 3,
+            "top_output_mass": 0.0,
+            "runner_up_output_mass": 0.0,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 18
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate270",
+          "selected_output_fingerprint": "7dd4cdd052b0173b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.636364,
+          "output_entropy": 0.228013,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00037",
+      "latent_family": "rotate90_crop",
+      "payload": {
+        "task_id": "refinement_search_00037",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                8,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                8,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                9
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0
+              ],
+              [
+                5,
+                5,
+                3
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                5,
+                5,
+                0,
+                0
+              ],
+              [
+                9,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                5
+              ],
+              [
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate90 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "90c16f36955b0651",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.626506,
+          "output_entropy": 0.166578,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "90c16f36955b0651",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.626506,
+          "output_entropy": 0.166578,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "90c16f36955b0651",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.626506,
+          "output_entropy": 0.166578,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "90c16f36955b0651",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.626506,
+          "output_entropy": 0.187712,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 1.0,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.0,
+            "runner_up_output_mass": 0.0,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "90c16f36955b0651",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.626506,
+          "output_entropy": 0.166578,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00039",
+      "latent_family": "rotate180_crop",
+      "payload": {
+        "task_id": "refinement_search_00039",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                0
+              ],
+              [
+                2,
+                0,
+                5,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0,
+                2
+              ],
+              [
+                5,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                5
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate180 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "75c45934a918bc79",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.167763,
+          "output_entropy": 0.639515,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "8c658ad011784be0",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.167763,
+          "output_entropy": 0.639515,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "8c658ad011784be0",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.167763,
+          "output_entropy": 0.639515,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "8c658ad011784be0",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.052434,
+          "output_entropy": 0.776433,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 0.310811,
+            "output_entropy": 0.498565,
+            "output_margin": 0.525773,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.925,
+            "runner_up_output_mass": 0.2875,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "75c45934a918bc79",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.167763,
+          "output_entropy": 0.639515,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00040",
+      "latent_family": "rotate90_crop",
+      "payload": {
+        "task_id": "refinement_search_00040",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                4,
+                2
+              ],
+              [
+                3,
+                4,
+                4,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                4
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                9,
+                9,
+                9
+              ],
+              [
+                0,
+                9,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate90 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "40966c6829be23a2",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.504587,
+          "output_entropy": 0.361317,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "40966c6829be23a2",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.504587,
+          "output_entropy": 0.361317,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "40966c6829be23a2",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.559633,
+          "output_entropy": 0.361317,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "40966c6829be23a2",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.559633,
+          "output_entropy": 0.361317,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 1.0,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 3,
+            "top_output_mass": 0.0,
+            "runner_up_output_mass": 0.0,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 18
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate90",
+          "selected_output_fingerprint": "40966c6829be23a2",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.504587,
+          "output_entropy": 0.361317,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00042",
+      "latent_family": "flip_horizontal_crop",
+      "payload": {
+        "task_id": "refinement_search_00042",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                6,
+                6,
+                7,
+                0
+              ],
+              [
+                6,
+                3,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                7,
+                6,
+                6,
+                0
+              ],
+              [
+                0,
+                6,
+                3,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                5
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                9,
+                3
+              ],
+              [
+                9,
+                9
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                8,
+                8,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                8,
+                8,
+                0
+              ],
+              [
+                8,
+                0,
+                9
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_horizontal followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "67b10ed46caca6fc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.071053,
+          "output_entropy": 0.503641,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "67b10ed46caca6fc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.071053,
+          "output_entropy": 0.503641,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "58682c8d557a21e6",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.503641,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "67b10ed46caca6fc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.20059,
+          "output_entropy": 0.679393,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_contested",
+            "contested": false,
+            "output_uncertainty": 0.0,
+            "output_entropy": -0.0,
+            "output_margin": 1.0,
+            "selected_outputs": 1,
+            "selected_hypotheses": 1,
+            "top_output_mass": 0.41,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 6
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "67b10ed46caca6fc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.071053,
+          "output_entropy": 0.503641,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00043",
+      "latent_family": "rotate180_crop",
+      "payload": {
+        "task_id": "refinement_search_00043",
+        "train": [
+          {
+            "input": [
+              [
+                9,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                9,
+                9
+              ],
+              [
+                9,
+                9
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                8,
+                0
+              ],
+              [
+                3,
+                0,
+                8,
+                8,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                8,
+                8,
+                0,
+                3
+              ],
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                8,
+                8
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate180 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "a7587e342421ecaf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.74025,
+          "output_entropy": 0.185699,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "a7587e342421ecaf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.74025,
+          "output_entropy": 0.185699,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "a7587e342421ecaf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.74025,
+          "output_entropy": 0.185699,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "a7587e342421ecaf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.709688,
+          "output_entropy": 0.377034,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_contested",
+            "contested": false,
+            "output_uncertainty": 0.0,
+            "output_entropy": -0.0,
+            "output_margin": 1.0,
+            "selected_outputs": 1,
+            "selected_hypotheses": 2,
+            "top_output_mass": 1.2075,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "a7587e342421ecaf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.74025,
+          "output_entropy": 0.185699,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00054",
+      "latent_family": "flip_horizontal_crop",
+      "payload": {
+        "task_id": "refinement_search_00054",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                3,
+                0
+              ],
+              [
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                2
+              ],
+              [
+                0,
+                2,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                6
+              ],
+              [
+                6,
+                6
+              ],
+              [
+                2,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                7,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                8,
+                0
+              ],
+              [
+                5,
+                8
+              ],
+              [
+                8,
+                0
+              ],
+              [
+                0,
+                7
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_horizontal followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f7c6f3b53d0c229",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.056338,
+          "output_entropy": 0.470463,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f7c6f3b53d0c229",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.056338,
+          "output_entropy": 0.470463,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "68a374399dfe7ddc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.470463,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f7c6f3b53d0c229",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.203209,
+          "output_entropy": 0.585437,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_contested",
+            "contested": false,
+            "output_uncertainty": 0.0,
+            "output_entropy": -0.0,
+            "output_margin": 1.0,
+            "selected_outputs": 1,
+            "selected_hypotheses": 1,
+            "top_output_mass": 0.433333,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 6
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_horizontal",
+          "selected_output_fingerprint": "8f7c6f3b53d0c229",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.056338,
+          "output_entropy": 0.470463,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00060",
+      "latent_family": "rotate180_crop",
+      "payload": {
+        "task_id": "refinement_search_00060",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                8,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                0
+              ],
+              [
+                1,
+                8
+              ],
+              [
+                1,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                4,
+                0
+              ],
+              [
+                5,
+                5,
+                5
+              ],
+              [
+                0,
+                5,
+                5
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                7,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                7,
+                7,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                7,
+                7
+              ],
+              [
+                0,
+                7
+              ],
+              [
+                4,
+                7
+              ],
+              [
+                6,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate180 followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "6a80e4b3d9dbd7cf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.128713,
+          "output_entropy": 0.425616,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "6a80e4b3d9dbd7cf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.128713,
+          "output_entropy": 0.425616,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "a6f02598d386ae85",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.425616,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "6a80e4b3d9dbd7cf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.261993,
+          "output_entropy": 0.588558,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_contested",
+            "contested": false,
+            "output_uncertainty": 0.0,
+            "output_entropy": -0.0,
+            "output_margin": 1.0,
+            "selected_outputs": 1,
+            "selected_hypotheses": 1,
+            "top_output_mass": 0.355556,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 6
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> rotate180",
+          "selected_output_fingerprint": "6a80e4b3d9dbd7cf",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.128713,
+          "output_entropy": 0.425616,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00107",
+      "latent_family": "flip_vertical_crop",
+      "payload": {
+        "task_id": "refinement_search_00107",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                2,
+                3,
+                6,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                3,
+                6,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                3
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                8,
+                3
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                0,
+                8
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_vertical followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "fbd297da07d7b0dc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.407162,
+          "output_entropy": 0.439343,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "fbd297da07d7b0dc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.407162,
+          "output_entropy": 0.439343,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "fbd297da07d7b0dc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.407162,
+          "output_entropy": 0.439343,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "fbd297da07d7b0dc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.471832,
+          "output_entropy": 0.415222,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 0.676895,
+            "output_entropy": 0.306963,
+            "output_margin": 0.19268,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.369333,
+            "runner_up_output_mass": 0.25,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "fbd297da07d7b0dc",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.407162,
+          "output_entropy": 0.439343,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 36
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00145",
+      "latent_family": "flip_vertical_crop",
+      "payload": {
+        "task_id": "refinement_search_00145",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                9,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                9,
+                9,
+                9
+              ]
+            ],
+            "output": [
+              [
+                0,
+                0,
+                9,
+                9,
+                9
+              ],
+              [
+                0,
+                1,
+                9,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                6,
+                9,
+                6
+              ],
+              [
+                0,
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                9,
+                6
+              ],
+              [
+                0,
+                6,
+                6,
+                6
+              ],
+              [
+                7,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8,
+                8
+              ],
+              [
+                0,
+                0,
+                8,
+                8,
+                0
+              ],
+              [
+                8,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                8,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                8,
+                8,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8,
+                8
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_vertical followed by crop_to_content.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "825733b55b31eed3",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.093411,
+          "output_entropy": 0.450489,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "825733b55b31eed3",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.093411,
+          "output_entropy": 0.450489,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "06294e5360840737",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.450489,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "825733b55b31eed3",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.23366,
+          "output_entropy": 0.587553,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_contested",
+            "contested": false,
+            "output_uncertainty": 0.0,
+            "output_entropy": -0.0,
+            "output_margin": 1.0,
+            "selected_outputs": 1,
+            "selected_hypotheses": 1,
+            "top_output_mass": 0.3925,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 6
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content -> flip_vertical",
+          "selected_output_fingerprint": "825733b55b31eed3",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.093411,
+          "output_entropy": 0.450489,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 18
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00173",
+      "latent_family": "rotate270_translate",
+      "payload": {
+        "task_id": "refinement_search_00173",
+        "train": [
+          {
+            "input": [
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                7,
+                4,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                9,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate270 followed by translate_to_origin.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal -> rotate90",
+          "selected_output_fingerprint": "9b71df8071c19eef",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.010703,
+          "output_entropy": 0.854873,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "1b8971fdb3d6734f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.010703,
+          "output_entropy": 0.854873,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "1b8971fdb3d6734f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.010703,
+          "output_entropy": 0.854873,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "rotate180",
+          "selected_output_fingerprint": "bda7243d3bce5751",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.86506,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 0.470085,
+            "output_entropy": 0.969698,
+            "output_margin": 0.158974,
+            "selected_outputs": 2,
+            "selected_hypotheses": 3,
+            "top_output_mass": 0.936,
+            "runner_up_output_mass": 0.44,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 18
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "flip_horizontal -> rotate90",
+          "selected_output_fingerprint": "9b71df8071c19eef",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.010703,
+          "output_entropy": 0.854873,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 36
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_00209",
+      "latent_family": "rotate270_translate",
+      "payload": {
+        "task_id": "refinement_search_00209",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                0,
+                6,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                6,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                0,
+                0,
+                0,
+                6
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate270 followed by translate_to_origin.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> rotate270",
+          "selected_output_fingerprint": "c5ab4bf3bd6d918a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.002467,
+          "output_entropy": 0.842208,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "rotate180",
+          "selected_output_fingerprint": "c9c3d22816f970a7",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.002467,
+          "output_entropy": 0.842208,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "rotate180",
+          "selected_output_fingerprint": "c9c3d22816f970a7",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.002467,
+          "output_entropy": 0.842208,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "identity",
+          "selected_output_fingerprint": "6660c2a020fef512",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.008343,
+          "output_entropy": 0.884643,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 1.0,
+            "output_entropy": 0.999799,
+            "output_margin": 0.0,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.436,
+            "runner_up_output_mass": 0.436,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> rotate270",
+          "selected_output_fingerprint": "c5ab4bf3bd6d918a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.002467,
+          "output_entropy": 0.842208,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 36
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_01091",
+      "latent_family": "rotate270_translate",
+      "payload": {
+        "task_id": "refinement_search_01091",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              [
+                0,
+                0,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                9,
+                9,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                9,
+                9,
+                9,
+                0,
+                0
+              ],
+              [
+                9,
+                0,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                9,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                9,
+                0,
+                0,
+                9,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: rotate270 followed by translate_to_origin.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> rotate270",
+          "selected_output_fingerprint": "035a96ebbf38cb1a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.004363,
+          "output_entropy": 0.796449,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> rotate270",
+          "selected_output_fingerprint": "035a96ebbf38cb1a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.004363,
+          "output_entropy": 0.796449,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> rotate270",
+          "selected_output_fingerprint": "035a96ebbf38cb1a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.004363,
+          "output_entropy": 0.796449,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> rotate270",
+          "selected_output_fingerprint": "035a96ebbf38cb1a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.007952,
+          "output_entropy": 0.85885,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 0.495455,
+            "output_entropy": 0.896994,
+            "output_margin": 0.145861,
+            "selected_outputs": 2,
+            "selected_hypotheses": 3,
+            "top_output_mass": 0.88,
+            "runner_up_output_mass": 0.436,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 18
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> rotate270",
+          "selected_output_fingerprint": "035a96ebbf38cb1a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.004363,
+          "output_entropy": 0.796449,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 36
+        }
+      }
+    },
+    {
+      "task_id": "refinement_search_01288",
+      "latent_family": "flip_vertical_translate",
+      "payload": {
+        "task_id": "refinement_search_01288",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                8,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                0,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                8,
+                4,
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                0
+              ],
+              [
+                0,
+                0,
+                7,
+                7,
+                7
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                7,
+                7,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Refinement-composition search candidate: flip_vertical followed by translate_to_origin.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> flip_vertical",
+          "selected_output_fingerprint": "0593324e4b660972",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.085259,
+          "output_entropy": 0.817636,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "e3b1055c6b284f45",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.085259,
+          "output_entropy": 0.817636,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M3": {
+          "correct": false,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "e3b1055c6b284f45",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.085259,
+          "output_entropy": 0.817636,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "not_applicable"
+          },
+          "refined_hypotheses": 0
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "e3b1055c6b284f45",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.07882,
+          "output_entropy": 0.865043,
+          "refinement_triggered": true,
+          "refinement_gate": {
+            "mode": "contested_outputs_only",
+            "contested": true,
+            "output_uncertainty": 0.472803,
+            "output_entropy": 0.971113,
+            "output_margin": 0.143019,
+            "selected_outputs": 2,
+            "selected_hypotheses": 2,
+            "top_output_mass": 0.956,
+            "runner_up_output_mass": 0.452,
+            "strategy": "diversity"
+          },
+          "refined_hypotheses": 12
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin -> flip_vertical",
+          "selected_output_fingerprint": "0593324e4b660972",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.085259,
+          "output_entropy": 0.817636,
+          "refinement_triggered": false,
+          "refinement_gate": {
+            "mode": "broad_refinement",
+            "contested": false
+          },
+          "refined_hypotheses": 36
+        }
+      }
+    }
+  ]
+}

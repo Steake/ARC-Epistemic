@@ -1,0 +1,30 @@
+{
+  "split": "blind_holdout_v6_balanced",
+  "task_ids": [
+    "control_color_map_a",
+    "control_translate_to_origin_a",
+    "control_identity_b",
+    "control_rotate180_b",
+    "control_identity_c",
+    "control_rotate90_c",
+    "selector_divergence_translate_origin_coalition_a",
+    "selector_divergence_translate_origin_coalition_b",
+    "selector_divergence_crop_coalition_d",
+    "selector_divergence_crop_coalition_e",
+    "selector_divergence_crop_coalition_b",
+    "selector_divergence_flip_v_coalition_a",
+    "selector_divergence_rotate180_coalition_b",
+    "diversity_sensitive_crop_consensus_e",
+    "diversity_sensitive_crop_consensus_f",
+    "diversity_sensitive_crop_consensus_g",
+    "diversity_sensitive_crop_consensus_h",
+    "diversity_sensitive_crop_consensus_i",
+    "diversity_sensitive_crop_consensus_k",
+    "refinement_composition_flip_horizontal_crop_b",
+    "refinement_composition_rotate270_crop_f",
+    "refinement_composition_rotate180_crop_g",
+    "refinement_composition_flip_vertical_crop_h",
+    "refinement_composition_rotate180_crop_h",
+    "refinement_composition_flip_horizontal_crop_c"
+  ]
+}

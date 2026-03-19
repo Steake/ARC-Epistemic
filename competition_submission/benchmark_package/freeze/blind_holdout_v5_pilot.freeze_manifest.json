@@ -1,0 +1,25 @@
+{
+  "family_counts": {
+    "control": 12,
+    "diversity_sensitive": 15,
+    "refinement_composition": 14,
+    "selector_divergence": 14
+  },
+  "generated_at_utc": "2026-03-19T12:14:16.831070+00:00",
+  "manifest_hash_sha256": "36c82b8ad2ff05fcfdeaf80d7e103f0ad2a3432b1db4d5ff602ffb44c54a9a39",
+  "source_paths": {
+    "manifest": "/Users/oli/Documents/Oli Works/arc_epistemic/competition_submission/benchmark_package/family_manifest.seed_v0.json",
+    "split": "/Users/oli/Documents/Oli Works/arc_epistemic/competition_submission/benchmark_package/splits/blind_holdout_v5_pilot.json"
+  },
+  "split": "blind_holdout_v5_pilot",
+  "split_hash_sha256": "39f6dd2eba4094f030b556fcf46c9d6ef2f2177440854201d063e367131b700f",
+  "task_count": 6,
+  "task_ids": [
+    "selector_divergence_rotate180_coalition_a",
+    "selector_divergence_crop_coalition_b",
+    "diversity_sensitive_crop_consensus_c",
+    "diversity_sensitive_translate_origin_consensus_a",
+    "refinement_composition_flip_horizontal_crop_a",
+    "refinement_composition_rotate270_crop_e"
+  ]
+}

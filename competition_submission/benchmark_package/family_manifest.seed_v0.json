@@ -1,0 +1,555 @@
+{
+  "benchmark": "arc_epistemic_seed_v0",
+  "entries": [
+    {
+      "task_id": "control_identity_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Pilot control identity task."
+    },
+    {
+      "task_id": "control_rotate90_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear symmetry transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Pilot control rotate90 task."
+    },
+    {
+      "task_id": "control_color_map_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear color remapping",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Reauthored control task; now an explicit no-ambiguity control item intended to keep selector disagreement at zero."
+    },
+    {
+      "task_id": "control_tile_2x2_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear repeat-factor inference",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Pilot control tiling task."
+    },
+    {
+      "task_id": "control_translate_to_origin_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear geometry transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Reauthored control task; now an explicit no-ambiguity control item intended to keep selector disagreement at zero."
+    },
+    {
+      "task_id": "control_largest_object_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear object extraction",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Pilot control largest-object task."
+    },
+    {
+      "task_id": "control_identity_b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear identity transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit identity mapping intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_rotate180_b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear symmetry transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit rotate180 mapping intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_tile_2x2_b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear repeat-factor inference",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit 2x2 tiling intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_largest_object_b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear object extraction",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; largest-object extraction intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_identity_c",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear identity transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit identity mapping intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_rotate90_c",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear symmetry transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit rotate90 mapping intended to stay selector-stable."
+    },
+    {
+      "task_id": "selector_divergence_symmetry_trap_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Pilot task; mechanism label is provisional and subject to empirical validation."
+    },
+    {
+      "task_id": "selector_divergence_rotate180_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the exact rule is rotate180, but multiple candidate outputs survive and only output-level aggregation recovers the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item; authored to elicit an M0-versus-M2 split without depending on diversity-aware reranking."
+    },
+    {
+      "task_id": "selector_divergence_translate_origin_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "translate_to_origin remains exact, but a flipped alternative survives strongly enough that output aggregation must arbitrate",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_translate_origin_coalition_b",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "translate_to_origin exactness competes with reflected outputs that survive the bounded hypothesis pool",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_translate_origin_coalition_c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "partial alignment in training leaves the single-best selector brittle while the translate_to_origin coalition stays correct",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "crop_to_content should be recovered by output-level coalition support rather than the top-ranked no-op hypothesis",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_b",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "crop_to_content should defeat the untrimmed canvas output once coalition support is aggregated",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "crop_to_content exactness is visible only after removing a zero border that keeps multiple output classes alive",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_d",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "crop_to_content must win a contested selector race against the full-canvas alternative",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_e",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "singleton-content cropping is exact but only the output coalition, not the single-best hypothesis, selects it",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_flip_h_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the latent rule is flip_horizontal, but horizontally symmetric training grids let identity also survive, so only output-mass aggregation resolves the coalition on the asymmetric test input",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Specification-first authored task covering flip_horizontal transform class. Anti-reverse-fit: grids designed before solver evaluation."
+    },
+    {
+      "task_id": "selector_divergence_flip_v_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the latent rule is flip_vertical, but vertically symmetric training grids let identity also survive, so only output-mass aggregation resolves the coalition on the asymmetric test input",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Specification-first authored task covering flip_vertical transform class. Anti-reverse-fit: grids designed before solver evaluation."
+    },
+    {
+      "task_id": "selector_divergence_rotate90_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the latent rule is rotate90, but rotate180-symmetric training grids let rotate270 also produce the same output on training, so rotate90 and rotate270 form competing coalitions that diverge on the asymmetric test",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Specification-first authored task covering rotate90 transform class. Anti-reverse-fit: grids designed before solver evaluation."
+    },
+    {
+      "task_id": "selector_divergence_rotate180_coalition_b",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the latent rule is rotate180, but single-row training inputs make flip_horizontal indistinguishable from rotate180, so only the multi-row test input breaks the tie via output-mass aggregation",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Specification-first authored task adding a second rotate180 variant with a distinct ambiguity source (flip_h confusion). Anti-reverse-fit: grids designed before solver evaluation."
+    },
+    {
+      "task_id": "diversity_sensitive_consensus_a",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Pilot task; mechanism label is provisional and subject to empirical validation."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_a",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content is correct, but mass-only output aggregation overweights largest_object until cross-family coalition diversity is considered",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item; authored so M3 corrects an M2 mistake without needing margin-gated refinement."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_b",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_c",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "a narrow crop-versus-object coalition race is resolved correctly only when output diversity is rewarded",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_d",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "symmetric-looking crop examples keep a misleading object-extraction output alive until diversity-aware coalition support breaks the tie",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_translate_origin_consensus_a",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "translate_to_origin is exact, but mass-only selection drifts toward a symmetry-aligned alternative until diversity-aware selection restores the centered coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_translate_origin_consensus_b",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "translate_to_origin survives only after diversity-aware output competition beats a brittle reflected alternative",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_e",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_f",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_g",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_h",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_i",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_j",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_k",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "translate_to_origin survives only after diversity-aware output competition beats a brittle reflected alternative",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_l",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate_crop_a",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Pilot task; intended as a composition stressor rather than a final benchmark item."
+    },
+    {
+      "task_id": "refinement_composition_flip_horizontal_crop_a",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-symmetry composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_rotate90_crop_b",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate90 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_c",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_flip_vertical_crop_d",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-flip_vertical composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_rotate270_crop_e",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate270 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_flip_horizontal_crop_b",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-flip_horizontal composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate270_crop_f",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate270 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_g",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_flip_vertical_crop_h",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-flip_vertical composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_flip_horizontal_crop_c",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-flip_horizontal composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_h",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_i",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_j",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    }
+  ]
+}

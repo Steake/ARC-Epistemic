@@ -1,0 +1,27 @@
+{
+  "task_id": "selector_divergence_translate_origin_coalition_a",
+  "train": [
+    {
+      "input": [[0, 0, 0], [0, 0, 0], [1, 1, 0]],
+      "output": [[1, 1, 0], [0, 0, 0], [0, 0, 0]]
+    },
+    {
+      "input": [[4, 4, 0], [4, 4, 0], [4, 4, 0]],
+      "output": [[4, 4, 0], [4, 4, 0], [4, 4, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[2, 0, 2], [2, 0, 2], [0, 2, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[2, 0, 2], [2, 0, 2], [0, 2, 0]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence task: the latent rule is translate_to_origin, but the test case also preserves a plausible flipped alternative, so M2 must choose the correct coalition.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

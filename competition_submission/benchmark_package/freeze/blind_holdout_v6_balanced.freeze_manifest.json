@@ -1,0 +1,44 @@
+{
+  "family_counts": {
+    "control": 12,
+    "diversity_sensitive": 15,
+    "refinement_composition": 14,
+    "selector_divergence": 14
+  },
+  "generated_at_utc": "2026-03-19T12:14:16.834071+00:00",
+  "manifest_hash_sha256": "36c82b8ad2ff05fcfdeaf80d7e103f0ad2a3432b1db4d5ff602ffb44c54a9a39",
+  "source_paths": {
+    "manifest": "/Users/oli/Documents/Oli Works/arc_epistemic/competition_submission/benchmark_package/family_manifest.seed_v0.json",
+    "split": "/Users/oli/Documents/Oli Works/arc_epistemic/competition_submission/benchmark_package/splits/blind_holdout_v6_balanced.json"
+  },
+  "split": "blind_holdout_v6_balanced",
+  "split_hash_sha256": "1682516af22c928cd65c677f64f2bb004b7e8eb0e071ea9e3c9612f0f904933b",
+  "task_count": 25,
+  "task_ids": [
+    "control_color_map_a",
+    "control_translate_to_origin_a",
+    "control_identity_b",
+    "control_rotate180_b",
+    "control_identity_c",
+    "control_rotate90_c",
+    "selector_divergence_translate_origin_coalition_a",
+    "selector_divergence_translate_origin_coalition_b",
+    "selector_divergence_crop_coalition_d",
+    "selector_divergence_crop_coalition_e",
+    "selector_divergence_crop_coalition_b",
+    "selector_divergence_flip_v_coalition_a",
+    "selector_divergence_rotate180_coalition_b",
+    "diversity_sensitive_crop_consensus_e",
+    "diversity_sensitive_crop_consensus_f",
+    "diversity_sensitive_crop_consensus_g",
+    "diversity_sensitive_crop_consensus_h",
+    "diversity_sensitive_crop_consensus_i",
+    "diversity_sensitive_crop_consensus_k",
+    "refinement_composition_flip_horizontal_crop_b",
+    "refinement_composition_rotate270_crop_f",
+    "refinement_composition_rotate180_crop_g",
+    "refinement_composition_flip_vertical_crop_h",
+    "refinement_composition_rotate180_crop_h",
+    "refinement_composition_flip_horizontal_crop_c"
+  ]
+}

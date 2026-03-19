@@ -1,0 +1,154 @@
+{
+  "control_color_map_candidate": {
+    "frozen": {
+      "M0": {
+        "correct": true,
+        "selected_hypothesis": "color_map_[(0, 0), (1, 3), (2, 4), (5, 6)]",
+        "selected_output_fingerprint": "87b7af57b827cb09",
+        "output_margin": 0.003831,
+        "output_entropy": 0.896527
+      },
+      "M2": {
+        "correct": true,
+        "selected_hypothesis": "color_map_[(0, 0), (1, 3), (2, 4), (5, 6)]",
+        "selected_output_fingerprint": "87b7af57b827cb09",
+        "output_margin": 0.003831,
+        "output_entropy": 0.896527
+      },
+      "M3": {
+        "correct": false,
+        "selected_hypothesis": "identity",
+        "selected_output_fingerprint": "3c8688a518fc71f0",
+        "output_margin": 0.054905,
+        "output_entropy": 0.896527
+      },
+      "M4": {
+        "correct": false,
+        "selected_hypothesis": "identity",
+        "selected_output_fingerprint": "3c8688a518fc71f0",
+        "output_margin": 0.065691,
+        "output_entropy": 0.901181
+      },
+      "R_anchor": {
+        "correct": true,
+        "selected_hypothesis": "color_map_[(0, 0), (1, 3), (2, 4), (5, 6)]",
+        "selected_output_fingerprint": "87b7af57b827cb09",
+        "output_margin": 0.003831,
+        "output_entropy": 0.896527
+      }
+    },
+    "native": {
+      "M0": {
+        "correct": true,
+        "selected_hypothesis": "color_map_[(0, 0), (1, 3), (2, 4), (5, 6)]",
+        "selected_output_fingerprint": "87b7af57b827cb09",
+        "output_margin": 0.009956,
+        "output_entropy": 0.7558
+      },
+      "M2": {
+        "correct": true,
+        "selected_hypothesis": "color_map_[(0, 0), (1, 3), (2, 4), (5, 6)]",
+        "selected_output_fingerprint": "87b7af57b827cb09",
+        "output_margin": 0.009956,
+        "output_entropy": 0.7558
+      },
+      "M3": {
+        "correct": false,
+        "selected_hypothesis": "identity",
+        "selected_output_fingerprint": "3c8688a518fc71f0",
+        "output_margin": 0.0,
+        "output_entropy": 0.7558
+      },
+      "M4": {
+        "correct": false,
+        "selected_hypothesis": "identity",
+        "selected_output_fingerprint": "3c8688a518fc71f0",
+        "output_margin": 0.0,
+        "output_entropy": 0.760709
+      },
+      "R_anchor": {
+        "correct": true,
+        "selected_hypothesis": "color_map_[(0, 0), (1, 3), (2, 4), (5, 6)]",
+        "selected_output_fingerprint": "87b7af57b827cb09",
+        "output_margin": 0.009956,
+        "output_entropy": 0.7558
+      }
+    }
+  },
+  "control_translate_to_origin_candidate": {
+    "frozen": {
+      "M0": {
+        "correct": false,
+        "selected_hypothesis": "translate_to_origin",
+        "selected_output_fingerprint": "edcc3dd6bfc81ca0",
+        "output_margin": 0.001605,
+        "output_entropy": 0.841679
+      },
+      "M2": {
+        "correct": false,
+        "selected_hypothesis": "rotate180",
+        "selected_output_fingerprint": "a1d11852e67cdbab",
+        "output_margin": 0.001605,
+        "output_entropy": 0.841679
+      },
+      "M3": {
+        "correct": false,
+        "selected_hypothesis": "rotate180",
+        "selected_output_fingerprint": "a1d11852e67cdbab",
+        "output_margin": 0.001605,
+        "output_entropy": 0.841679
+      },
+      "M4": {
+        "correct": false,
+        "selected_hypothesis": "rotate180",
+        "selected_output_fingerprint": "a1d11852e67cdbab",
+        "output_margin": 0.00136,
+        "output_entropy": 0.932416
+      },
+      "R_anchor": {
+        "correct": false,
+        "selected_hypothesis": "translate_to_origin",
+        "selected_output_fingerprint": "edcc3dd6bfc81ca0",
+        "output_margin": 0.001605,
+        "output_entropy": 0.841679
+      }
+    },
+    "native": {
+      "M0": {
+        "correct": false,
+        "selected_hypothesis": "translate_to_origin",
+        "selected_output_fingerprint": "edcc3dd6bfc81ca0",
+        "output_margin": 0.002805,
+        "output_entropy": 0.969423
+      },
+      "M2": {
+        "correct": false,
+        "selected_hypothesis": "flip_horizontal -> rotate270",
+        "selected_output_fingerprint": "9d453c5986e8e362",
+        "output_margin": 0.002805,
+        "output_entropy": 0.969423
+      },
+      "M3": {
+        "correct": false,
+        "selected_hypothesis": "rotate180",
+        "selected_output_fingerprint": "a1d11852e67cdbab",
+        "output_margin": 0.0,
+        "output_entropy": 0.969423
+      },
+      "M4": {
+        "correct": false,
+        "selected_hypothesis": "rotate180",
+        "selected_output_fingerprint": "a1d11852e67cdbab",
+        "output_margin": 0.001882,
+        "output_entropy": 0.976877
+      },
+      "R_anchor": {
+        "correct": false,
+        "selected_hypothesis": "translate_to_origin",
+        "selected_output_fingerprint": "edcc3dd6bfc81ca0",
+        "output_margin": 0.002805,
+        "output_entropy": 0.969423
+      }
+    }
+  }
+}

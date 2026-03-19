@@ -1,0 +1,394 @@
+[
+  {
+    "category": "export_doc",
+    "description": "Benchmark protocol and quality-gate description, with artifact availability status.",
+    "file_size": 3968,
+    "relative_path": "BENCHMARK_AND_PROTOCOL.md",
+    "sha256": "9cb651b1710a7c19c1e427c572310cae4e41650a98a658038d0db3e8189fa908"
+  },
+  {
+    "category": "export_doc",
+    "description": "Notice that no license file was present in the repository snapshot.",
+    "file_size": 481,
+    "relative_path": "LICENSE_NOTICE.md",
+    "sha256": "c37a4a7ad1a0bb6de888ceb907bbf0a5fdfcfd3cb6b0d3aa97726e93ade2bf9f"
+  },
+  {
+    "category": "export_doc",
+    "description": "Explicit limitations and negative-result discussion.",
+    "file_size": 4237,
+    "relative_path": "LIMITATIONS_AND_NEGATIVE_RESULTS.md",
+    "sha256": "015373cacd1563236ed99cd8c60381cf0c302f8bfc3e480bada28766f94243c1"
+  },
+  {
+    "category": "export_doc",
+    "description": "Formal description of methods M0-M4 and R_anchor.",
+    "file_size": 5022,
+    "relative_path": "METHOD_AND_THEORY.md",
+    "sha256": "1c6cc8bb67f139e1aa0d0f96514bdc9928b291f8250cd2cac55f03db1cff2cce"
+  },
+  {
+    "category": "export_doc",
+    "description": "Concise summary of the implemented solver and claim scope.",
+    "file_size": 3534,
+    "relative_path": "PROJECT_SUMMARY.md",
+    "sha256": "c5fff6147a051ed039eb6b8eb41c68e9cc5e9c60ee3f6b8c34e524c7c96cb6dc"
+  },
+  {
+    "category": "export_doc",
+    "description": "Top-level export guide and reviewer orientation.",
+    "file_size": 2506,
+    "relative_path": "README_EXPORT.md",
+    "sha256": "e11bedfc80266de7c4e18847dfafe97644f352c1fddc82267370af411e7e35f7"
+  },
+  {
+    "category": "export_doc",
+    "description": "Environment assumptions and reproducibility limits.",
+    "file_size": 2638,
+    "relative_path": "REPRODUCIBILITY.md",
+    "sha256": "1c7e4445451e0ac89a281052e811e89f5d3ec0bbc964b2b49b6e7dfab4126fad"
+  },
+  {
+    "category": "export_doc",
+    "description": "Audit-facing verdict statement constrained by available evidence.",
+    "file_size": 3219,
+    "relative_path": "RESULTS_AND_VERDICTS.md",
+    "sha256": "1307a8a8da046b4a730044bb71000fcc311a6fcf484456396519758496be448a"
+  },
+  {
+    "category": "export_doc",
+    "description": "Operator checklist for inspecting and validating the export.",
+    "file_size": 1870,
+    "relative_path": "RUNBOOK.md",
+    "sha256": "9853fba4ebcc57bab9ed6434ad4c46a30743d365c324246baba77992098937f5"
+  },
+  {
+    "category": "archive",
+    "description": "Zip archive of the export bundle.",
+    "file_size": 94599,
+    "relative_path": "archive/final_export.zip",
+    "sha256": "6ce2ee3fc6a05761090aa609e187b55d39b4aeb0d7cccd08b01e093f5d461521"
+  },
+  {
+    "category": "manifest_status",
+    "description": "Availability record for requested manifest artifacts.",
+    "file_size": 509,
+    "relative_path": "manifests/MANIFEST_STATUS.md",
+    "sha256": "948db14db63f2052c2fed4419f8cd0621722d11f24065da706f057065f40259e"
+  },
+  {
+    "category": "metadata",
+    "description": "Notes on self-referential manifest and checksum handling.",
+    "file_size": 271,
+    "relative_path": "metadata/EXPORT_NOTES.txt",
+    "sha256": "bc4515bbd24a4d7a0f5e566b6c7b2c3d3cff414bb4dd07f42cea4a6d37d6f203"
+  },
+  {
+    "category": "metadata",
+    "description": "Structured export metadata and verdict summary.",
+    "file_size": 564,
+    "relative_path": "metadata/export_metadata.json",
+    "sha256": "441a7ebeff127632b941fb39510b3164e6b702e5ee780d7cd85a6b41bdfad5d3"
+  },
+  {
+    "category": "metadata",
+    "description": "Branch, commit, and working-tree detectability note.",
+    "file_size": 58,
+    "relative_path": "metadata/git_identity.txt",
+    "sha256": "371f3160594d62b78b5093762ecd1d8dbb81e726c938e640958c059ca52ad551"
+  },
+  {
+    "category": "metadata",
+    "description": "Git status captured at export time.",
+    "file_size": 147,
+    "relative_path": "metadata/git_status.txt",
+    "sha256": "3ae09a556191368120c8797a6780492646a6f33ec493107436e50ab86ca088df"
+  },
+  {
+    "category": "metadata",
+    "description": "Repository tree inventory captured at export time.",
+    "file_size": 45202,
+    "relative_path": "metadata/repo_tree.txt",
+    "sha256": "e8f1d2eca52f7dc6198d2161dfed2968735a6f5e114eb2a4442402f7886d4fd0"
+  },
+  {
+    "category": "report_status",
+    "description": "Availability record for requested report artifacts.",
+    "file_size": 591,
+    "relative_path": "reports/REPORT_ARTIFACT_STATUS.md",
+    "sha256": "d335dad889571cfbac18cfaa05cc62eb09a5d796c0b1ee7a0f4320c040835c42"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 36,
+    "relative_path": "src_snapshot/__init__.py",
+    "sha256": "fca894ac245a919d901f5f478d30a83440c900c01bb3a7f76e97cff11b6a02d5"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 72,
+    "relative_path": "src_snapshot/eval/__init__.py",
+    "sha256": "ad85965c84fa68805f82f4c3c8a239ae02b74a8118e79eeea6dbb22b50d42878"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 21688,
+    "relative_path": "src_snapshot/eval/analysis.py",
+    "sha256": "302ef9f4814588050009571c912ecdc46782cd724cc37811ab4cd4d8624dbbe9"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 36820,
+    "relative_path": "src_snapshot/eval/causal.py",
+    "sha256": "1203ddeaa555206504392d68f82be28c7003aaa2f843ea9775174143cd35431b"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 37949,
+    "relative_path": "src_snapshot/eval/causal_v2.py",
+    "sha256": "7896587707f4a8670aaa3bbfa4464f91bc852b3512d628e28bc1f0cf8994ff43"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 51025,
+    "relative_path": "src_snapshot/eval/epistemic_redesign.py",
+    "sha256": "8efc03ad6611454ac82ce97734b82b50857564ec2fdc684d4f34e583b0bffd95"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 2158,
+    "relative_path": "src_snapshot/eval/fixtures.py",
+    "sha256": "3ff53b42017a41c09220290c0c602071b5574d1d93899ffa98666eea7d929d9d"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 9360,
+    "relative_path": "src_snapshot/eval/output_competition.py",
+    "sha256": "6472ecfcb8cceef22c901b607840bb9944bf99a17dd4dbd6ca56c62b21276a9b"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 11533,
+    "relative_path": "src_snapshot/eval/reporting.py",
+    "sha256": "49d534f22da0b2065a255b8ac647521a8b5be018f4a15054c5d3d7ce2710fe70"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 111,
+    "relative_path": "src_snapshot/main.py",
+    "sha256": "57ae89c0ead81f135ea83ca6525e1e0bb742ea9e33456c93e2a012c43bc6c06d"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 32,
+    "relative_path": "src_snapshot/primitives/__init__.py",
+    "sha256": "44a11fe0244b5f8aafb1a80cefb48e4cca45a4c4ac41ccb4f734e9cfdbfc894d"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 889,
+    "relative_path": "src_snapshot/primitives/color.py",
+    "sha256": "d0329f0722efe4f3c84a2107d52f679c30901de5d2c532c4401f062e1ff3dee5"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 1176,
+    "relative_path": "src_snapshot/primitives/geometry.py",
+    "sha256": "532c697beb927a69c40c47927311c8e58dacce40c44575ffb4b38792845d7c77"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 1716,
+    "relative_path": "src_snapshot/primitives/objects.py",
+    "sha256": "a5fc895c32162e47a4e5b1287ec1acd4a505e3f175f09b6b68e4656ae0f11ddc"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 674,
+    "relative_path": "src_snapshot/primitives/patterns.py",
+    "sha256": "7760ecfb882f77025e53ec58f6b4c44a578af5f4934621bf3632f8b5e88d3c2a"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 558,
+    "relative_path": "src_snapshot/primitives/symmetry.py",
+    "sha256": "87681584997b298ac8c851fe0923a245a8c7afea507373f800288de30c00fdf2"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 1422,
+    "relative_path": "src_snapshot/primitives/topology.py",
+    "sha256": "44d0cef17895d87f51a8059b4ad364874d830b14f2fc30595b72fe1ec6cc5d50"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 52,
+    "relative_path": "src_snapshot/solver/__init__.py",
+    "sha256": "df480b74139c8309e2835cc10bb6677b8df980e986c15f15fdcabf3e6c974872"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 16481,
+    "relative_path": "src_snapshot/solver/agents.py",
+    "sha256": "6e0e93abf1e886ede33b90930db1661dca349395262934924d44663a6092e35b"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 399,
+    "relative_path": "src_snapshot/solver/arbiter.py",
+    "sha256": "854850a01a98dda682009716f410c183ed842e5b1682eaf1d9e4936e79043ba2"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 573,
+    "relative_path": "src_snapshot/solver/epistemic.py",
+    "sha256": "1c0635916aabe0f9039432ff0eaa625fbca3b84b29511fd73c838686bae39cd9"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 2226,
+    "relative_path": "src_snapshot/solver/executor.py",
+    "sha256": "1171cab1708ab214f967ba99be49498fcbd1856b36d7786ddf052351a1c0f899"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 2049,
+    "relative_path": "src_snapshot/solver/hypotheses.py",
+    "sha256": "d20476507661b01a32dad014083f31674405a3d8e9ba1bb95c21ffbc84d78d99"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 12694,
+    "relative_path": "src_snapshot/solver/output_competition.py",
+    "sha256": "e72eee91f3159c4652d470fa026f5bf415c08f8b3900ff3fbb4bb226bb722111"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 1278,
+    "relative_path": "src_snapshot/solver/parser.py",
+    "sha256": "6e3ec0c56bd111ded49f4408bd755030355a8dab923dfd7a27658821ff827abf"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 1224,
+    "relative_path": "src_snapshot/solver/selection.py",
+    "sha256": "8ac3711063b5f9f11acc370e2871cbf12bbd6f51f0001e9fb1538905ed06670d"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 5558,
+    "relative_path": "src_snapshot/solver/solver.py",
+    "sha256": "71ca0c3953a760c95255f2de9d4660bee30d76dc80bb4b39dc4e11341d812cbe"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 839,
+    "relative_path": "src_snapshot/solver/submission.py",
+    "sha256": "28df55b714664895a7b1b6bed87a863d7bc56cc3ef03eabeab2b88ef4f9a3191"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 1754,
+    "relative_path": "src_snapshot/solver/transforms.py",
+    "sha256": "e4cfa265392a34bb4ba5081f6ce4cdf46e0ed9166a8ad6b01db41324f6e8222c"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 23,
+    "relative_path": "src_snapshot/utils/__init__.py",
+    "sha256": "bd3ce9cc0870670869f7177348df7949699fd36aa0c3b02c73450b5c6e1a1289"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 390,
+    "relative_path": "src_snapshot/utils/cache.py",
+    "sha256": "3d27edb498e6aba0486a3dcaedfc55ab73e4bd72355f31149dd2bc034f18763b"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 3927,
+    "relative_path": "src_snapshot/utils/grid.py",
+    "sha256": "1381b65e0eea33966b30b15ec38f4843facdef58ab178f03a91d290c94e3da3d"
+  },
+  {
+    "category": "source_snapshot",
+    "description": "Snapshot file included for audit and rerun support.",
+    "file_size": 632,
+    "relative_path": "src_snapshot/utils/metrics.py",
+    "sha256": "10ee8b31efecc508f871a0fa44165f7e1d0ed3833322bedde00c23b23d3c0891"
+  },
+  {
+    "category": "test_snapshot",
+    "description": "Inventory note for the export test situation.",
+    "file_size": 296,
+    "relative_path": "tests_snapshot/TEST_INVENTORY.md",
+    "sha256": "62db7583721feaaf3cd84a2e0008f9fca7732c7bc3f530e36e2edd2f5100a343"
+  },
+  {
+    "category": "test_snapshot",
+    "description": "Package marker for bundled unittest snapshot.",
+    "file_size": 0,
+    "relative_path": "tests_snapshot/tests/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "category": "test_snapshot",
+    "description": "Bundled unittest that validates export integrity.",
+    "file_size": 2506,
+    "relative_path": "tests_snapshot/tests/test_final_export_bundle.py",
+    "sha256": "839e22b11fab6baba7e2fe487527102a8d33588d3a7d1e532d07d95ee29f37b8"
+  },
+  {
+    "category": "tool_snapshot",
+    "description": "Inventory of runnable tools present in the repository.",
+    "file_size": 394,
+    "relative_path": "tools_snapshot/TOOL_INVENTORY.md",
+    "sha256": "d4948f46bf3aeef6260b32db006cf4c8c8fbcb005c0db60ddc08b2ea604e7481"
+  },
+  {
+    "category": "tool_snapshot",
+    "description": "Snapshot of the CLI entry point.",
+    "file_size": 111,
+    "relative_path": "tools_snapshot/main.py",
+    "sha256": "57ae89c0ead81f135ea83ca6525e1e0bb742ea9e33456c93e2a012c43bc6c06d"
+  },
+  {
+    "category": "tool_snapshot",
+    "description": "Snapshot of the CLI implementation.",
+    "file_size": 5558,
+    "relative_path": "tools_snapshot/solver/solver.py",
+    "sha256": "71ca0c3953a760c95255f2de9d4660bee30d76dc80bb4b39dc4e11341d812cbe"
+  }
+]

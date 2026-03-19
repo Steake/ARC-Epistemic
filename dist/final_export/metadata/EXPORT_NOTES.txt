@@ -1,0 +1,3 @@
+FILE_MANIFEST.json omits self-hashing entries for FILE_MANIFEST.json and checksums.sha256 to avoid recursive impossibility.
+checksums.sha256 omits its own checksum for the same reason.
+The archive hash refers to the external archive artifact in the unpacked export tree.

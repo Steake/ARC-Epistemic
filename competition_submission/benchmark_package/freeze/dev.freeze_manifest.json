@@ -1,0 +1,30 @@
+{
+  "family_counts": {
+    "control": 12,
+    "diversity_sensitive": 15,
+    "refinement_composition": 14,
+    "selector_divergence": 14
+  },
+  "generated_at_utc": "2026-03-19T12:14:16.836631+00:00",
+  "manifest_hash_sha256": "36c82b8ad2ff05fcfdeaf80d7e103f0ad2a3432b1db4d5ff602ffb44c54a9a39",
+  "source_paths": {
+    "manifest": "/Users/oli/Documents/Oli Works/arc_epistemic/competition_submission/benchmark_package/family_manifest.seed_v0.json",
+    "split": "/Users/oli/Documents/Oli Works/arc_epistemic/competition_submission/benchmark_package/splits/dev.json"
+  },
+  "split": "dev",
+  "split_hash_sha256": "849058cf0b577b9d7313c4b884473432274db51c7801c2c3dc2d9861b94cf82a",
+  "task_count": 11,
+  "task_ids": [
+    "control_identity_a",
+    "control_rotate90_a",
+    "selector_divergence_symmetry_trap_a",
+    "selector_divergence_crop_coalition_a",
+    "selector_divergence_flip_h_coalition_a",
+    "diversity_sensitive_consensus_a",
+    "diversity_sensitive_crop_consensus_a",
+    "diversity_sensitive_crop_consensus_i",
+    "refinement_composition_rotate_crop_a",
+    "refinement_composition_rotate90_crop_b",
+    "control_identity_c"
+  ]
+}

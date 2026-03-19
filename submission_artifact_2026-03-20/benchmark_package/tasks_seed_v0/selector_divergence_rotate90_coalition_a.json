@@ -1,0 +1,27 @@
+{
+  "task_id": "selector_divergence_rotate90_coalition_a",
+  "train": [
+    {
+      "input": [[1, 2], [2, 1]],
+      "output": [[2, 1], [1, 2]]
+    },
+    {
+      "input": [[3, 4], [4, 3]],
+      "output": [[4, 3], [3, 4]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[5, 6], [7, 8]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[7, 5], [8, 6]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence task: the latent rule is rotate90. Training grids have rotate180-symmetry (anti-diagonal swap), so both rotate90 and rotate270 produce the same output on training. On the asymmetric test input, rotate90 gives [[7,5],[8,6]] while rotate270 gives [[6,8],[5,7]], forcing output-mass aggregation to resolve.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

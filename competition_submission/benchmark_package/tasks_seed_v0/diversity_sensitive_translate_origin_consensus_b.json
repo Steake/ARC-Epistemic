@@ -1,0 +1,25 @@
+{
+  "task_id": "diversity_sensitive_translate_origin_consensus_b",
+  "train": [
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 6, 7], [0, 0, 0, 7, 7], [0, 0, 0, 7, 7]],
+      "output": [[6, 7, 0, 0, 0], [7, 7, 0, 0, 0], [7, 7, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+    },
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 3, 0, 3, 0], [0, 3, 3, 3, 0], [0, 0, 0, 0, 0]],
+      "output": [[3, 0, 3, 0, 0], [3, 3, 3, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [4, 4, 0, 0, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [[[4, 4, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]],
+    "ranking_prefix": [],
+    "notes": "Diversity-sensitive seed item: the centered translate_to_origin answer is only recovered once diversity-aware output support beats a brittle reflected alternative.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

@@ -1,0 +1,5282 @@
+{
+  "attempts": 20000,
+  "found": [
+    {
+      "task_id": "diversity_search_00007",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_00007",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                6
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                9,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                9,
+                9
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "08d8cc70e6208026",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.169492,
+          "output_entropy": 0.603414,
+          "distinct_output_class_count": 14
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "e61c5fe1052f6afe",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.169492,
+          "output_entropy": 0.603414,
+          "distinct_output_class_count": 14
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "08d8cc70e6208026",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.603414,
+          "distinct_output_class_count": 14
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "e61c5fe1052f6afe",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.277778,
+          "output_entropy": 0.728019,
+          "distinct_output_class_count": 9
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "08d8cc70e6208026",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.169492,
+          "output_entropy": 0.603414,
+          "distinct_output_class_count": 14
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_00087",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_00087",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                6,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                6,
+                0,
+                0
+              ],
+              [
+                6,
+                5,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                0,
+                2
+              ],
+              [
+                6,
+                6,
+                6
+              ],
+              [
+                6,
+                5,
+                6
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                7,
+                0
+              ],
+              [
+                5,
+                7
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with flip_vertical-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "8a95ce89a7c36807",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.029038,
+          "output_entropy": 0.556569,
+          "distinct_output_class_count": 11
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "acdb2f86a40aaf73",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.029038,
+          "output_entropy": 0.556569,
+          "distinct_output_class_count": 11
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "8a95ce89a7c36807",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.556569,
+          "distinct_output_class_count": 11
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "acdb2f86a40aaf73",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.172699,
+          "output_entropy": 0.761092,
+          "distinct_output_class_count": 6
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "8a95ce89a7c36807",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.029038,
+          "output_entropy": 0.556569,
+          "distinct_output_class_count": 11
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_00238",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_00238",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                6,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                6,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                6,
+                6
+              ],
+              [
+                6,
+                6,
+                6
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                4,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                4,
+                4
+              ],
+              [
+                0,
+                0,
+                4,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                4,
+                0
+              ],
+              [
+                4,
+                4,
+                4
+              ],
+              [
+                4,
+                9,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                5
+              ],
+              [
+                7,
+                0
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with flip_vertical-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "4c17de57f220ef47",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.027322,
+          "output_entropy": 0.505145,
+          "distinct_output_class_count": 14
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "bba6a39ac7999981",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.027322,
+          "output_entropy": 0.505145,
+          "distinct_output_class_count": 14
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "4c17de57f220ef47",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.505145,
+          "distinct_output_class_count": 14
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "bba6a39ac7999981",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.17134,
+          "output_entropy": 0.620174,
+          "distinct_output_class_count": 9
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "4c17de57f220ef47",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.027322,
+          "output_entropy": 0.505145,
+          "distinct_output_class_count": 14
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_00243",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_00243",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                6,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                6,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                5,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                5,
+                2,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                5,
+                5,
+                0,
+                0
+              ],
+              [
+                5,
+                2,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                2
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with rotate180-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "7063228571d8d12e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.009255,
+          "output_entropy": 0.853055,
+          "distinct_output_class_count": 11
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "1e289458e45632af",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.009255,
+          "output_entropy": 0.853055,
+          "distinct_output_class_count": 11
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "7063228571d8d12e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.853055,
+          "distinct_output_class_count": 11
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "7063228571d8d12e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.079613,
+          "output_entropy": 0.881031,
+          "distinct_output_class_count": 10
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "7063228571d8d12e",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.009255,
+          "output_entropy": 0.853055,
+          "distinct_output_class_count": 11
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_00445",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_00445",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                0
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                0,
+                5
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                8
+              ],
+              [
+                8,
+                8
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                9,
+                5,
+                1
+              ],
+              [
+                0,
+                0,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                5,
+                9,
+                5,
+                1
+              ],
+              [
+                0,
+                5,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with rotate180-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "b05b75747b2f21a4",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.131148,
+          "output_entropy": 0.513997,
+          "distinct_output_class_count": 13
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "a1812722663ebbce",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.131148,
+          "output_entropy": 0.513997,
+          "distinct_output_class_count": 13
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "b05b75747b2f21a4",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.513997,
+          "distinct_output_class_count": 13
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "a1812722663ebbce",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.264398,
+          "output_entropy": 0.635844,
+          "distinct_output_class_count": 8
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "b05b75747b2f21a4",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.131148,
+          "output_entropy": 0.513997,
+          "distinct_output_class_count": 13
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_00553",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_00553",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                5,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                5,
+                5
+              ],
+              [
+                5,
+                5,
+                5
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                2,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                3,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                2,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                1,
+                6
+              ],
+              [
+                0,
+                0,
+                5,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                1,
+                6
+              ],
+              [
+                5,
+                1,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with rotate180-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "1ff1b42c5ea96e96",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.032787,
+          "output_entropy": 0.52175,
+          "distinct_output_class_count": 14
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.032787,
+          "output_entropy": 0.52175,
+          "distinct_output_class_count": 14
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "1ff1b42c5ea96e96",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.52175,
+          "distinct_output_class_count": 14
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.168945,
+          "output_entropy": 0.638491,
+          "distinct_output_class_count": 9
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "1ff1b42c5ea96e96",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.032787,
+          "output_entropy": 0.52175,
+          "distinct_output_class_count": 14
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_00894",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_00894",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                4
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                8,
+                8,
+                8
+              ],
+              [
+                0,
+                0,
+                8,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                8,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                8,
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with flip_vertical-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "742a8cd572cc44fa",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.011971,
+          "output_entropy": 0.820962,
+          "distinct_output_class_count": 12
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "rotate180",
+          "selected_output_fingerprint": "a898c43d9015459c",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.011971,
+          "output_entropy": 0.820962,
+          "distinct_output_class_count": 12
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "742a8cd572cc44fa",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.820962,
+          "distinct_output_class_count": 12
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "742a8cd572cc44fa",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.060685,
+          "output_entropy": 0.852892,
+          "distinct_output_class_count": 10
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "742a8cd572cc44fa",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.011971,
+          "output_entropy": 0.820962,
+          "distinct_output_class_count": 12
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_00999",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_00999",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                9,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                9,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                8,
+                0,
+                8
+              ],
+              [
+                0,
+                0,
+                8,
+                8,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                8,
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                8,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with rotate180-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "8fd58f370f057133",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.011275,
+          "output_entropy": 0.820727,
+          "distinct_output_class_count": 12
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "rotate180",
+          "selected_output_fingerprint": "ba4f98d08e837c90",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.011275,
+          "output_entropy": 0.820727,
+          "distinct_output_class_count": 12
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "8fd58f370f057133",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.820727,
+          "distinct_output_class_count": 12
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "8fd58f370f057133",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.060617,
+          "output_entropy": 0.852499,
+          "distinct_output_class_count": 10
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "8fd58f370f057133",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.011275,
+          "output_entropy": 0.820727,
+          "distinct_output_class_count": 12
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_01094",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_01094",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                1,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                1,
+                0
+              ],
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                0,
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                1,
+                1,
+                2,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                4
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with rotate180-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "e2ac01e480197134",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.001917,
+          "output_entropy": 0.549204,
+          "distinct_output_class_count": 13
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "398dd744f9c65abd",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.001917,
+          "output_entropy": 0.549204,
+          "distinct_output_class_count": 13
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "e2ac01e480197134",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.549204,
+          "distinct_output_class_count": 13
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "398dd744f9c65abd",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.150798,
+          "output_entropy": 0.701788,
+          "distinct_output_class_count": 8
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "e2ac01e480197134",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.001917,
+          "output_entropy": 0.549204,
+          "distinct_output_class_count": 13
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_02238",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_02238",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                9,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                9,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                9,
+                9
+              ],
+              [
+                9,
+                9
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                2,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                0,
+                2
+              ],
+              [
+                0,
+                6,
+                2
+              ],
+              [
+                2,
+                0,
+                2
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "f219ea6a7d052f59",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.066667,
+          "output_entropy": 0.702277,
+          "distinct_output_class_count": 10
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "f0bd3d577349f304",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.066667,
+          "output_entropy": 0.702277,
+          "distinct_output_class_count": 10
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "f219ea6a7d052f59",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.702277,
+          "distinct_output_class_count": 10
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "f0bd3d577349f304",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.142857,
+          "output_entropy": 0.838065,
+          "distinct_output_class_count": 7
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "f219ea6a7d052f59",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.066667,
+          "output_entropy": 0.702277,
+          "distinct_output_class_count": 10
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_02397",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_02397",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                5
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                9,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                1
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with flip_vertical-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "f7240d40915d35a6",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.018809,
+          "output_entropy": 0.686559,
+          "distinct_output_class_count": 14
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.018809,
+          "output_entropy": 0.686559,
+          "distinct_output_class_count": 14
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "f7240d40915d35a6",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.686559,
+          "distinct_output_class_count": 14
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.124567,
+          "output_entropy": 0.843797,
+          "distinct_output_class_count": 9
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "f7240d40915d35a6",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.018809,
+          "output_entropy": 0.686559,
+          "distinct_output_class_count": 14
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_02511",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_02511",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                9,
+                0
+              ],
+              [
+                0,
+                9,
+                9,
+                9,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                9,
+                0,
+                9
+              ],
+              [
+                9,
+                9,
+                9
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                9,
+                9,
+                9
+              ],
+              [
+                0,
+                0,
+                9,
+                9,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                9,
+                9,
+                9
+              ],
+              [
+                9,
+                9,
+                9
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                2
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                0
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                0,
+                6
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "6eda3645ec03f281",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.134571,
+          "output_entropy": 0.501109,
+          "distinct_output_class_count": 14
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "a73a3c277ed542d5",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.134571,
+          "output_entropy": 0.501109,
+          "distinct_output_class_count": 14
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "6eda3645ec03f281",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.501109,
+          "distinct_output_class_count": 14
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "a73a3c277ed542d5",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.266839,
+          "output_entropy": 0.603291,
+          "distinct_output_class_count": 9
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "6eda3645ec03f281",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.134571,
+          "output_entropy": 0.501109,
+          "distinct_output_class_count": 14
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_02641",
+      "latent_family": "crop_to_content",
+      "payload": {
+        "task_id": "diversity_search_02641",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                2
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                8,
+                0,
+                8,
+                0,
+                0
+              ],
+              [
+                8,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                8,
+                0,
+                8
+              ],
+              [
+                8,
+                8,
+                8
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                1,
+                0,
+                1
+              ],
+              [
+                1,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: crop_to_content with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "02e93470764252f6",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.134571,
+          "output_entropy": 0.501109,
+          "distinct_output_class_count": 14
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.134571,
+          "output_entropy": 0.501109,
+          "distinct_output_class_count": 14
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "02e93470764252f6",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.501109,
+          "distinct_output_class_count": 14
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "largest_object",
+          "selected_output_fingerprint": "e25bfb119f8a6460",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.266839,
+          "output_entropy": 0.603291,
+          "distinct_output_class_count": 9
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "crop_to_content",
+          "selected_output_fingerprint": "02e93470764252f6",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.134571,
+          "output_entropy": 0.501109,
+          "distinct_output_class_count": 14
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_02701",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_02701",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                3
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                3,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                5,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                9
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                9
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                9,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                9,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with flip_vertical-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "c477dfbc018e364b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.007762,
+          "output_entropy": 0.824071,
+          "distinct_output_class_count": 12
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "d3eabdf9584a6691",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.007762,
+          "output_entropy": 0.824071,
+          "distinct_output_class_count": 12
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "c477dfbc018e364b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.824071,
+          "distinct_output_class_count": 12
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "c477dfbc018e364b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.070594,
+          "output_entropy": 0.881467,
+          "distinct_output_class_count": 10
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "c477dfbc018e364b",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.007762,
+          "output_entropy": 0.824071,
+          "distinct_output_class_count": 12
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_03798",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_03798",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                7
+              ]
+            ],
+            "output": [
+              [
+                6,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                7,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                3,
+                0
+              ],
+              [
+                0,
+                3,
+                3,
+                3,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                3,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                4,
+                4,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "5b24d698a942330d",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.00682,
+          "output_entropy": 0.883647,
+          "distinct_output_class_count": 10
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "translate_to_origin -> flip_vertical",
+          "selected_output_fingerprint": "33abc21467cadd4a",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.00682,
+          "output_entropy": 0.883647,
+          "distinct_output_class_count": 10
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "5b24d698a942330d",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.883647,
+          "distinct_output_class_count": 10
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "5b24d698a942330d",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.06422,
+          "output_entropy": 0.911495,
+          "distinct_output_class_count": 9
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "5b24d698a942330d",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.00682,
+          "output_entropy": 0.883647,
+          "distinct_output_class_count": 10
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_05127",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_05127",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                4,
+                4,
+                4,
+                0
+              ],
+              [
+                0,
+                4,
+                0,
+                4,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                4,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                4,
+                4,
+                0,
+                0
+              ],
+              [
+                4,
+                0,
+                4,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                6,
+                6
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                6,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "450a93ec63420489",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.012818,
+          "output_entropy": 0.886407,
+          "distinct_output_class_count": 10
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "translate_to_origin -> flip_horizontal",
+          "selected_output_fingerprint": "b27d354cb2ff58ca",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.012818,
+          "output_entropy": 0.886407,
+          "distinct_output_class_count": 10
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "450a93ec63420489",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.886407,
+          "distinct_output_class_count": 10
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "translate_to_origin -> flip_horizontal",
+          "selected_output_fingerprint": "b27d354cb2ff58ca",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.000754,
+          "output_entropy": 0.874757,
+          "distinct_output_class_count": 10
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "450a93ec63420489",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.012818,
+          "output_entropy": 0.886407,
+          "distinct_output_class_count": 10
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_07221",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_07221",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                1,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                4,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                3,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                3,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                8,
+                8
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                8
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                8,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "b8969b618ed5e74f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.005271,
+          "output_entropy": 0.824792,
+          "distinct_output_class_count": 12
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "74ea44cd362d7a54",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.005271,
+          "output_entropy": 0.824792,
+          "distinct_output_class_count": 12
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "b8969b618ed5e74f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.824792,
+          "distinct_output_class_count": 12
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "b8969b618ed5e74f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.06313,
+          "output_entropy": 0.882762,
+          "distinct_output_class_count": 10
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "b8969b618ed5e74f",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.005271,
+          "output_entropy": 0.824792,
+          "distinct_output_class_count": 12
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_07628",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_07628",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                2,
+                2
+              ]
+            ],
+            "output": [
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ]
+            ],
+            "output": [
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with flip_vertical-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": false,
+          "selected_hypothesis": "rotate180",
+          "selected_output_fingerprint": "49b986501d093f25",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.179366,
+          "output_entropy": 0.772078,
+          "distinct_output_class_count": 12
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "rotate180",
+          "selected_output_fingerprint": "49b986501d093f25",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.179366,
+          "output_entropy": 0.772078,
+          "distinct_output_class_count": 12
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "33c9bd024443b9d1",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.772078,
+          "distinct_output_class_count": 12
+        },
+        "M4": {
+          "correct": false,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "482bd8cca2550a6c",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.000828,
+          "output_entropy": 0.881867,
+          "distinct_output_class_count": 10
+        },
+        "R_anchor": {
+          "correct": false,
+          "selected_hypothesis": "rotate180",
+          "selected_output_fingerprint": "49b986501d093f25",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.179366,
+          "output_entropy": 0.772078,
+          "distinct_output_class_count": 12
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_09005",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_09005",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                7,
+                7,
+                7
+              ],
+              [
+                0,
+                0,
+                0,
+                7,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                7,
+                7,
+                7,
+                0,
+                0
+              ],
+              [
+                0,
+                7,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                8,
+                8,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                8,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                8,
+                8,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                5,
+                5,
+                5
+              ],
+              [
+                0,
+                0,
+                0,
+                5,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                0,
+                5,
+                5,
+                0,
+                0
+              ],
+              [
+                5,
+                5,
+                5,
+                0,
+                0
+              ],
+              [
+                0,
+                5,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "0222460b7b3a86fb",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.002588,
+          "output_entropy": 0.853981,
+          "distinct_output_class_count": 11
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "flip_horizontal",
+          "selected_output_fingerprint": "ac45ce59acb90e35",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.002588,
+          "output_entropy": 0.853981,
+          "distinct_output_class_count": 11
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "0222460b7b3a86fb",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.853981,
+          "distinct_output_class_count": 11
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "0222460b7b3a86fb",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.071011,
+          "output_entropy": 0.88126,
+          "distinct_output_class_count": 10
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "0222460b7b3a86fb",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.002588,
+          "output_entropy": 0.853981,
+          "distinct_output_class_count": 11
+        }
+      }
+    },
+    {
+      "task_id": "diversity_search_09363",
+      "latent_family": "translate_to_origin",
+      "payload": {
+        "task_id": "diversity_search_09363",
+        "train": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                2,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                6,
+                0,
+                6,
+                0
+              ],
+              [
+                0,
+                6,
+                6,
+                6,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ],
+            "output": [
+              [
+                6,
+                0,
+                6,
+                0,
+                0
+              ],
+              [
+                6,
+                6,
+                6,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "test": [
+          {
+            "input": [
+              [
+                0,
+                0,
+                0,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "golden": {
+          "expected_test_outputs": [
+            [
+              [
+                2,
+                2,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            ]
+          ],
+          "ranking_prefix": [],
+          "notes": "Diversity search candidate: translate_to_origin with flip_horizontal-ambiguous training and asymmetric test.",
+          "expect_exact": true,
+          "failure_tags": []
+        }
+      },
+      "methods": {
+        "M0": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "450a93ec63420489",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.006263,
+          "output_entropy": 0.887767,
+          "distinct_output_class_count": 10
+        },
+        "M2": {
+          "correct": false,
+          "selected_hypothesis": "flip_vertical",
+          "selected_output_fingerprint": "ceda79f70ac2fe84",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.006263,
+          "output_entropy": 0.887767,
+          "distinct_output_class_count": 10
+        },
+        "M3": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "450a93ec63420489",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.887767,
+          "distinct_output_class_count": 10
+        },
+        "M4": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "450a93ec63420489",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.0,
+          "output_entropy": 0.888234,
+          "distinct_output_class_count": 9
+        },
+        "R_anchor": {
+          "correct": true,
+          "selected_hypothesis": "translate_to_origin",
+          "selected_output_fingerprint": "450a93ec63420489",
+          "multiple_hypotheses_survived": true,
+          "multiple_output_classes_survived": true,
+          "output_margin": 0.006263,
+          "output_entropy": 0.887767,
+          "distinct_output_class_count": 10
+        }
+      }
+    }
+  ]
+}

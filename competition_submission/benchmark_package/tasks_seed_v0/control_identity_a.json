@@ -1,0 +1,27 @@
+{
+  "task_id": "control_identity_a",
+  "train": [
+    {
+      "input": [[0, 1], [2, 0]],
+      "output": [[0, 1], [2, 0]]
+    },
+    {
+      "input": [[3, 0], [0, 4]],
+      "output": [[3, 0], [0, 4]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 5], [6, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[0, 5], [6, 0]]
+    ],
+    "ranking_prefix": ["identity"],
+    "notes": "Pilot control task: identity transformation with exact answer.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

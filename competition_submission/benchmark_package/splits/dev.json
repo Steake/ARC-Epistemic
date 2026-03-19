@@ -1,0 +1,16 @@
+{
+  "split": "dev",
+  "task_ids": [
+    "control_identity_a",
+    "control_rotate90_a",
+    "selector_divergence_symmetry_trap_a",
+    "selector_divergence_crop_coalition_a",
+    "selector_divergence_flip_h_coalition_a",
+    "diversity_sensitive_consensus_a",
+    "diversity_sensitive_crop_consensus_a",
+    "diversity_sensitive_crop_consensus_i",
+    "refinement_composition_rotate_crop_a",
+    "refinement_composition_rotate90_crop_b",
+    "control_identity_c"
+  ]
+}
