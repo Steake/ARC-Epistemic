@@ -17,9 +17,12 @@ class FixtureTask:
     notes: str
     expect_exact: bool
     failure_tags: tuple[str, ...]
+    skill: str | None = None
+    philosophical_motivation: str | None = None
+    epistemic_chain_of_custody: str | None = None
 
 
-def _load_fixture(path: Path) -> FixtureTask:
+def load_fixture_task(path: Path) -> FixtureTask:
     payload = json.loads(path.read_text(encoding="utf-8"))
     task_id = payload.get("task_id", path.stem)
     task = parse_task(task_id, payload)
@@ -37,12 +40,15 @@ def _load_fixture(path: Path) -> FixtureTask:
         notes=notes,
         expect_exact=expect_exact,
         failure_tags=failure_tags,
+        skill=payload.get("skill"),
+        philosophical_motivation=payload.get("philosophical_motivation"),
+        epistemic_chain_of_custody=payload.get("epistemic_chain_of_custody"),
     )
 
 
 def load_fixture_tasks(directory: str | Path) -> list[FixtureTask]:
     root = Path(directory)
-    fixtures = [_load_fixture(path) for path in sorted(root.glob("*.json"))]
+    fixtures = [load_fixture_task(path) for path in sorted(root.glob("*.json"))]
     return fixtures
 
 

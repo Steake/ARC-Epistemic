@@ -1,0 +1,129 @@
+{
+  "task_id": "auto_hypothesis_revision_0cd15cdc",
+  "skill": "Hypothesis Revision Under Contradiction",
+  "philosophical_motivation": "This task is designed to probe a system\u2019s capacity for hypothesis revision under contradiction, embodying Popperian falsificationism and metacognitive monitoring.\n\nThe cognitive tension is between a greedy, local heuristic (Decoy Rule D)\u2014'Just look at the first salient element and generalize from it'\u2014and a global, model-based rule (True Rule T)\u2014'Aggregate statistics over the entire grid and choose the globally most frequent color.'\n\nIn everyday cognition, agents often jump to conclusions using simple local cues rather than computing more expensive global statistics. The first two training examples reward this tendency: D and T produce the same outputs, so an agent can form the hypothesis 'The task is about the first non-zero color' and be entirely vindicated by the data so far.\n\nThe third training example is a critical test in the Popperian sense: it is deliberately constructed to separate D from T. The data in example 3 cannot be reconciled with D, while remaining perfectly compatible with T. The agent must recognize that its prior hypothesis (D) is untenable, and must revise it to a more sophisticated, global rule (T).\n\nThis mirrors scientific theory change: a theory that explains early data can be overthrown by a carefully chosen counterexample that reveals a deeper regularity. The meta-level operation is not merely to compute an answer but to evaluate the consistency of one\u2019s own rule with new evidence, and to adjust that rule accordingly.\n\nThe test example then checks if the system has internalized the revised hypothesis. Because only T extrapolates correctly to the new case, the task directly tests whether the system has truly updated its generative model, rather than clinging to the initially tempting D or memorizing surface patterns.\n\nThus, the task specifically evaluates metacognitive monitoring (noticing that D, which worked before, now fails), Popperian falsificationism (allowing a single decisive counterexample to invalidate a theory), and cognitive flexibility (adopting a more complex, global rule T when the data demand it).",
+  "epistemic_chain_of_custody": "This task is constructed so that any solver that reliably completes it must exercise hypothesis revision under contradiction.\n\n1. Initial ambiguity is enforced: in training examples 1 and 2, distinct rules all fit the data, including Decoy Rule D (select the first non-zero color and its count) and True Rule T (select the most frequent non-zero color and its count). After these two examples, the mapping from data to rule is underdetermined; multiple hypotheses are consistent.\n\n2. Example 3 is a minimal falsifier of D but not of T. In example 3, the first non-zero color differs from the most frequent color, and the provided output uses the most frequent color and its full count. Thus, any hypothesis equivalent to D is logically refuted, while T remains perfectly compatible.\n\n3. A solver cannot rely only on local pattern-matching, because the crucial distinction is global: which summary statistic (first occurrence vs. frequency) drives the transformation. Local rules that ignore the global frequency distribution cannot explain why a later, more frequent color is chosen in example 3.\n\n4. Simple memorization of the three training pairs does not suffice for the test input, which has a novel arrangement of colors and is not a trivial transformation of any training grid. Producing the correct test output requires a generalizable rule that maps any grid to an output, not a lookup table.\n\n5. Formally, consider a hypothesis space containing at least D-like and T-like rules. After examples 1\u20132, both hypotheses remain viable. After example 3, the D-like hypotheses are eliminated because they cannot produce the given output, while T-like hypotheses still fit all data. The solver must therefore shrink its hypothesis set and discard D-like rules, an act of hypothesis revision.\n\n6. The test example is placed precisely in the region where D and T diverge (the first non-zero color is not the most frequent). Any strategy that maintains D, or that ignores global frequencies, will predict the wrong output. Hence, success on the test requires that the solver has actually adopted a frequency-based rule, i.e., has revised its initial hypothesis in light of the contradiction introduced by training example 3.",
+  "train": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "output": [
+        [
+          2,
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          5,
+          0
+        ]
+      ],
+      "output": [
+        [
+          4,
+          4,
+          4
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          7,
+          7,
+          0
+        ],
+        [
+          0,
+          7,
+          7,
+          0
+        ]
+      ],
+      "output": [
+        [
+          7,
+          7,
+          7,
+          7
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          8,
+          8,
+          0
+        ],
+        [
+          8,
+          9,
+          9,
+          9
+        ],
+        [
+          0,
+          0,
+          9,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          9,
+          9,
+          9,
+          9
+        ]
+      ]
+    ]
+  }
+}

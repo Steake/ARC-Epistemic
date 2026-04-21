@@ -1,6 +1,6 @@
 # Competition Submission Documents
 
-This directory packages the minimum document set implied by the Kaggle competition specification in [COMETITION.MD](../COMETITION.MD).
+This directory packages the submission-ready document set and benchmark artifact for the Kaggle entry.
 
 ## Primary track
 
@@ -18,11 +18,8 @@ This is the cleanest fit for the current repository because the implemented meth
 - `AFFILIATIONS_AND_DISCLOSURES.md` — affiliation, authorship, and disclosure section
 - `REFERENCES.md` — citations and source list
 - `SUBMISSION_CHECKLIST.md` — what is complete versus still blocked
-- `OPINION.md` — candid assessment of entry strength
-- `SHORTCOMING_RESPONSE.md` — direct response to each major weakness identified in `OPINION.md`
 - `LICENSE_READINESS.md` — concrete licensing-readiness guidance for the competition
 - `COVER_LETTER.md` — submission cover letter summarizing what the entry claims and why
-- `EPISTEMIC_SOVEREIGNTY.md` — philosophical development methodology: epistemic sovereignty and co-agency
 - `benchmark_package/` — benchmark artifact with 55 tasks, splits, manifest, schema, scripts, and freeze files
 - `benchmark_results/` — generated result artifacts: experiments, quality gates, causal analysis, verdict
 
@@ -39,6 +36,6 @@ The benchmark is methodologically complete:
 
 Remaining blockers before Kaggle submission:
 
-- ✅ **MIT License** committed at repository root
+- ✅ **MIT License** committed at repository root and included in this artifact as `LICENSE`
 - **Kaggle Benchmark attachment format** not yet verified on the live page
 - **optional**: scaling beyond 55 tasks, public Kaggle notebook

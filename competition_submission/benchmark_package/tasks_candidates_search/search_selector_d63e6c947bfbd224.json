@@ -1,0 +1,156 @@
+{
+  "task_id": "search_selector_d63e6c947bfbd224",
+  "train": [
+    {
+      "input": [
+        [
+          3,
+          0,
+          0,
+          5
+        ],
+        [
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "output": [
+        [
+          3,
+          0,
+          0,
+          5
+        ],
+        [
+          3,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          5,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          4,
+          0,
+          4
+        ]
+      ],
+      "output": [
+        [
+          5,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          4,
+          0,
+          4
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          1
+        ]
+      ]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

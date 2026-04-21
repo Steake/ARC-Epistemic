@@ -1,0 +1,150 @@
+{
+  "task_id": "auto_hypothesis_revision_64ea6966",
+  "skill": "Hypothesis Revision Under Contradiction",
+  "philosophical_motivation": "This task is explicitly designed to probe metacognitive monitoring and hypothesis revision under contradiction, in the spirit of Popperian falsificationism.\n\nIn many learning settings, early data admit multiple, mutually incompatible hypotheses. A naive or brittle learner will latch onto the simplest apparent pattern and then persist in applying it, even when later evidence contradicts it. A more cognitively sophisticated system must treat its own current model as a revisable conjecture, continually monitoring for mismatches between prediction and observation and using those mismatches as information about which structural regularities are genuine.\n\nIn this task, the decoy hypothesis \u201cthe output is always the bottom row\u201d is an attractively simple rule that perfectly explains the first two training examples. It uses a purely positional heuristic and ignores all color statistics. The true rule, by contrast, requires a global aggregation over the grid: it identifies the unique color that appears exactly once and then outputs the row containing that color. Both rules fit the initial data, but they embody very different commitments about what features matter\u2014local position versus global uniqueness.\n\nThe third training example is crafted as a Popperian falsifier for the decoy rule. If the system maintains the bottom-row hypothesis, it will predict the wrong output for Example 3. To reconcile this contradiction, the system must either abandon or substantially revise the decoy rule in favor of a model that takes account of global uniqueness. The task thus tests whether the system treats predictive failure as a cue to re-examine its own hypothesis space, rather than merely as noise.\n\nThe held-out test example then serves as a probe of whether the system actually completed this revision. The decoy and true rules diverge on the test input: they produce different candidate outputs, both of which are structurally simple. A solution that still adheres to the bottom-row heuristic after Example 3 will systematically fail, whereas a solution that has internalized the deeper true rule will succeed. In this way, the task operationalizes the cognitive skill of hypothesis revision under contradiction: the ability to notice when one\u2019s current model has been empirically refuted, and to switch to a new model that better explains the full set of observations.",
+  "epistemic_chain_of_custody": "The geometric and combinatorial structure of this task is built so that any system solving it in a training-consistent way must exercise genuine hypothesis revision rather than rely on a single, fixed heuristic.\n\n1. Underdetermination after partial evidence.\n   After observing only the first two training pairs, there are at least two simple, compositional hypotheses that are perfectly consistent with the data:\n   (D) The output is always the bottom row of the input.\n   (T) The output is the row containing the globally unique color (the color that appears exactly once).\n   Both hypotheses are short describable rules; both are deterministic mappings from the input grid to a single-row output; and both match the given outputs. Critically, D ignores color statistics altogether, while T depends crucially on them.\n\n2. Construction of a targeted falsifier.\n   The third training example is constructed so that:\n   - There is still exactly one globally unique color, and the labeled output is the row containing that color (so T remains valid).\n   - That row is no longer the bottom row (so D\u2019s prediction differs from the labeled output).\n   Formally, if f_D and f_T are the functions implementing D and T, the first two examples satisfy\n     f_D(x_i) = f_T(x_i) = y_i  for i = 1,2\n   while the third satisfies\n     f_T(x_3) = y_3  and  f_D(x_3) \u2260 y_3.\n   Thus, any learner that continues to use f_D after the third example is no longer consistent with the full training set.\n\n3. Necessity of hypothesis revision for training-set consistency.\n   Suppose a system begins with D as its working hypothesis (a plausible choice given its simplicity and its fit to the first two examples). When it processes the third example, its internal prediction under D must disagree with the observed label. To become consistent with all three training pairs, the system must either:\n   - Replace D with a different rule (such as T), or\n   - Enrich D into a more complex rule that effectively encodes the behavior of T on all observed inputs.\n   In both cases, the system is performing hypothesis revision: it is not merely tuning parameters within a fixed architecture, but changing the effective mapping class it uses to explain the data.\n\n4. Divergence on the test input.\n   The test grid is constructed so that:\n   - There is exactly one globally unique color, in the top row.\n   - The bottom row is distinct and contains no unique colors.\n   Therefore f_T and f_D produce different outputs on the test:\n     f_T(x_test) \u2260 f_D(x_test).\n   Since the training labels align with f_T rather than f_D, any system that remains committed to D after seeing all training examples will necessarily output the wrong test grid. The only way to succeed on both training and test is to have internalized a rule extensionally equivalent to T after processing the third example.\n\n5. Resistance to narrow pattern-matching and memorization.\n   The particular color values and row positions vary across the examples: the unique color moves from the bottom row (Examples 1\u20132) to an interior row (Example 3) and then to the top row (test). The surrounding non-unique colors also differ in each grid. Consequently, a narrow pattern-matching strategy such as \u201cemit this exact row shape when you see this exact configuration\u201d cannot generalize from the training inputs to the test input, because the test configuration is not a local translation or copy of any training configuration. What transfers is only the abstract rule \u201cidentify the globally unique color and output its row.\u201d\n   While, in principle, a system could memorize this single task instance, the construction ensures that the minimal consistent hypothesis over the four grids must perform the kind of Popperian move the benchmark is intended to test: it must detect that a previously adequate simple rule has been falsified, and it must pivot to a more globally informed rule that accounts for all the evidence.",
+  "train": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          9,
+          2
+        ]
+      ],
+      "output": [
+        [
+          2,
+          2,
+          9,
+          2
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          0,
+          0
+        ],
+        [
+          5,
+          7,
+          5,
+          5
+        ]
+      ],
+      "output": [
+        [
+          5,
+          7,
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          2,
+          2,
+          0
+        ],
+        [
+          4,
+          1,
+          4,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          0
+        ]
+      ],
+      "output": [
+        [
+          4,
+          1,
+          4,
+          4
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          8,
+          8,
+          9,
+          8,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          8,
+          8,
+          9,
+          8,
+          8
+        ]
+      ]
+    ]
+  }
+}

@@ -5,16 +5,18 @@
 | Field | Value |
 | --- | --- |
 | split | all |
-| generated_at_utc | 2026-03-19T12:14:20.316080+00:00 |
-| task_count | 55 |
-| manifest_hash_sha256 | 36c82b8ad2ff05fcfdeaf80d7e103f0ad2a3432b1db4d5ff602ffb44c54a9a39 |
-| split_hash_sha256 | 3642faa413e4340e9d301e3fe0daa39edcb023377aad39a5a1d3fbe8fb41c791 |
+| generated_at_utc | 2026-03-25T03:59:25.828841+00:00 |
+| task_count | 303 |
+| manifest_hash_sha256 | a1840b65bbc2a58995bb9cf47bd34aaa57d659165ddcecf3b902e1fd916aa68f |
+| split_hash_sha256 | 7705d467a5f9c7c0eaab416e24d9c4f1cb662735bcbb6ba362a8cf6e23457280 |
 
 ## Family Counts
 
 | Family | Count |
 | --- | --- |
-| control | 12 |
-| diversity_sensitive | 15 |
-| refinement_composition | 14 |
-| selector_divergence | 14 |
+| causal_disentanglement | 50 |
+| control | 50 |
+| diversity_sensitive | 50 |
+| hypothesis_revision | 50 |
+| refinement_composition | 50 |
+| selector_divergence | 53 |

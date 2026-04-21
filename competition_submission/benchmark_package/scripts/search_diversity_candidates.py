@@ -165,7 +165,7 @@ def _with_distractors(grid: Grid, count: int) -> Grid:
 def _build_crop_candidate(symmetry: str) -> tuple[str, list[tuple[Grid, Grid]], Grid, Grid, str] | None:
     transform = crop_transform(background=BACKGROUND)
     train: list[tuple[Grid, Grid]] = []
-    for _ in range(2):
+    for _ in range(globals().get("NUM_TRAIN", 2)):
         patch = _make_patch(symmetry=symmetry, force_asymmetric=False)
         grid = _place_patch(patch)
         if RNG.random() < 0.65:
@@ -217,7 +217,7 @@ def _build_largest_object_candidate(symmetry: str) -> tuple[str, list[tuple[Grid
 def _build_translate_candidate(symmetry: str) -> tuple[str, list[tuple[Grid, Grid]], Grid, Grid, str] | None:
     transform = translate_to_origin_transform(background=BACKGROUND)
     train = []
-    for _ in range(2):
+    for _ in range(globals().get("NUM_TRAIN", 2)):
         patch = _make_patch(symmetry=symmetry, force_asymmetric=False)
         grid = _place_patch(patch)
         output = transform(grid)

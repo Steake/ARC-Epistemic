@@ -1,0 +1,27 @@
+{
+  "task_id": "control_rotate90_c",
+  "train": [
+    {
+      "input": [[1, 2, 0], [3, 4, 5]],
+      "output": [[3, 1], [4, 2], [5, 0]]
+    },
+    {
+      "input": [[6, 0], [7, 8], [9, 1]],
+      "output": [[9, 7, 6], [1, 8, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[2, 0, 3], [4, 5, 6]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[4, 2], [5, 0], [6, 3]]
+    ],
+    "ranking_prefix": ["rotate90"],
+    "notes": "Scaled control task: dense rectangular rotate90 mapping with no intended selector ambiguity.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

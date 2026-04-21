@@ -1,12 +1,24 @@
 from __future__ import annotations
-
+import hashlib
 import json
 import random
+import sys
 from pathlib import Path
 from typing import Any
 
+# Setup PYTHONPATH for solver/eval relative to this script
+ROOT_PKG = Path(__file__).resolve().parents[3]
+if str(ROOT_PKG) not in sys.path:
+    sys.path.insert(0, str(ROOT_PKG))
+
 from arc_epistemic.eval.epistemic_redesign import _frozen_task_method_rows
 from arc_epistemic.eval.fixtures import FixtureTask
+
+from arc_epistemic.solver.transforms import (
+    color_map_transform,
+    crop_transform,
+    translate_to_origin_transform,
+)
 from arc_epistemic.primitives.symmetry import (
     flip_horizontal,
     flip_vertical,
@@ -14,13 +26,16 @@ from arc_epistemic.primitives.symmetry import (
     rotate180,
     rotate270,
 )
-from arc_epistemic.solver.parser import Example, Task, TestCase
-from arc_epistemic.solver.transforms import color_map_transform, translate_to_origin_transform, crop_transform
+from arc_epistemic.solver.parser import Example, Task, TestCase, parse_task
 from arc_epistemic.utils.grid import Grid
+from arc_epistemic.solver.agents import FULL_COAGENCY_CONFIG, run_coagency_loop
+
+# Define baseline constants
+BACKGROUND = 0
+RNG = random.Random(42)
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "candidate_control_tasks.json"
-RNG = random.Random(45)
 BACKGROUND = 0
 
 
@@ -89,7 +104,7 @@ def generate_color_candidate() -> tuple[str, list[tuple[Grid, Grid]], Grid, Grid
     """Color remapping — deterministic, no shape change, unambiguous."""
     mapping = _random_mapping()
     transform = color_map_transform(mapping)
-    train_inputs = [_nonempty_sparse_grid(), _nonempty_sparse_grid(), _nonempty_sparse_grid()]
+    train_inputs = [_nonempty_sparse_grid() for _ in range(globals().get("NUM_TRAIN", 3))]
     test_input = _nonempty_sparse_grid()
     train = [(g, transform(g)) for g in train_inputs]
     expected = transform(test_input)
@@ -117,7 +132,7 @@ def _translate_canvas() -> Grid:
 def generate_translate_candidate() -> tuple[str, list[tuple[Grid, Grid]], Grid, Grid, str]:
     """Translate to origin — unambiguous when 3 examples all show offset→origin."""
     transform = translate_to_origin_transform(background=BACKGROUND)
-    train_inputs = [_translate_canvas(), _translate_canvas(), _translate_canvas()]
+    train_inputs = [_translate_canvas() for _ in range(globals().get("NUM_TRAIN", 3))]
     test_input = _translate_canvas()
     train = [(g, transform(g)) for g in train_inputs]
     expected = transform(test_input)
@@ -142,7 +157,7 @@ def _padded_object_grid(size: int = 5) -> Grid:
 def generate_crop_candidate() -> tuple[str, list[tuple[Grid, Grid]], Grid, Grid, str]:
     """Crop to content — unambiguous when output clearly shrinks."""
     transform = crop_transform(background=BACKGROUND)
-    train_inputs = [_padded_object_grid(), _padded_object_grid(), _padded_object_grid()]
+    train_inputs = [_padded_object_grid() for _ in range(globals().get("NUM_TRAIN", 3))]
     test_input = _padded_object_grid()
     train = [(g, transform(g)) for g in train_inputs]
     expected = transform(test_input)
@@ -169,7 +184,7 @@ def generate_symmetry_candidate() -> tuple[str, list[tuple[Grid, Grid]], Grid, G
         ("rotate270", rotate270),
     ]
     name, sym_fn = RNG.choice(transforms)
-    train_inputs = [_symmetry_grid(), _symmetry_grid(), _symmetry_grid()]
+    train_inputs = [_symmetry_grid() for _ in range(globals().get("NUM_TRAIN", 3))]
     test_input = _symmetry_grid()
     train = [(g, sym_fn(g)) for g in train_inputs]
     expected = sym_fn(test_input)
@@ -182,7 +197,7 @@ def generate_symmetry_candidate() -> tuple[str, list[tuple[Grid, Grid]], Grid, G
 
 def generate_identity_candidate() -> tuple[str, list[tuple[Grid, Grid]], Grid, Grid, str]:
     """Identity transform — easiest possible control."""
-    train_inputs = [_nonempty_sparse_grid(), _nonempty_sparse_grid(), _nonempty_sparse_grid()]
+    train_inputs = [_nonempty_sparse_grid() for _ in range(globals().get("NUM_TRAIN", 3))]
     test_input = _nonempty_sparse_grid()
     train = [(g, g) for g in train_inputs]
     expected = test_input
@@ -217,13 +232,37 @@ def score_candidate(task_id: str, candidate: tuple[str, list[tuple[Grid, Grid]],
 
 
 def good(record: dict[str, Any]) -> bool:
-    """Control tasks: all selectors agree and all are correct."""
+    """Control tasks: all selectors agree AND zero aliasing (Specification-First)."""
     methods = record["methods"]
+    
+    # 1. Basic Agreement
     outputs = {methods[k]["selected_output_fingerprint"] for k in ("M0", "M2", "M3")}
     if len(outputs) != 1:
         return False
     if not all(methods[k]["correct"] for k in ("M0", "M2", "M3")):
         return False
+        
+    # 2. Zero Aliasing Audit (Topological Invariant)
+    # We must run the actual coagency loop to see if multiple valid rules exist.
+    payload = record["payload"]
+    task = parse_task(record["task_id"], payload)
+    
+    result = run_coagency_loop(task, config=FULL_COAGENCY_CONFIG)
+    ranked = result.ranked_hypotheses
+    
+    unique_outputs = set()
+    valid_hypotheses = [h for h in ranked if h.contradiction_count == 0]
+    
+    for h in valid_hypotheses:
+        for t in task.test:
+            out = h.transform(t.input)
+            if out:
+                unique_outputs.add(out.cache_key())
+                
+    # Requirement: Exactly ONE unique output possible across all valid hypotheses
+    if len(unique_outputs) != 1:
+        return False
+
     return True
 
 

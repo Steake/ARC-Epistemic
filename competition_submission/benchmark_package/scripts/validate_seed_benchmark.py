@@ -1,9 +1,10 @@
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
-from arc_epistemic.eval.fixtures import load_fixture_tasks
+from arc_epistemic.eval.fixtures import load_fixture_tasks, load_fixture_task
 from arc_epistemic.eval.epistemic_redesign import load_manifest
 
 
@@ -14,6 +15,30 @@ MANIFEST_PATH = ROOT / "family_manifest.seed_v0.json"
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--task", type=str, help="Validate a single task file")
+    args = parser.parse_args()
+
+    if args.task:
+        task_path = Path(args.task)
+        try:
+            fixture = load_fixture_task(task_path)
+            if not fixture.expected_outputs:
+                print(f"Error: {task_path.name} is missing expected outputs")
+                return 1
+            # Check for epistemic fields
+            with open(task_path, 'r') as f:
+                data = json.load(f)
+                missing = [field for field in ["philosophical_motivation", "epistemic_chain_of_custody", "skill"] if field not in data]
+                if missing:
+                    print(f"Error: {task_path.name} is missing epistemic metadata: {missing}")
+                    return 1
+            print(f"Task {task_path.name} is valid.")
+            return 0
+        except Exception as e:
+            print(f"Error validating {task_path.name}: {e}")
+            return 1
+
     fixtures = load_fixture_tasks(TASK_DIR)
     task_ids = {fixture.task_id for fixture in fixtures}
     if len(task_ids) != len(fixtures):

@@ -1,0 +1,105 @@
+{
+  "task_id": "search_selector_2cca1771f690d7d7",
+  "train": [
+    {
+      "input": [
+        [
+          5,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          4
+        ]
+      ],
+      "output": [
+        [
+          5,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          4
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

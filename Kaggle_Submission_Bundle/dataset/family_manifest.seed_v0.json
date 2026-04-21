@@ -1,0 +1,2005 @@
+{
+  "benchmark": "arc_epistemic_seed_v0",
+  "entries": [
+    {
+      "task_id": "control_identity_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Pilot control identity task."
+    },
+    {
+      "task_id": "control_rotate90_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear symmetry transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Pilot control rotate90 task."
+    },
+    {
+      "task_id": "control_color_map_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear color remapping",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Reauthored control task; now an explicit no-ambiguity control item intended to keep selector disagreement at zero."
+    },
+    {
+      "task_id": "control_tile_2x2_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear repeat-factor inference",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Pilot control tiling task."
+    },
+    {
+      "task_id": "control_translate_to_origin_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear geometry transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Reauthored control task; now an explicit no-ambiguity control item intended to keep selector disagreement at zero."
+    },
+    {
+      "task_id": "control_largest_object_a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear object extraction",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Pilot control largest-object task."
+    },
+    {
+      "task_id": "control_identity_b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear identity transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit identity mapping intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_rotate180_b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear symmetry transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit rotate180 mapping intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_tile_2x2_b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear repeat-factor inference",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit 2x2 tiling intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_largest_object_b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear object extraction",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; largest-object extraction intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_identity_c",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear identity transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit identity mapping intended to stay selector-stable."
+    },
+    {
+      "task_id": "control_rotate90_c",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear symmetry transform",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Scaled control expansion item; explicit rotate90 mapping intended to stay selector-stable."
+    },
+    {
+      "task_id": "selector_divergence_symmetry_trap_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Pilot task; mechanism label is provisional and subject to empirical validation."
+    },
+    {
+      "task_id": "selector_divergence_rotate180_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the exact rule is rotate180, but multiple candidate outputs survive and only output-level aggregation recovers the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item; authored to elicit an M0-versus-M2 split without depending on diversity-aware reranking."
+    },
+    {
+      "task_id": "selector_divergence_translate_origin_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "translate_to_origin remains exact, but a flipped alternative survives strongly enough that output aggregation must arbitrate",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_translate_origin_coalition_b",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "translate_to_origin exactness competes with reflected outputs that survive the bounded hypothesis pool",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_translate_origin_coalition_c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "partial alignment in training leaves the single-best selector brittle while the translate_to_origin coalition stays correct",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "crop_to_content should be recovered by output-level coalition support rather than the top-ranked no-op hypothesis",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_b",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "crop_to_content should defeat the untrimmed canvas output once coalition support is aggregated",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "crop_to_content exactness is visible only after removing a zero border that keeps multiple output classes alive",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_d",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "crop_to_content must win a contested selector race against the full-canvas alternative",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_crop_coalition_e",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "singleton-content cropping is exact but only the output coalition, not the single-best hypothesis, selects it",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 selector-divergence expansion item."
+    },
+    {
+      "task_id": "selector_divergence_flip_h_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the latent rule is flip_horizontal, but horizontally symmetric training grids let identity also survive, so only output-mass aggregation resolves the coalition on the asymmetric test input",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Specification-first authored task covering flip_horizontal transform class. Anti-reverse-fit: grids designed before solver evaluation."
+    },
+    {
+      "task_id": "selector_divergence_flip_v_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the latent rule is flip_vertical, but vertically symmetric training grids let identity also survive, so only output-mass aggregation resolves the coalition on the asymmetric test input",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Specification-first authored task covering flip_vertical transform class. Anti-reverse-fit: grids designed before solver evaluation."
+    },
+    {
+      "task_id": "selector_divergence_rotate90_coalition_a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the latent rule is rotate90, but rotate180-symmetric training grids let rotate270 also produce the same output on training, so rotate90 and rotate270 form competing coalitions that diverge on the asymmetric test",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Specification-first authored task covering rotate90 transform class. Anti-reverse-fit: grids designed before solver evaluation."
+    },
+    {
+      "task_id": "selector_divergence_rotate180_coalition_b",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "the latent rule is rotate180, but single-row training inputs make flip_horizontal indistinguishable from rotate180, so only the multi-row test input breaks the tie via output-mass aggregation",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes",
+      "intended_small_margin_expected": "yes",
+      "notes": "Specification-first authored task adding a second rotate180 variant with a distinct ambiguity source (flip_h confusion). Anti-reverse-fit: grids designed before solver evaluation."
+    },
+    {
+      "task_id": "diversity_sensitive_consensus_a",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Pilot task; mechanism label is provisional and subject to empirical validation."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_a",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content is correct, but mass-only output aggregation overweights largest_object until cross-family coalition diversity is considered",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item; authored so M3 corrects an M2 mistake without needing margin-gated refinement."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_b",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_c",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "a narrow crop-versus-object coalition race is resolved correctly only when output diversity is rewarded",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_d",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "symmetric-looking crop examples keep a misleading object-extraction output alive until diversity-aware coalition support breaks the tie",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_translate_origin_consensus_a",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "translate_to_origin is exact, but mass-only selection drifts toward a symmetry-aligned alternative until diversity-aware selection restores the centered coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_translate_origin_consensus_b",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "translate_to_origin survives only after diversity-aware output competition beats a brittle reflected alternative",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Seed-v0 diversity-sensitive expansion item."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_e",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_f",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_g",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_h",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_i",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_j",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_k",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "translate_to_origin survives only after diversity-aware output competition beats a brittle reflected alternative",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "diversity_sensitive_crop_consensus_l",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "crop_to_content retains the right answer, but object-centric mass competes strongly enough that only diversity-aware reranking picks the correct coalition",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "yes_m2_m3",
+      "intended_small_margin_expected": "yes",
+      "notes": "Scaled diversity expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate_crop_a",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Pilot task; intended as a composition stressor rather than a final benchmark item."
+    },
+    {
+      "task_id": "refinement_composition_flip_horizontal_crop_a",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-symmetry composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_rotate90_crop_b",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate90 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_c",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_flip_vertical_crop_d",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-flip_vertical composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_rotate270_crop_e",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate270 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Seed-v0 refinement-composition expansion item; authored from systematic search to keep composed hypotheses alive in both frozen and native runs."
+    },
+    {
+      "task_id": "refinement_composition_flip_horizontal_crop_b",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-flip_horizontal composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate270_crop_f",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate270 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_g",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_flip_vertical_crop_h",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-flip_vertical composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_flip_horizontal_crop_c",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-flip_horizontal composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_h",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_i",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "refinement_composition_rotate180_crop_j",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "crop-plus-rotate180 composition should be selected over either primitive alone",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Scaled refinement expansion item; promoted from audited candidate search."
+    },
+    {
+      "task_id": "auto_control_b509f69a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_b670a1ff",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_0a7d41f9",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_5f6e3ff8",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_4660c09f",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_26f31f37",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_26d0e348",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_afa80243",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_3ad13935",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_3dd4f01e",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_df2d489a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_2670f740",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_7b9cb3b2",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_10a8c371",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_904968d7",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_5bed36d5",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_401cfb85",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_eb5550ea",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_fd6ddf8b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_51e85cdb",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_ebf35d7f",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_f6efd3fb",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_cdba0831",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_f31af70a",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_763ad77d",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_5bf1a4d3",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_eb4e0d32",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_e71292d2",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_a728fb56",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_aa6f2343",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_38d9fdef",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_44f64b3b",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_78fdae13",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_22ae2e50",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_d24ffc4c",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_f5d261f4",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_5704f862",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_control_2387060f",
+      "family": "control",
+      "intended_primary_mechanism": "single-clear transform with no meaningful selector divergence",
+      "intended_multiple_hypotheses_expected": "low",
+      "intended_multiple_output_classes_expected": "low",
+      "intended_selector_disagreement_expected": "no",
+      "intended_small_margin_expected": "no",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_ab22518c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_cec30c5e",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_2932fe83",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_1e4cf123",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_f79c9779",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_e7a0c9ef",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_9735f5a9",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_5b8dd701",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_d070df0c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_3b0e1b92",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_698a2767",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_8b926423",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_66198e1e",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_cdb39734",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_0b3745a0",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_cf1c2b9f",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_c500603f",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_8e6bdadb",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_4170e284",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_2ef7ff5d",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_f85dcc0b",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_adec8829",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_1a3302c3",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_b34efb20",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_0d07756c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_a7855b4f",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_312f815c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_078c9def",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_3dbbff5c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_f273558c",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_bf5d532a",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_af4f8339",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_708d8e3d",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_24f5495f",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_1e2d6ff0",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_selector_divergence_f95b3d48",
+      "family": "selector_divergence",
+      "intended_primary_mechanism": "symmetry-compatible training examples leave multiple latent explanations alive before the asymmetric test case",
+      "intended_multiple_hypotheses_expected": "high",
+      "intended_multiple_output_classes_expected": "high",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_8109887c",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_b96f3073",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_9bf7eb46",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_cfa3fcec",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_fd495a7d",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_18d4664f",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_bd1e4734",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_b4a25dd9",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_3849eb30",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_c55f25ea",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_c517bcb7",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_a8f54ae7",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_d82f4f85",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_ec37c9a7",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_df0d8f59",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_037e2453",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_02587caa",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_cb3c2b27",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_1152c977",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_d8425e32",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_206dd33a",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_a12896fc",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_15cf3c10",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_17a8c07d",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_9f89bbca",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_3c266c89",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_838ea6d1",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_bce14b55",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_0b8af6a4",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_e7e7677b",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_c2a1b20b",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_f6df305f",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_8ce7727d",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_491f8005",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_diversity_sensitive_038c9007",
+      "family": "diversity_sensitive",
+      "intended_primary_mechanism": "object-focused output may receive corroboration from more than one hypothesis lineage",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_e834845d",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_6ab0387a",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_9e67d9b7",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_ce8d25af",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_c154dbde",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_2012f8de",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_1b0f0222",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_2403f0a9",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_991092cc",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_35f6757c",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_a536d148",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_53903c59",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_c1045472",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_4da2fe3a",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_80a2167e",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_86d51a6f",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_de3922b5",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_c7fd3acb",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_a678cfe2",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_c3dfdde7",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_7132b1e5",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_c15d81cb",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_400f66fd",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_fbcc27d5",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_bde7f3f1",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_19d85e36",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_8f21eeed",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_223385f0",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_c7651843",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_78f717af",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_1419bfb8",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_3ed8c295",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Automatically authored via Top-Down LLM Specification Pipeline."
+    },
+    {
+      "task_id": "auto_refinement_composition_b2ff5f82",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Manually authored to break the N=197 LLM spatial-bounding blindspot limit."
+    },
+    {
+      "task_id": "auto_refinement_composition_9a2ca20c",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Manually authored to break the N=197 LLM spatial-bounding blindspot limit."
+    },
+    {
+      "task_id": "auto_refinement_composition_e6e1731e",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Manually authored to break the N=197 LLM spatial-bounding blindspot limit."
+    },
+    {
+      "task_id": "auto_refinement_composition_90388014",
+      "family": "refinement_composition",
+      "intended_primary_mechanism": "composition of symmetry and crop should matter more than either primitive alone",
+      "intended_multiple_hypotheses_expected": "moderate",
+      "intended_multiple_output_classes_expected": "moderate",
+      "intended_selector_disagreement_expected": "possible",
+      "intended_small_margin_expected": "possible",
+      "notes": "Manually authored to break the N=197 LLM spatial-bounding blindspot limit."
+    }
+  ]
+}

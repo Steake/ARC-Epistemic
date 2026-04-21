@@ -1,0 +1,119 @@
+{
+  "task_id": "search_diversit_f5ad36b21040c3d7",
+  "train": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          2
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          4,
+          0
+        ],
+        [
+          7,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ]
+    ],
+    "ranking_prefix": [],
+    "notes": "Diversity search candidate: crop_to_content with rotate180-ambiguous training and asymmetric test.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

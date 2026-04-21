@@ -2,7 +2,7 @@
 
 ## Current result status
 
-The repository contains a fifty-five-task seed benchmark (`arc_epistemic_seed_v0`) and generated result reports under `competition_submission/benchmark_results/seed_v0/`.
+The repository contains a fifty-five-task seed benchmark (`arc_epistemic_seed_v0`) and generated result reports under `benchmark_results/seed_v0/`.
 
 All four mechanism-family quality gates pass. The overall methodology status is `valid`. The epistemic process verdict is `proven_strongly`.
 
@@ -93,7 +93,6 @@ The epistemic process verdict is `proven_strongly` with `high` conviction.
 2. **Overall M3 does not beat M0**: M3 frozen overall (0.764) is lower than M0 frozen overall (0.782). The metacognitive selector wins on the families designed to test it, but the aggregate is slightly worse because of refinement-composition regression. This is honest and reported, not hidden.
 3. **Efficiency claim is inconclusive**: M4 saves compute but at a solve-rate cost. The benchmark reports this as `inconclusive` rather than claiming an efficiency win.
 4. **Single solver**: All results are from the repository's own solver. No external models have been evaluated on this benchmark yet.
-5. **Single solver**: All results are from the repository's own solver. No external models have been evaluated on this benchmark yet.
 
 ## Conclusion
 

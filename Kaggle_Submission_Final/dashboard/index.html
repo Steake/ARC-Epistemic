@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epistemic ARC v2 - Latent Intelligence Explorer</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Dependencies: PapaParse (CSV parsing) & ApexCharts (Beautiful visualisations) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+</head>
+<body class="dark-theme">
+    
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+
+    <main class="container glass-panel">
+        <header class="header">
+            <div>
+                <h1 class="gradient-text">Epistemic ARC v2</h1>
+                <p class="subtitle">Exploring Latent Intelligence through Diversity-Aware Consensus</p>
+            </div>
+            
+            <div id="drop-zone" class="upload-zone">
+                <input type="file" id="file-input" accept=".csv, .json" hidden>
+                <div class="upload-content">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" class="upload-icon">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="upload-text">Upload Results (CSV or JSON)</span>
+                    <span class="upload-sub">Drop file here or click to browse</span>
+                </div>
+            </div>
+        </header>
+
+        <section id="dashboard" class="dashboard-hidden">
+            <!-- Top Hero Stats -->
+            <div class="stats-grid">
+                <div class="stat-card glass-panel">
+                    <div class="stat-title">Total Tasks Analyzed</div>
+                    <div class="stat-value" id="stat-total">-</div>
+                    <div class="stat-trend" id="stat-sources">-</div>
+                </div>
+                <div class="stat-card glass-panel highlight-card">
+                    <div class="stat-title">M3 Relative Lift</div>
+                    <div class="stat-value gradient-text" id="stat-lift">-</div>
+                    <div class="stat-trend">improvement over greedy M0</div>
+                </div>
+                <div class="stat-card glass-panel">
+                    <div class="stat-title">Epistemic Recoveries</div>
+                    <div class="stat-value recovery-text" id="stat-recoveries">-</div>
+                    <div class="stat-trend">M0 Failed → M3 Succeeded</div>
+                </div>
+                <div class="stat-card glass-panel">
+                    <div class="stat-title">Honest Falsifications</div>
+                    <div class="stat-value false-text" id="stat-falsifications">-</div>
+                    <div class="stat-trend">M0 Succeeded → M3 Failed</div>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts-layout">
+                <div class="chart-card glass-panel wide">
+                    <h3 class="chart-title">Overall Methodology Comparison</h3>
+                    <p class="chart-desc">Direct comparison of Greedy Decoding (M0) vs Diversity-Aware Consensus (M3)</p>
+                    <div id="overall-chart"></div>
+                </div>
+
+                <div class="chart-card glass-panel">
+                    <h3 class="chart-title">Impact by Task Source</h3>
+                    <div id="source-chart"></div>
+                </div>
+
+                <div class="chart-card glass-panel wide">
+                    <h3 class="chart-title">Epistemic Family Breakdown (Synthetic Tasks)</h3>
+                    <p class="chart-desc">Isolating deduction bottlenecks across specific synthetic logical topologies</p>
+                    <div id="family-chart"></div>
+                </div>
+            </div>
+            
+        </section>
+
+        <!-- Loading / Error States -->
+        <div id="loading" class="state-overlay hidden">
+            <div class="spinner"></div>
+            <p>Crunching the epistemic data...</p>
+        </div>
+        <div id="error-msg" class="error-msg hidden"></div>
+        
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

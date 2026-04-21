@@ -1,0 +1,129 @@
+{
+  "task_id": "search_refineme_240e6a569fad596c",
+  "train": [
+    {
+      "input": [
+        [
+          9,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        [
+          0,
+          9,
+          9,
+          3
+        ],
+        [
+          9,
+          0,
+          9,
+          9
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          8,
+          8,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          8,
+          8,
+          4
+        ],
+        [
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ]
+      ]
+    ],
+    "ranking_prefix": [],
+    "notes": "Refinement-composition search candidate: rotate90 followed by crop_to_content.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

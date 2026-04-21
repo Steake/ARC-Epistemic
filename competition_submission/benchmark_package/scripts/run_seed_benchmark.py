@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
 
@@ -21,6 +22,7 @@ from arc_epistemic.eval.epistemic_redesign import (
     run_frozen_experiment,
     run_native_experiment,
     summarize_experiment,
+    task_epistemic_detail_markdown,
     task_level_attribution_markdown,
     verdict_markdown,
 )
@@ -46,10 +48,14 @@ def _write_text(path: Path, text: str) -> None:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--split", type=str, default="all", help="Split to run")
+    args = parser.parse_args()
+
+    split_name = args.split
     entries = load_manifest(MANIFEST_PATH)
     fixtures = load_fixture_tasks(TASK_DIR)
 
-    split_name = "all"
     split_path = SPLIT_DIR / f"{split_name}.json"
     freeze_payload = build_freeze_manifest(split_name, split_path, MANIFEST_PATH)
     _write_json(FREEZE_DIR / f"{split_name}.freeze_manifest.json", freeze_payload)
@@ -98,6 +104,7 @@ def main() -> int:
     _write_text(RESULTS_DIR / "output_selection_causal_analysis.md", output_selection_causal_markdown(causal))
     _write_text(RESULTS_DIR / "efficiency_gating_analysis.md", efficiency_gating_markdown(efficiency))
     _write_text(RESULTS_DIR / "task_level_epistemic_attribution.md", task_level_attribution_markdown(attribution))
+    _write_text(RESULTS_DIR / "task_epistemic_details.md", task_epistemic_detail_markdown(split_fixtures))
     _write_text(RESULTS_DIR / "benchmark_quality_gates.md", quality_gates_markdown(quality_gates))
     _write_text(RESULTS_DIR / "epistemic_process_verdict.md", verdict_markdown(verdict))
     _write_text(RESULTS_DIR / "method_setup_experiment_summary.md", method_setup_summary_markdown(method_summary))

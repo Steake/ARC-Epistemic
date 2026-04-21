@@ -153,7 +153,7 @@ SYMMETRIES: tuple[tuple[str, callable], ...] = (
 def _build_symmetry_crop_candidate(transform_name: str, transform: callable) -> tuple[str, list[tuple[Grid, Grid]], Grid, Grid, str] | None:
     """symmetry → crop: the original composition family."""
     train: list[tuple[Grid, Grid]] = []
-    for _ in range(2):
+    for _ in range(globals().get("NUM_TRAIN", 2)):
         patch = _make_patch(force_asymmetric=False)
         grid = _place_patch(patch)
         if RNG.random() < 0.7:
@@ -186,7 +186,7 @@ def _build_colormap_symmetry_candidate(sym_name: str, sym_fn: callable) -> tuple
         return sym_fn(cmap(g))
 
     train: list[tuple[Grid, Grid]] = []
-    for _ in range(2):
+    for _ in range(globals().get("NUM_TRAIN", 2)):
         patch = _make_patch(force_asymmetric=False)
         grid = _place_patch(patch, canvas_size=3)
         output = composed(grid)
@@ -211,7 +211,7 @@ def _build_symmetry_translate_candidate(sym_name: str, sym_fn: callable) -> tupl
         return translate(sym_fn(g))
 
     train: list[tuple[Grid, Grid]] = []
-    for _ in range(2):
+    for _ in range(globals().get("NUM_TRAIN", 2)):
         patch = _make_patch(force_asymmetric=False)
         grid = _place_patch(patch)
         if RNG.random() < 0.5:

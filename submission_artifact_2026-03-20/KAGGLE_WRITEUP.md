@@ -46,9 +46,9 @@ The key measurement is not just solve rate. It is whether output-level selection
 
 This benchmark asks the model not to overcommit to a _single latent rule_, as well as asking the decidedly sharper, "how does the model reason over _contested outputs_".
 
-The benchmark is not simply another ARC set. Its central design claim is that the decision object matters. If a model or solver only ranks latent hypotheses, it can discard _coalition evidence_ for the _same output_. This constitutes a waste of epistemic option space. By refocusing the benchmark around output-level decisions, we operationalise this waste. There is substantial metacognitive agility to be gained by centering the approach around output classes, output entropy, top-2 margin, selector disagreement, and selective refinement under contestation.
+The benchmark is not simply another ARC set. Its central design claim is that the decision object matters. If a model or solver only ranks latent hypotheses, it can discard _coalition evidence_ for the _same output_. This constitutes a measurable loss of evidence. By refocusing the benchmark around output-level decisions, we operationalise this loss. There are empirically demonstrable improvements to be gained by centering the approach around output classes, output entropy, top-2 margin, selector disagreement, and selective refinement under contestation.
 
-In short, we operationalise the ideas of epistemic sovereignty and metacognitive co-authorship into the dataset to embed these desirable cognitive traits into the evaluation.
+In short, we explicitly operationalise output-level epistemic selection across carefully designed mechanism families.
 
 ## Current pilot evidence
 
@@ -91,13 +91,13 @@ The codebase already contains:
 The benchmark is functional and passes all its own gates. The remaining gaps are:
 
 - **Scale**: 55 tasks is a strong mechanism-focused benchmark but not a large dataset. Scaling to 100+ tasks would strengthen the statistical case.
-- **License**: the repository has no license file. The competition requires open-source licensing for winning entries.
+- **License scope**: the repository now includes an MIT `LICENSE`. If the competition expects a separate data-license declaration for task JSON files, that should be made explicit in the upload materials.
 - **Kaggle upload packaging**: the final Kaggle Benchmark attachment format has not been verified on the live competition page.
 - **External validation**: no independent team has reproduced the results.
 
 ## Current submission posture
 
-The entry has a working benchmark that passes all its own methodology gates and yields a `proven_strongly` verdict. The central empirical claim — that output-level metacognitive selection has an independent causal effect — is supported by statistically significant evidence. The benchmark also honestly reports where its thesis fails (refinement-composition regression) and where claims are inconclusive (efficiency). The remaining gaps are scale, licensing, Kaggle formatting, and external validation — none of which are conceptual or methodological blockers.
+The entry has a working benchmark that passes all its own methodology gates and yields a `proven_strongly` verdict. The central empirical claim — that output-level metacognitive selection has an independent causal effect — is supported by statistically significant evidence. The benchmark also honestly reports where its thesis fails (refinement-composition regression) and where claims are inconclusive (efficiency). The remaining gaps are scale, Kaggle formatting, and external validation — none of which are conceptual or methodological blockers.
 
 ## Why M3 does not (and should not) beat M0 overall
 

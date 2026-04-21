@@ -1,0 +1,27 @@
+{
+  "task_id": "selector_divergence_translate_origin_coalition_b",
+  "train": [
+    {
+      "input": [[0, 2, 2], [0, 2, 2], [0, 2, 2]],
+      "output": [[2, 2, 0], [2, 2, 0], [2, 2, 0]]
+    },
+    {
+      "input": [[0, 0, 4], [0, 0, 0], [0, 0, 1]],
+      "output": [[4, 0, 0], [0, 0, 0], [1, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0], [0, 0, 0], [3, 3, 3]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[3, 3, 3], [0, 0, 0], [0, 0, 0]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence task: translate_to_origin is exact on all examples, but reflected outputs remain competitive enough that output aggregation is required.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

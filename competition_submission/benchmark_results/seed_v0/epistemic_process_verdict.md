@@ -1,21 +1,21 @@
 # Epistemic Process Verdict
 
-- Status: `proven_strongly`
-- Conviction level: `high`
-- Uncertainty causal effect: `proven_strongly`
+- Status: `methodologically_inconclusive`
+- Conviction level: `methodologically_inconclusive`
+- Uncertainty causal effect: `methodologically_inconclusive`
 - Efficiency gain: `inconclusive`
-- Output-selection answer changes: `24`
-- Diversity-aware answer changes: `22`
+- Output-selection answer changes: `0`
+- Diversity-aware answer changes: `2`
 
 ## Summary
 
-blind_holdout_v5 passed the mechanism-exercise gates. Uncertainty verdict: proven_strongly. Efficiency verdict: inconclusive.
+Methodologically inconclusive: the benchmark quality gates were not passed, so the intended uncertainty mechanism was not exercised strongly enough for a thesis-facing claim.
 
 ## Proven strongly
-- diversity-aware coalition support has an independent causal effect on diversity_sensitive tasks
+- none
 
 ## Suggestive
-- margin-gated refinement savings are visible but not yet a decisive efficiency claim
+- none
 
 ## Falsified
-- diversity-aware selection is not a generally safe replacement for refinement-composition tasks on this benchmark
+- none

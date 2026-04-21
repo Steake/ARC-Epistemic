@@ -1,0 +1,25 @@
+{
+  "task_id": "diversity_sensitive_translate_origin_consensus_a",
+  "train": [
+    {
+      "input": [[0, 0, 0, 0, 0], [2, 2, 2, 0, 0], [2, 6, 2, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]],
+      "output": [[2, 2, 2, 0, 0], [2, 6, 2, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+    },
+    {
+      "input": [[0, 0, 5, 5, 5], [0, 0, 5, 2, 5], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]],
+      "output": [[5, 5, 5, 0, 0], [5, 2, 5, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 2, 2, 2], [0, 0, 2, 2, 2], [0, 0, 0, 2, 2]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [[[2, 2, 2, 0, 0], [2, 2, 2, 0, 0], [0, 2, 2, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]],
+    "ranking_prefix": [],
+    "notes": "Diversity-sensitive seed item: translate_to_origin is exact, but mass-only selection drifts toward a symmetry output until diversity-aware ranking re-centers the coalition.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

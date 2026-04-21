@@ -9,7 +9,6 @@
 - [x] results / insights / conclusions section written
 - [x] affiliations / disclosures section written
 - [x] references section written
-- [x] candid opinion memo included
 
 ## Still required before an actual Kaggle submission
 
@@ -25,10 +24,10 @@
 - [ ] verify exact Kaggle Benchmark attachment format on the live page
 - [ ] verify daily submission cap on the live page
 - [ ] verify team-size and team-merger constraints on the live page
-- [ ] prepare and upload the actual Kaggle Benchmark attachment artifact
+- [ ] archive and upload this prepared Kaggle Benchmark attachment artifact
 - [ ] optionally: scale benchmark beyond 55 tasks
 - [ ] optionally: create a public Kaggle notebook demonstration
 
 ## Recommendation
 
-The benchmark is methodologically complete and passes all its own gates. The hard blocker is licensing. The remaining items are formatting and optional scale-up. Submit once the license is committed and Kaggle formatting is verified.
+The benchmark is methodologically complete and passes all its own gates. Licensing is no longer the blocker: the artifact now includes the MIT license. The remaining items are Kaggle formatting checks and optional scale-up. Submit once the live-page formatting constraints are verified.

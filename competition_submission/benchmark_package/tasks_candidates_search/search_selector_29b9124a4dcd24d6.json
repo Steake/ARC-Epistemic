@@ -1,0 +1,120 @@
+{
+  "task_id": "search_selector_29b9124a4dcd24d6",
+  "train": [
+    {
+      "input": [
+        [
+          3,
+          0,
+          5
+        ],
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ],
+      "output": [
+        [
+          3,
+          0,
+          5
+        ],
+        [
+          2,
+          0,
+          4
+        ],
+        [
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ],
+      "output": [
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          3,
+          2
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          5
+        ]
+      ]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence coalition: crop_to_content matches identity on spanning training, small test breaks degeneracy.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

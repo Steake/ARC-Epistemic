@@ -127,49 +127,29 @@ If a search script finds an interesting candidate:
 
 This keeps the benchmark from becoming a disguised regression suite for one implementation.
 
-## Family-specific authoring guidance
+## Family-specific authoring guidance: Strict Topological Definitions
+
+To ensure the benchmark measures task structure rather than reverse-engineered solver heuristics, family labels are assigned based on strict, observable topological and structural properties of the input-output grid transformations. A task's family is a property of the visual logic, not of any solver's intermediate hypothesis state.
 
 ### `control`
 
-Controls should be simple, exact, and selector-stable.
-
-Desired properties:
-
-- low ambiguity
-- no intended `M0→M2` disagreement
-- no intended `M2→M3` disagreement
-- easy human verification of the rule
+**Topological Definition**: The transformation involves exactly one unambiguous mapping from input to output objects, colors, or spatial relations. The topological structure contains no aliasing (e.g., rigid translation without occlusion, strict 1:1 color mapping).
+**Purpose**: To verify that the baseline selection mechanism is stable when structural ambiguity is zero.
 
 ### `selector_divergence`
 
-These tasks should create cases where output-level coalition support matters.
-
-Desired properties:
-
-- multiple plausible latent hypotheses
-- at least two plausible output classes
-- a realistic path for `M0` and `M2` to disagree
-- correctness gain attributable to output-level selection rather than arbitrary noise
+**Topological Definition**: The grid transformation contains *structural aliasing*. The input grids lack sufficient constraints to uniquely define a single valid output geometry. For example, a shape could be logically interpreted as either rotating 90 degrees or reflecting across an axis, both satisfying the training examples, but resulting in divergent test outputs.
+**Purpose**: To create a task where raw latent-rule ranking (M0) is fragile because multiple structurally valid interpretations exist, requiring output-level coalition voting (M2) to aggregate evidence across the aliased rules.
 
 ### `diversity_sensitive`
 
-These tasks should create cases where output-mass alone is brittle and diversity-aware selection improves the decision.
-
-Desired properties:
-
-- several hypotheses supporting a wrong but redundant output cluster
-- a correct output supported by more diverse evidence
-- reproducible `M2→M3` disagreement
+**Topological Definition**: The grid transformation contains *asymmetric structural aliasing*. One wrong test output can be reached via multiple procedurally distinct but structurally redundant rules. The correct test output requires a highly constrained, non-redundant structural manipulation (e.g., ray-casting or geometric intersection).
+**Purpose**: To defeat pure output-mass voting (M2), which becomes trapped in the redundant "wrong" cluster. It requires diversity-aware selection (M3) to recognize that the correct output is supported by a more structurally diverse set of rules rather than a uniform echo chamber of trivial aliases.
 
 ### `refinement_composition`
 
-These tasks should require additional composition pressure without being mere search explosions.
-
-Desired properties:
-
-- clear compositional structure
-- credible contestation before refinement
-- refinement pressure that is targeted rather than unlimited
+**Topological Definition**: The transformation requires *nested or sequential topological operations* (e.g., extract enclosed shapes, *then* tile them). The intermediate manifold state is not provided in the training examples.
+**Purpose**: To force a combinatorial expansion of the hypothesis space. It serves as an adversarial condition where early output-level selection (M3) often fragments and regresses, demonstrating the limits of the epistemic selector when the structural search depth exceeds a single composition layer.
 
 ## Audit rules for future expansions
 

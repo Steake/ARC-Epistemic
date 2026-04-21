@@ -1,20 +1,14 @@
 {
-  "conviction_level": "high",
-  "diversity_changed_answer": 22,
+  "conviction_level": "methodologically_inconclusive",
+  "diversity_changed_answer": 2,
   "efficiency_gain": "inconclusive",
-  "falsified": [
-    "diversity-aware selection is not a generally safe replacement for refinement-composition tasks on this benchmark"
-  ],
-  "generated_at_utc": "2026-03-19T12:14:25.544798+00:00",
-  "output_selection_changed_answer": 24,
-  "proven_strongly": [
-    "diversity-aware coalition support has an independent causal effect on diversity_sensitive tasks"
-  ],
-  "selector_divergence_exercised": true,
-  "status": "proven_strongly",
-  "suggestive": [
-    "margin-gated refinement savings are visible but not yet a decisive efficiency claim"
-  ],
-  "summary": "blind_holdout_v5 passed the mechanism-exercise gates. Uncertainty verdict: proven_strongly. Efficiency verdict: inconclusive.",
-  "uncertainty_causal_effect": "proven_strongly"
+  "falsified": [],
+  "generated_at_utc": "2026-03-24T22:34:19.789868+00:00",
+  "output_selection_changed_answer": 0,
+  "proven_strongly": [],
+  "selector_divergence_exercised": false,
+  "status": "methodologically_inconclusive",
+  "suggestive": [],
+  "summary": "Methodologically inconclusive: the benchmark quality gates were not passed, so the intended uncertainty mechanism was not exercised strongly enough for a thesis-facing claim.",
+  "uncertainty_causal_effect": "methodologically_inconclusive"
 }

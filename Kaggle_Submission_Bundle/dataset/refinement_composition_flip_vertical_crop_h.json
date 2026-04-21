@@ -1,0 +1,25 @@
+{
+  "task_id": "refinement_composition_flip_vertical_crop_h",
+  "train": [
+    {
+      "input": [[0, 5, 0, 0, 0], [0, 0, 2, 5, 0], [0, 0, 5, 5, 0], [0, 0, 5, 5, 0], [0, 4, 0, 0, 0]],
+      "output": [[4, 0, 0], [0, 5, 5], [0, 5, 5], [0, 2, 5], [5, 0, 0]]
+    },
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 2, 0, 0], [1, 0, 2, 2, 0], [0, 0, 2, 0, 6], [0, 0, 0, 0, 0]],
+      "output": [[0, 0, 2, 0, 6], [1, 0, 2, 2, 0], [0, 0, 2, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0, 6, 0], [0, 0, 6, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 3], [0, 0, 9, 0, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [[[9, 0, 0], [0, 0, 3], [0, 0, 0], [6, 0, 0], [0, 6, 0]]],
+    "ranking_prefix": [],
+    "notes": "Scaled refinement task: crop_to_content followed by flip_vertical should matter more than either primitive alone.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

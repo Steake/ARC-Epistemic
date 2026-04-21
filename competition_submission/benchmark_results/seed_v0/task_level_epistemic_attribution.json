@@ -1,17 +1,142 @@
 [
   {
-    "category": "all_agree_correct",
+    "category": "all_agree_incorrect",
+    "frozen_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "frozen_selector_disagreement_m0_m2": false,
+    "frozen_selector_disagreement_m2_m3": false,
+    "manifest_family": "causal_disentanglement",
+    "native_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "native_selector_disagreement_m0_m2": false,
+    "native_selector_disagreement_m2_m3": false,
+    "task_id": "auto_causal_disentanglement_41fb1cbb"
+  },
+  {
+    "category": "all_agree_incorrect",
+    "frozen_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "frozen_selector_disagreement_m0_m2": false,
+    "frozen_selector_disagreement_m2_m3": false,
+    "manifest_family": "hypothesis_revision",
+    "native_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "native_selector_disagreement_m0_m2": false,
+    "native_selector_disagreement_m2_m3": false,
+    "task_id": "auto_hypothesis_revision_900a0977"
+  },
+  {
+    "category": "all_agree_incorrect",
+    "frozen_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "frozen_selector_disagreement_m0_m2": false,
+    "frozen_selector_disagreement_m2_m3": true,
+    "manifest_family": "hypothesis_revision",
+    "native_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "native_selector_disagreement_m0_m2": false,
+    "native_selector_disagreement_m2_m3": true,
+    "task_id": "auto_hypothesis_revision_c503e267"
+  },
+  {
+    "category": "all_agree_incorrect",
+    "frozen_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "frozen_selector_disagreement_m0_m2": false,
+    "frozen_selector_disagreement_m2_m3": false,
+    "manifest_family": "selector_divergence",
+    "native_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "native_selector_disagreement_m0_m2": false,
+    "native_selector_disagreement_m2_m3": false,
+    "task_id": "auto_selector_divergence_78d69f84"
+  },
+  {
+    "category": "all_agree_incorrect",
+    "frozen_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "frozen_selector_disagreement_m0_m2": false,
+    "frozen_selector_disagreement_m2_m3": false,
+    "manifest_family": "selector_divergence",
+    "native_correctness": {
+      "M0": false,
+      "M1": false,
+      "M2": false,
+      "M3": false,
+      "M4": false,
+      "R_anchor": false
+    },
+    "native_selector_disagreement_m0_m2": false,
+    "native_selector_disagreement_m2_m3": false,
+    "task_id": "auto_selector_divergence_9e82dd2f"
+  },
+  {
+    "category": "diversity_hurt",
     "frozen_correctness": {
       "M0": true,
       "M1": true,
       "M2": true,
-      "M3": true,
+      "M3": false,
       "M4": true,
       "R_anchor": true
     },
     "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
+    "frozen_selector_disagreement_m2_m3": true,
+    "manifest_family": "selector_divergence",
     "native_correctness": {
       "M0": true,
       "M1": true,
@@ -22,7 +147,7 @@
     },
     "native_selector_disagreement_m0_m2": false,
     "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_color_map_a"
+    "task_id": "auto_selector_divergence_dd3f8c1f"
   },
   {
     "category": "all_agree_correct",
@@ -72,1306 +197,6 @@
     },
     "native_selector_disagreement_m0_m2": false,
     "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_identity_b"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_identity_c"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_largest_object_a"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_largest_object_b"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_rotate180_b"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
     "task_id": "control_rotate90_a"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_rotate90_c"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_tile_2x2_a"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_tile_2x2_b"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "control",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "control_translate_to_origin_a"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "diversity_sensitive_consensus_a"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_a"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_b"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_c"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_d"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_e"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_f"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_g"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_h"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_i"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_j"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_k"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_crop_consensus_l"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "diversity_sensitive_translate_origin_consensus_a"
-  },
-  {
-    "category": "diversity_aware_only_gain",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "diversity_sensitive",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "diversity_sensitive_translate_origin_consensus_b"
-  },
-  {
-    "category": "diversity_hurt",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "refinement_composition_flip_horizontal_crop_a"
-  },
-  {
-    "category": "diversity_hurt",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "refinement_composition_flip_horizontal_crop_b"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "refinement_composition_flip_horizontal_crop_c"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "refinement_composition_flip_vertical_crop_d"
-  },
-  {
-    "category": "diversity_hurt",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "refinement_composition_flip_vertical_crop_h"
-  },
-  {
-    "category": "refinement_anchor_best",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "refinement_composition_rotate180_crop_c"
-  },
-  {
-    "category": "refinement_anchor_best",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": false,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": false,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "refinement_composition_rotate180_crop_g"
-  },
-  {
-    "category": "diversity_hurt",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "refinement_composition_rotate180_crop_h"
-  },
-  {
-    "category": "diversity_hurt",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "refinement_composition_rotate180_crop_i"
-  },
-  {
-    "category": "diversity_hurt",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": true,
-    "task_id": "refinement_composition_rotate180_crop_j"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "refinement_composition_rotate270_crop_e"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "refinement_composition_rotate270_crop_f"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "refinement_composition_rotate90_crop_b"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "refinement_composition",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "refinement_composition_rotate_crop_a"
-  },
-  {
-    "category": "epistemic_package_gain",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_crop_coalition_a"
-  },
-  {
-    "category": "epistemic_package_gain",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_crop_coalition_b"
-  },
-  {
-    "category": "epistemic_package_gain",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_crop_coalition_c"
-  },
-  {
-    "category": "epistemic_package_gain",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_crop_coalition_d"
-  },
-  {
-    "category": "epistemic_package_gain",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_crop_coalition_e"
-  },
-  {
-    "category": "all_agree_incorrect",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_flip_h_coalition_a"
-  },
-  {
-    "category": "all_agree_incorrect",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_flip_v_coalition_a"
-  },
-  {
-    "category": "epistemic_package_gain",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_rotate180_coalition_a"
-  },
-  {
-    "category": "margin_gated_only_gain",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": false,
-      "M3": false,
-      "M4": true,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": false,
-      "M3": false,
-      "M4": true,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_rotate180_coalition_b"
-  },
-  {
-    "category": "all_agree_incorrect",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": true,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": false,
-      "M3": false,
-      "M4": false,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_rotate90_coalition_a"
-  },
-  {
-    "category": "all_agree_correct",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": false,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": true,
-      "M3": true,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": false,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_symmetry_trap_a"
-  },
-  {
-    "category": "persistent_failure",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": false,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": false,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_translate_origin_coalition_a"
-  },
-  {
-    "category": "persistent_failure",
-    "frozen_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": false,
-      "R_anchor": false
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": false,
-      "M1": false,
-      "M2": true,
-      "M3": true,
-      "M4": false,
-      "R_anchor": false
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_translate_origin_coalition_b"
-  },
-  {
-    "category": "output_selection_hurt",
-    "frozen_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "frozen_selector_disagreement_m0_m2": true,
-    "frozen_selector_disagreement_m2_m3": false,
-    "manifest_family": "selector_divergence",
-    "native_correctness": {
-      "M0": true,
-      "M1": true,
-      "M2": false,
-      "M3": false,
-      "M4": true,
-      "R_anchor": true
-    },
-    "native_selector_disagreement_m0_m2": true,
-    "native_selector_disagreement_m2_m3": false,
-    "task_id": "selector_divergence_translate_origin_coalition_c"
   }
 ]

@@ -1,0 +1,159 @@
+{
+  "task_id": "search_selector_364449480b771b34",
+  "train": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          4
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ],
+      "output": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          4
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ]
+      ],
+      "output": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence coalition: flip_horizontal matches identity on symmetric training, asymmetric test breaks degeneracy.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

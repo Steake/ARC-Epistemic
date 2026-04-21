@@ -98,7 +98,7 @@ The benchmark package exists and is functional:
 
 Remaining gaps before submission:
 
-- no repository license (hard blocker)
+- MIT license is included; only Kaggle live-page formatting and upload verification remain
 - Kaggle Benchmark attachment format not yet verified on the live competition page
 - scaling beyond 55 tasks would strengthen the statistical case
 - no external model evaluation beyond the repository's own solver

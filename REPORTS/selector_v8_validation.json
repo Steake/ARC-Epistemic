@@ -1,0 +1,46 @@
+{
+  "control": null,
+  "epistemic": {
+    "model": "Model B (epistemic)",
+    "families": {
+      "causal_disentanglement": {
+        "n": 50,
+        "correct": 1,
+        "rate": 0.02
+      },
+      "control": {
+        "n": 225,
+        "correct": 225,
+        "rate": 1.0
+      },
+      "diversity_sensitive": {
+        "n": 225,
+        "correct": 225,
+        "rate": 1.0
+      },
+      "hypothesis_revision": {
+        "n": 50,
+        "correct": 6,
+        "rate": 0.12
+      },
+      "refinement_composition": {
+        "n": 225,
+        "correct": 225,
+        "rate": 1.0
+      },
+      "selector_divergence": {
+        "n": 225,
+        "correct": 185,
+        "rate": 0.8222
+      }
+    },
+    "overall": {
+      "n": 1000,
+      "correct": 867,
+      "rate": 0.867
+    },
+    "evaluated_at_utc": "2026-03-30T16:06:19.386503+00:00"
+  },
+  "generated_at_utc": "2026-03-30T16:06:19.542463+00:00",
+  "note": "Model B evaluated with two-pass SWITCH/STAY selector inference."
+}

@@ -7,5 +7,5 @@
 - Methodology status: valid
 - Verdict status: proven_strongly
 
-This is a pilot benchmark result set. It proves the benchmark package, manifests, and reporting pipeline are real.
-It does not by itself establish final competition-level benchmark quality.
+This result set demonstrates that the packaged benchmark, manifests, and reporting pipeline are real and reproducible.
+It is seed-scale evidence for the current release rather than the final word on benchmark scale.

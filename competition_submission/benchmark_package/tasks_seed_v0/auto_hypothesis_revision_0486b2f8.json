@@ -1,0 +1,152 @@
+{
+  "task_id": "auto_hypothesis_revision_0486b2f8",
+  "skill": "Hypothesis Revision Under Contradiction",
+  "philosophical_motivation": "This task is designed to test hypothesis revision under contradiction. The first two training examples are compatible with a simple global rule: after encountering the first colored cell in a row, fill every cell to its right with that color (a suffix flood). A learner that favors minimal, greedy patterns will naturally adopt this hypothesis.\n\nHowever, the third example is engineered as a falsifying instance: the first colored cell now has multiple cells to its right, yet only the immediately adjacent right cell is filled in the output. This contradicts the global suffix-filling rule while remaining consistent with a more nuanced local rule: copy the first colored cell's value only into the next cell to the right if it is empty, and leave all other cells unchanged.\n\nTo solve the task, a system must detect that its initial, simpler hypothesis no longer fits all the data, abandon or refine that hypothesis, and adopt the local one-step duplication rule instead. The test case then requires applying this refined rule to a longer row with a new color, demonstrating that the system has internalized the abstract, revised rule rather than memorizing specific input-output pairs. In this way, the task operationalizes Popperian falsificationism and metacognitive monitoring: success depends on the ability to recognize and respond to explicit counterevidence by revising one's model of the transformation.",
+  "epistemic_chain_of_custody": "1. Initial underdetermination: From the first two training examples, at least two distinct rules explain the observed mappings: (a) the decoy rule D that fills all cells to the right of the first non-zero in each row, and (b) the true rule T that fills only the immediately right-adjacent zero cell. Both rules produce identical outputs on these examples, and D is the simpler, greedier rule.\n\n2. Explicit falsification: The third training example introduces a row where the first colored cell has more than one cell to its right. Under D, all of those cells must be filled; under T, only the closest right neighbor is filled. The provided output matches T and contradicts D. Thus, any system that maintains D as a valid global hypothesis after processing example 3 will necessarily mis-predict that example.\n\n3. Necessity of hypothesis revision: To accommodate all three training examples, the system must discard or downgrade D and adopt a refined hypothesis equivalent to T. This is a genuine hypothesis revision step, triggered by direct contradiction between prior expectations and new evidence.\n\n4. Guard against local patching: The test example uses a longer row length and a new color. Simple memorization or ad-hoc patching based on the exact patterns in the training set cannot reliably determine the correct behavior for this new configuration. Only a rule that abstracts over row length and color, and that encodes the constraint 'copy the first non-zero value into exactly one right-adjacent zero cell,' can correctly generate the test output.\n\n5. Divergence of D and T on test: On the test input, D and T lead to different predictions: D floods all cells to the right, while T modifies only a single cell. Because D has already been falsified by training example 3, a rational system must choose T. Hence, producing the correct test output is formally contingent on having revised the initial greedy hypothesis in light of contradictory evidence.\n\nIn sum, the structure of the training and test grids guarantees that success requires metacognitive monitoring of hypotheses, detection of contradiction, and a subsequent revision to a more accurate rule, rather than mere rote pattern-matching.",
+  "train": [
+    {
+      "input": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0
+        ]
+      ],
+      "output": [
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          5
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        [
+          0,
+          0,
+          7,
+          7
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        [
+          0,
+          4,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          0,
+          3,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    ]
+  }
+}

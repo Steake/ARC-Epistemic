@@ -18,14 +18,14 @@ This directory turns the competition entry from a pure solver narrative into a c
 Current family counts in `seed_v0`:
 
 - control: 12
-- selector_divergence: 10
+- selector_divergence: 14
 - diversity_sensitive: 15
 - refinement_composition: 14
 
 ## What this solves
 
-This package directly addresses the complaint that the repository looked more like a solver than a benchmark. It now contains a concrete pilot benchmark artifact, not just a method description.
+This package provides the concrete benchmark artifact for the submission: authored tasks, declared mechanism families, frozen manifests, and runnable validation/evaluation scripts.
 
 ## What this does not solve yet
 
-This is still a **seed-scale** benchmark, not the final competition benchmark. The current release is now methodologically valid across all declared families, but it still needs more total tasks, a larger blind holdout, and stronger competition-grade packaging. Its role is to make the benchmark concrete, runnable, auditable, and extensible.
+This is a **mechanism-focused, seed-scale** benchmark release. It is methodologically valid across all declared families and is fully runnable and auditable as packaged here. A larger task pool and deeper holdout would strengthen the entry further, but the benchmark itself is already concrete, testable, and reviewable.

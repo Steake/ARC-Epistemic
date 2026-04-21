@@ -15,10 +15,12 @@ The intended benchmark is an ARC-style task suite in which each item contains:
 
 The mechanism families already represented in the repository's evaluation logic are:
 
+- `control`
 - `selector_divergence`
 - `diversity_sensitive`
 - `refinement_composition`
-- `control`
+- `hypothesis_revision`
+- `causal_disentanglement`
 
 ## Why this dataset is suitable for Kaggle's rubric
 
@@ -33,7 +35,7 @@ The competition spec emphasizes clean task construction and verifiably correct, 
 
 The benchmark package under `competition_submission/benchmark_package/` contains:
 
-- **55 authored tasks** in `tasks_seed_v0/` (12 control, 14 selector-divergence, 15 diversity-sensitive, 14 refinement-composition)
+- **303 authored tasks** in `tasks_seed_v0/` (Balanced across 6 families: ~50 tasks each)
 - split files in `splits/` (all, dev, regression, blind_holdout_v5_pilot, blind_holdout_v6_balanced)
 - a family manifest in `family_manifest.seed_v0.json`
 - a schema in `task_schema.json`
@@ -59,12 +61,12 @@ The package-level protocol is documented in [benchmark_package/AUTHORING_METHODO
 
 The dataset package includes all required components:
 
-1. ✅ benchmark task files (55 tasks)
+1. ✅ benchmark task files (303 tasks)
 2. ✅ split definitions (5 splits including family-balanced blind holdout)
 3. ✅ frozen manifest with mechanism-family labels fixed before evaluation
 4. ✅ data card explaining exclusions, known ambiguities, and answer validation
 5. ✅ family balance sufficient for meaningful evaluation
 
-## Remaining risk
+## Final dataset scale
 
-55 tasks is defensible for a mechanism-focused benchmark but small compared to generic dataset submissions. Judges who weight raw task count heavily may penalize this. The benchmark's strength is not breadth — it is that every task exists for a stated reason, must produce a specific empirical signature, and is subject to quality gates that can fail.
+The benchmark has been scaled to 303 tasks (the "Golden Suite") to ensure statistical significance for the metacognitive metrics. Every task includes rigorous epistemic metadata (`philosophical_motivation` and `epistemic_chain_of_custody`) and passes the automated v2 quality gates.

@@ -1,0 +1,27 @@
+{
+  "task_id": "selector_divergence_crop_coalition_c",
+  "train": [
+    {
+      "input": [[0, 0, 0, 4], [2, 2, 1, 4], [2, 2, 1, 1], [2, 2, 0, 0]],
+      "output": [[0, 0, 0, 4], [2, 2, 1, 4], [2, 2, 1, 1], [2, 2, 0, 0]]
+    },
+    {
+      "input": [[0, 1, 1, 0], [0, 0, 0, 0], [0, 0, 0, 4], [1, 1, 0, 0]],
+      "output": [[0, 1, 1, 0], [0, 0, 0, 0], [0, 0, 0, 4], [1, 1, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0, 0], [0, 0, 4, 0], [0, 0, 4, 0], [0, 0, 0, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[4], [4]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence task: crop_to_content reduces the test case to the exact central bar, while the single-best selector remains attracted to the untrimmed canvas.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "task_id": "auto_hypothesis_revision_84ffb917",
+  "skill": "Hypothesis Revision Under Contradiction",
+  "philosophical_motivation": "The cognitive skill targeted here is hypothesis revision under contradiction: the ability to monitor one\u2019s own current model of a pattern, detect when new evidence falsifies that model, and flexibly adopt a more adequate alternative. This is closely related to Popperian falsificationism and metacognitive monitoring.\n\nFrom a Popperian perspective, an intelligent system should not merely fit a rule to past data; it should be organized such that its rules are exposed to refutation by future observations. In this task, the \u201cdecoy\u201d rule (D: always output the first row) is a natural, structurally simple hypothesis that perfectly explains the first two training examples. A system that greedily compresses the data with a simplest-possible rule will find D attractive. However, D is not the true generative structure of the task.\n\nThe third training example plays the role of a critical test. It is chosen specifically so that D predicts the wrong outcome but the deeper \u201ctrue\u201d rule (T: output the unique row containing marker color 9) makes the correct prediction. This mirrors the logic of scientific theory testing: we seek observations that discriminate competing hypotheses.\n\nCognitively, an agent that retains D in the face of the third example is exhibiting a form of rigidity or model persistence. It is failing the basic norm of rational update: when a deterministic hypothesis is contradicted by ground truth, that hypothesis must be revised or discarded. To succeed, the agent must (a) detect the contradiction between D and the third example, and (b) actively search for a new rule that simultaneously explains all three trainings. This is not merely pattern extension; it is an explicit change in hypothesis space.\n\nMoreover, the \u201ctrue\u201d rule T requires the agent to recognize that certain colors are semantically privileged\u2014they function as markers, not merely as filler. The task thereby also tests whether the agent can re-interpret previously ignored aspects of the scene (the presence of 9) as structurally central once its earlier hypothesis fails. This is a hallmark of cognitive flexibility: revisiting earlier data with a new interpretive lens in light of disconfirming evidence.\n\nThus the task operationalizes hypothesis revision under contradiction: the agent must reject an initially plausible but falsified hypothesis and adopt a new, more structured one that accounts for all available data and then generalizes correctly to the test case.",
+  "epistemic_chain_of_custody": "1. Explicit competing hypotheses:\n   - Decoy D: \u201cThe output is always a copy of the first row of the input grid.\u201d\n   - True rule T: \u201cThe output is a copy of the unique row that contains at least one cell of marker color 9.\u201d\n\n2. Construction of Train 1 and Train 2:\n   - In both grids, the row that contains 9 is intentionally placed as row 0.\n   - Therefore, for these cases, D and T are extensionally identical: both select the first row, which is also the unique 9-containing row.\n   - A purely empirical learner that only sees Train 1 and 2 has no observational reason to prefer T over D. If anything, description length favors D: it refers only to index position, not color semantics.\n\n3. Why D is a \u201cgreedy\u201d structural attractor:\n   - D does not need to look inside the rows at all; it is a purely positional transformation (\u201ctake the top row\u201d).\n   - Many superficial statistics (width, number of non-zero elements, presence of twin rows, etc.) suggest no need to treat color 9 specially if one stops after Train 2. This matches the intended decoy property: a simple, highly compressive rule that fits early data.\n\n4. Construction of Train 3 as a falsifying instance:\n   - Train 3 is engineered so that:\n     - There is still exactly one row containing 9 (row 2).\n     - There is again a \u201ctwin\u201d row with identical shape but with 9 replaced by a filler color (row 3).\n     - The first row (row 0) is now a different, uniform filler row with no 9s.\n   - The ground-truth output is the 9-containing row (row 2), in line with T.\n   - Under D, the predicted output would be row 0, which does not match the provided training output.\n   - Thus, any system that had implicitly adopted D must now recognize that D is contradicted by observed data.\n\n5. Necessity of hypothesis revision:\n   - After processing Train 3, any valid deterministic rule consistent with all three examples must satisfy:\n     - (a) It selects row 0 in Train 1.\n     - (b) It selects row 0 in Train 2.\n     - (c) It selects row 2 in Train 3.\n   - Any position-only rule like \u201calways take the first row\u201d or \u201calways take the topmost non-zero row\u201d is impossible, because the indices required (0,0,2) cannot be expressed as a uniform positional function.\n   - The presence of carefully constructed twin rows (the 9-row and its non-9 clone) excludes many alternative simple content-based rules. For example:\n     - \u201cChoose the row that has a particular non-zero pattern\u201d fails, as both the 9-row and its twin share that pattern except for the 9 color.\n     - \u201cChoose the row with maximal count of non-zero entries\u201d can be falsified by construction (we can and do ensure that non-9 twins and some filler rows have equal or greater non-zero counts where needed).\n   - The color 9 is the only feature that is both:\n     - Distinctively present in the chosen row.\n     - Structurally consistent across all three training examples.\n   - Hence, a compact rule consistent with all training data must reference the presence of 9.\n\n6. Why this compels use of the targeted skill:\n   - The agent must:\n     - Detect that its previously sufficient rule (D) no longer matches the data on Train 3 (metacognitive monitoring).\n     - Abandon or repair D rather than trying to force-fit it (Popperian falsification acceptance).\n     - Search for an alternative hypothesis that:\n       - Explains all three existing examples.\n       - Simple enough to be cognitively natural.\n     - Recognize that treating 9 as a marker unified all cases: the unique row containing 9 is exactly the labeled output in all three trainings.\n   - This process is not mere memorization: memorizing the three input-output pairs does not define an output for the novel test grid.\n   - It is also not satisfied by a vague pattern-matching heuristic like \u201csomehow pick a salient row\u201d because:\n     - The twin-row construction means both the marked row and its twin are equally salient in shape and position; only the presence of 9 systematically aligns with the outputs.\n     - The test grid introduces new filler color (5) and new ordering of the rows, breaking any rule that overfits particular colors (2,3,4) or row indices from the training set.\n\n7. Generalization to the test case:\n   - In the test grid, the unique 9-row is row 2, and there is again a twin row without 9 (row 3). The first row is a uniform filler and does not contain 9.\n   - A system that retained D, or any index-based variant, will output the first row and be wrong.\n   - A system that has revised its hypothesis to T will locate the 9-row and output it, matching the ground truth.\n   - Thus, correct test performance operationally demonstrates that the system has engaged in hypothesis revision: it abandoned the decoy rule D when counterevidence appeared and adopted a marker-based rule T that better accounts for all evidence.\n\n8. Why narrow pattern-matching or memorization cannot circumvent the skill:\n   - The training inputs and the test input differ in filler colors and in the position of the marked row, so direct template matching is not possible.\n   - The only cross-instance invariant that precisely predicts the true outputs is \u201coutput the unique row containing color 9.\u201d Any alternative rule would either:\n     - Fail on at least one training example, or\n     - Fail on the test example.\n   - Therefore, to succeed, the solver must effectively:\n     - Represent and compare multiple candidate rules.\n     - Use the third example to falsify the simplest decoy.\n     - Retain the more adequate, semantically richer rule that treats 9 as the decisive marker.\n   - This chain of constraints formally embeds the necessity of hypothesis revision under contradiction in the geometry of the grids themselves.",
+  "train": [
+    {
+      "input": [
+        [
+          9,
+          2,
+          0,
+          9
+        ],
+        [
+          2,
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        [
+          9,
+          2,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          9,
+          3,
+          3,
+          9
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        [
+          9,
+          3,
+          3,
+          9
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          4,
+          4,
+          4,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          4,
+          0,
+          9
+        ],
+        [
+          4,
+          4,
+          0,
+          4
+        ]
+      ],
+      "output": [
+        [
+          9,
+          4,
+          0,
+          9
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          5,
+          0,
+          0,
+          5
+        ],
+        [
+          9,
+          5,
+          0,
+          9
+        ],
+        [
+          5,
+          5,
+          0,
+          5
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          9,
+          5,
+          0,
+          9
+        ]
+      ]
+    ]
+  }
+}

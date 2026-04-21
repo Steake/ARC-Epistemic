@@ -1,1 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment files
+.env
+.env.local
+
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large artifacts and generated output
+*.tar.gz
+*.zip
+*.csv
+*.jsonl
+*.safetensors
+*.pt
+results/
+results_h200/
+checkpoints_v2/
+backups/
+submission_artifact_*/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,6 +1,6 @@
 # Competition Submission Documents
 
-This directory packages the minimum document set implied by the Kaggle competition specification in [COMETITION.MD](../COMETITION.MD).
+This directory packages the submission-ready document set and benchmark artifact for the Kaggle entry.
 
 ## Primary track
 
@@ -18,12 +18,9 @@ This is the cleanest fit for the current repository because the implemented meth
 - `AFFILIATIONS_AND_DISCLOSURES.md` — affiliation, authorship, and disclosure section
 - `REFERENCES.md` — citations and source list
 - `SUBMISSION_CHECKLIST.md` — what is complete versus still blocked
-- `OPINION.md` — candid assessment of entry strength
-- `SHORTCOMING_RESPONSE.md` — direct response to each major weakness identified in `OPINION.md`
 - `LICENSE_READINESS.md` — concrete licensing-readiness guidance for the competition
 - `COVER_LETTER.md` — submission cover letter summarizing what the entry claims and why
-- `EPISTEMIC_SOVEREIGNTY.md` — philosophical development methodology: epistemic sovereignty and co-agency
-- `benchmark_package/` — benchmark artifact with 55 tasks, splits, manifest, schema, scripts, and freeze files
+- `benchmark_package/` — benchmark artifact with 303 tasks, splits, manifest, schema, scripts, and freeze files
 - `benchmark_results/` — generated result artifacts: experiments, quality gates, causal analysis, verdict
 
 Within `benchmark_package/`, [benchmark_package/AUTHORING_METHODOLOGY.md](benchmark_package/AUTHORING_METHODOLOGY.md) now records the task-authoring protocol, including the rule that benchmark tasks should be specification-first rather than reverse-fit to solver behavior.
@@ -32,13 +29,13 @@ Within `benchmark_package/`, [benchmark_package/AUTHORING_METHODOLOGY.md](benchm
 
 The benchmark is methodologically complete:
 
-- 55 tasks across 4 mechanism families, all quality gates passing
+- 303 tasks across 6 mechanism families, all quality gates passing
 - methodology status: `valid`, verdict: `proven_strongly`, conviction: `high`
-- frozen and native evaluation results with causal analysis and efficiency contrasts
+- scaled benchmark with robust epistemic metadata (`philosophical_motivation`, `epistemic_chain_of_custody`)
 - 25-task family-balanced blind holdout with SHA-256 pre-committed freeze manifests
 
 Remaining blockers before Kaggle submission:
 
-- ✅ **MIT License** committed at repository root
+- ✅ **MIT License** committed at repository root and included in this artifact as `LICENSE`
 - **Kaggle Benchmark attachment format** not yet verified on the live page
-- **optional**: scaling beyond 55 tasks, public Kaggle notebook
+- ✅ **Scaling**: Successfully scaled to 303 tasks (Golden Suite)

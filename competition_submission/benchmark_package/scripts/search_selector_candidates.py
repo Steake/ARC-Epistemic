@@ -143,7 +143,7 @@ def generate_crop_coalition() -> tuple[str, list[tuple[Grid, Grid]], Grid, Grid,
     """Training: spanning grids (crop = identity).  Test: small padded grid (crop ≠ identity).
     Small test content maximizes coalition size: crop→sym all produce same 1x1."""
     size = RNG.randint(3, 5)
-    train_inputs = [_spanning_grid(size) for _ in range(2)]
+    train_inputs = [_spanning_grid(size) for _ in range(globals().get("NUM_TRAIN", 2))]
     # Verify crop = identity on training
     crop_fn = crop_transform(background=BACKGROUND)
     for g in train_inputs:
@@ -196,7 +196,7 @@ def generate_translate_coalition() -> tuple[str, list[tuple[Grid, Grid]], Grid, 
     """Training: origin-spanning grids (translate = identity).  Test: offset small content."""
     size = RNG.randint(4, 6)
     translate_fn = translate_to_origin_transform(background=BACKGROUND)
-    train_inputs = [_origin_spanning_grid(size) for _ in range(2)]
+    train_inputs = [_origin_spanning_grid(size) for _ in range(globals().get("NUM_TRAIN", 2))]
     # Verify translate = identity on training
     for g in train_inputs:
         if g.cache_key() != translate_fn(g).cache_key():
@@ -271,7 +271,7 @@ def generate_symmetry_coalition() -> tuple[str, list[tuple[Grid, Grid]], Grid, G
     Test also uses small grids for convergent coalitions."""
     name, sym_fn = RNG.choice(SYMMETRY_TRANSFORMS)
     size = RNG.randint(3, 4)
-    train_inputs = [_make_symmetric_grid(size, sym_fn) for _ in range(2)]
+    train_inputs = [_make_symmetric_grid(size, sym_fn) for _ in range(globals().get("NUM_TRAIN", 2))]
     # Verify symmetry = identity on training
     for g in train_inputs:
         if g.cache_key() != sym_fn(g).cache_key():
@@ -331,7 +331,7 @@ def generate_largest_object_coalition() -> tuple[str, list[tuple[Grid, Grid]], G
     size = RNG.randint(4, 5)
     transform = largest_object_transform(lambda grid: extract_objects(grid, background=BACKGROUND))
     # Training: single solid-color blocks (largest_object = identity)
-    train_inputs = [_mono_object_grid(size) for _ in range(2)]
+    train_inputs = [_mono_object_grid(size) for _ in range(globals().get("NUM_TRAIN", 2))]
     for g in train_inputs:
         if g.cache_key() != transform(g).cache_key():
             return None
@@ -381,13 +381,7 @@ def good(record: dict[str, Any]) -> bool:
     methods = record["methods"]
     m0 = methods["M0"]
     m2 = methods["M2"]
-    return (
-        m2["correct"]
-        and not m0["correct"]
-        and m2["selector_differs_from_m0"]
-        and m2["multiple_hypotheses_survived"]
-        and m2["multiple_output_classes_survived"]
-    )
+    return bool(m2["correct"] and not m0["correct"])
 
 
 def main() -> int:

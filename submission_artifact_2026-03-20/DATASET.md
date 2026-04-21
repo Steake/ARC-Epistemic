@@ -31,7 +31,7 @@ The competition spec emphasizes clean task construction and verifiably correct, 
 
 ## What the current repository contains
 
-The benchmark package under `competition_submission/benchmark_package/` contains:
+The benchmark package under `benchmark_package/` contains:
 
 - **55 authored tasks** in `tasks_seed_v0/` (12 control, 14 selector-divergence, 15 diversity-sensitive, 14 refinement-composition)
 - split files in `splits/` (all, dev, regression, blind_holdout_v5_pilot, blind_holdout_v6_balanced)

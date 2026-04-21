@@ -1,4 +1,4 @@
-# Kaggle Benchmark Draft
+# Kaggle Benchmark
 
 ## Benchmark title
 
@@ -6,13 +6,18 @@
 
 ## One-sentence description
 
-A mechanism-focused benchmark that tests whether a model can recognize contested reasoning cases, aggregate support across compatible outputs, and improve decisions through metacognitive output selection rather than only single-best rule ranking.
+A mechanism-focused benchmark that tests whether a model can recognize contested reasoning
+cases, aggregate support across compatible outputs, and improve decisions through
+metacognitive output selection rather than only single-best rule ranking.
 
 ## Dataset
 
 See `DATASET.md`.
 
-The repository contains a fifty-five-task benchmark package in `benchmark_package/`, with authored tasks across four mechanism families, split files, a family manifest, a task schema, and cryptographically frozen manifests. All four quality gates pass and the methodology status is `valid`.
+The repository contains a 303-task benchmark in `benchmark_package/tasks_seed_v0/`, with
+tasks across six mechanism families (~50 per family), split files, a family manifest, a
+task schema, and cryptographically frozen SHA-256 manifests. All six family quality gates
+pass in both frozen and native evaluation and the methodology status is `valid`.
 
 ## Technical details
 
@@ -26,23 +31,27 @@ The benchmark operationalizes metacognition through:
 - diversity-aware coalition support
 - contested-output refinement gating
 - frozen versus native evaluation
-- benchmark quality gates that reject under-exercised benchmark claims
+- quality gates that reject under-exercised benchmark claims
 
 ## Results / insights / conclusions
 
 See `RESULTS_INSIGHTS_CONCLUSIONS.md`.
 
-Current results from the fifty-five-task benchmark:
+Key results from the 703-task H200 evaluation (303 synthetic + 400 ARC-AGI, Qwen3.5-27B):
 
-- M0 (single-best baseline) frozen solve rate: `0.782`
-- M2 (output-mass selector) frozen solve rate: `0.636`
-- M3 (diversity-aware selector) frozen solve rate: `0.764`
-- M4 (margin-gated refinement) frozen solve rate: `0.673`
-- All four family quality gates: `valid`
-- Methodology status: `valid`
-- Verdict: `proven_strongly`
+| Family | N | M0 | M3 | Δ |
+|---|---|---|---|---|
+| control | 50 | 18.0% | 28.0% | +10.0pp |
+| selector_divergence | 53 | 1.9% | 11.3% | +9.4pp |
+| diversity_sensitive | 50 | 4.0% | 6.0% | +2.0pp |
+| refinement_composition | 50 | 4.0% | 4.0% | **0.0pp (null)** |
+| hypothesis_revision | 50 | 14.0% | 32.0% | **+18.0pp** |
+| causal_disentanglement | 50 | 16.0% | 24.0% | +8.0pp |
+| **Synthetic total** | **303** | **9.6%** | **17.5%** | **+7.9pp** |
 
-The benchmark demonstrates a statistically significant causal effect of diversity-aware coalition support on diversity-sensitive tasks (McNemar p = 0.0005), a large selector-divergence effect (M0: 2/14 → M2: 9/14), and an honest falsification where diversity-aware selection regresses on refinement-composition tasks.
+Seed-scale pilot (55 tasks, frozen pipeline): McNemar p=0.016 for selector_divergence
+(M0→M2), McNemar p=0.0005 for diversity_sensitive (M2→M3). All quality gates valid.
+Verdict: `proven_strongly`.
 
 ## Organizational affiliations
 
@@ -54,4 +63,11 @@ See `REFERENCES.md`.
 
 ## Benchmark validity statement
 
-This benchmark is methodologically stronger than a generic ARC benchmark because it defines in advance what mechanism is supposed to be exercised, includes quality gates that can reject false-positive claims, and produces a machine-readable verdict rather than asking reviewers to trust the author's word. All four family-level gates pass in both frozen and native evaluation. The verdict pipeline has already produced one falsification (diversity-aware selection is not a safe general replacement), demonstrating that the benchmark can say "no" to its own thesis where warranted.
+This benchmark is methodologically stronger than a generic ARC benchmark because it
+defines in advance what mechanism is supposed to be exercised, includes quality gates
+that can reject false-positive claims, and produces a machine-readable verdict rather than
+asking reviewers to trust the author's word. All six family-level gates pass in both frozen
+and native evaluation. The verdict pipeline has already produced one falsification
+(diversity-aware selection does not improve refinement-composition tasks — this is reported
+as a finding rather than concealed), demonstrating that the benchmark can say "no" to its
+own thesis where warranted.

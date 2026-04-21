@@ -1,0 +1,114 @@
+{
+  "control": null,
+  "epistemic": {
+    "model": "Base Model (Jackrong/Qwen3.5-9B-Claude-4.6-Opus-Reasoning-Distilled)",
+    "families": {
+      "causal_disentanglement": {
+        "n": 50,
+        "M0": {
+          "correct": 1,
+          "rate": 0.02
+        },
+        "M2": {
+          "correct": 1,
+          "rate": 0.02
+        },
+        "M3": {
+          "correct": 1,
+          "rate": 0.02
+        }
+      },
+      "control": {
+        "n": 225,
+        "M0": {
+          "correct": 225,
+          "rate": 1.0
+        },
+        "M2": {
+          "correct": 225,
+          "rate": 1.0
+        },
+        "M3": {
+          "correct": 225,
+          "rate": 1.0
+        }
+      },
+      "diversity_sensitive": {
+        "n": 225,
+        "M0": {
+          "correct": 224,
+          "rate": 0.9956
+        },
+        "M2": {
+          "correct": 0,
+          "rate": 0.0
+        },
+        "M3": {
+          "correct": 225,
+          "rate": 1.0
+        }
+      },
+      "hypothesis_revision": {
+        "n": 50,
+        "M0": {
+          "correct": 6,
+          "rate": 0.12
+        },
+        "M2": {
+          "correct": 5,
+          "rate": 0.1
+        },
+        "M3": {
+          "correct": 5,
+          "rate": 0.1
+        }
+      },
+      "refinement_composition": {
+        "n": 225,
+        "M0": {
+          "correct": 225,
+          "rate": 1.0
+        },
+        "M2": {
+          "correct": 204,
+          "rate": 0.9067
+        },
+        "M3": {
+          "correct": 132,
+          "rate": 0.5867
+        }
+      },
+      "selector_divergence": {
+        "n": 225,
+        "M0": {
+          "correct": 0,
+          "rate": 0.0
+        },
+        "M2": {
+          "correct": 225,
+          "rate": 1.0
+        },
+        "M3": {
+          "correct": 185,
+          "rate": 0.8222
+        }
+      }
+    },
+    "overall": {
+      "M0": {
+        "correct": 681,
+        "rate": 0.681
+      },
+      "M2": {
+        "correct": 660,
+        "rate": 0.66
+      },
+      "M3": {
+        "correct": 773,
+        "rate": 0.773
+      }
+    },
+    "evaluated_at_utc": "2026-03-28T19:43:08.340762+00:00"
+  },
+  "generated_at_utc": "2026-03-28T19:43:08.340831+00:00"
+}

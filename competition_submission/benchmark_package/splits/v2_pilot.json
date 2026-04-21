@@ -1,0 +1,13 @@
+{
+  "split": "v2_pilot",
+  "task_ids": [
+    "control_identity_a",
+    "control_rotate90_a",
+    "auto_hypothesis_revision_900a0977",
+    "auto_causal_disentanglement_41fb1cbb",
+    "auto_hypothesis_revision_c503e267",
+    "auto_selector_divergence_78d69f84",
+    "auto_selector_divergence_dd3f8c1f",
+    "auto_selector_divergence_9e82dd2f"
+  ]
+}

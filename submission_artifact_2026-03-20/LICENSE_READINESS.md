@@ -2,17 +2,17 @@
 
 ## Current status
 
-The repository now has an **MIT License** at the repository root (`LICENSE`).
+The repository now has an **MIT License** at the repository root (`LICENSE`), and this submission artifact includes the same `LICENSE` file at its own root.
 
 This satisfies the competition's open-source requirement for winning entries. MIT is a standard OSI-approved license that permits unrestricted use, modification, and distribution with attribution.
 
 ## What has been done
 
-The repository now includes licensing-readiness materials in `competition_submission/license_materials/` so the remaining action is a legal choice, not an undefined process problem.
+The repository now includes licensing-readiness materials in `license_materials/` so the remaining action is a disclosure choice, not an undefined process problem.
 
 ## Minimum acceptable next step
 
-✅ Done. MIT License committed at repository root.
+✅ Done. MIT License committed at repository root and included in this artifact.
 
 ## Practical recommendation
 
@@ -30,4 +30,4 @@ MIT License committed at `LICENSE`. This covers the code. Benchmark data (task J
 
 ## What is ready now
 
-The repository is now ready for a fast licensing decision because the decision support and release checklist are written. The remaining gap is owner sign-off, not missing process documentation.
+The repository is now ready for submission from a licensing perspective. The only remaining question is whether the competition expects any benchmark-data-specific wording in addition to the included MIT license.

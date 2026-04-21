@@ -117,6 +117,15 @@ QUALITY_GATE_THRESHOLDS: dict[str, dict[str, int | float]] = {
         "max_selector_disagreement_m0_m2": 0,
         "max_selector_disagreement_m2_m3": 0,
     },
+    "hypothesis_revision": {
+        "min_multiple_hypotheses": 4,
+        "min_selector_disagreement_m0_m1_or_m2": 4,
+        "min_epistemic_scoring_improves_correctness": 4,
+    },
+    "causal_disentanglement": {
+        "min_multiple_hypotheses": 4,
+        "min_nonzero_output_entropy": 4,
+    },
     "overall": {
         "min_nonzero_output_entropy": 24,
         "min_selector_disagreement_m0_m2": 8,
@@ -632,7 +641,7 @@ def build_output_selection_causal_analysis(
     n_bootstrap: int = 2000,
     seed: int = 42,
 ) -> dict[str, Any]:
-    families = [None, "selector_divergence", "diversity_sensitive", "refinement_composition", "control"]
+    families = [None, "selector_divergence", "diversity_sensitive", "refinement_composition", "control", "hypothesis_revision", "causal_disentanglement"]
     analyses: dict[str, Any] = {}
     for label, summary in (("frozen", frozen_summary), ("native", native_summary)):
         family_payload: dict[str, Any] = {}
@@ -749,9 +758,19 @@ def build_benchmark_quality_gates(frozen_summary: dict[str, Any], native_summary
                 for row in rows
                 if not row["methods"]["R_anchor"]["correct"] and row["methods"]["M4"]["correct"]
             ),
+            "epistemic_scoring_improves_correctness": sum(
+                1
+                for row in rows
+                if not row["methods"]["M0"]["correct"] and (row["methods"]["M1"]["correct"] or row["methods"]["M2"]["correct"])
+            ),
+            "selector_disagreement_m0_m1_or_m2": sum(
+                1
+                for row in rows
+                if row["methods"]["M0"]["selected_output_fingerprint"] != row["methods"]["M1"]["selected_output_fingerprint"] or row["methods"]["M0"]["selected_output_fingerprint"] != row["methods"]["M2"]["selected_output_fingerprint"]
+            ),
         }
 
-    families = ["selector_divergence", "diversity_sensitive", "refinement_composition", "control"]
+    families = ["selector_divergence", "diversity_sensitive", "refinement_composition", "control", "hypothesis_revision", "causal_disentanglement"]
     payload: dict[str, Any] = {"generated_at_utc": _now_utc(), "frozen": {}, "native": {}}
     overall_valid = True
     for label, summary in (("frozen", frozen_summary), ("native", native_summary)):
@@ -1073,6 +1092,23 @@ def task_level_attribution_markdown(rows: list[dict[str, Any]]) -> str:
             ),
         ]
     )
+
+
+def task_epistemic_detail_markdown(fixtures: list[FixtureTask]) -> str:
+    sections = ["# Task Epistemic Details", ""]
+    for fixture in sorted(fixtures, key=lambda f: f.task_id):
+        sections.append(f"## Task: `{fixture.task_id}`")
+        sections.append(f"- **Skill**: `{fixture.skill}`")
+        sections.append("")
+        sections.append("### Philosophical Motivation")
+        sections.append(fixture.philosophical_motivation or "*No motivation provided.*")
+        sections.append("")
+        sections.append("### Epistemic Chain of Custody")
+        sections.append(fixture.epistemic_chain_of_custody or "*No chain of custody provided.*")
+        sections.append("")
+        sections.append("---")
+        sections.append("")
+    return "\n".join(sections)
 
 
 def verdict_markdown(payload: dict[str, Any]) -> str:

@@ -1,0 +1,27 @@
+{
+  "task_id": "control_identity_b",
+  "train": [
+    {
+      "input": [[1, 0, 2], [0, 3, 0], [4, 0, 0]],
+      "output": [[1, 0, 2], [0, 3, 0], [4, 0, 0]]
+    },
+    {
+      "input": [[0, 5, 0], [6, 0, 7], [0, 0, 0]],
+      "output": [[0, 5, 0], [6, 0, 7], [0, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[8, 0, 9], [0, 1, 0], [0, 0, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[8, 0, 9], [0, 1, 0], [0, 0, 0]]
+    ],
+    "ranking_prefix": ["identity"],
+    "notes": "Scaled control task: explicit identity mapping with no intended selector ambiguity.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

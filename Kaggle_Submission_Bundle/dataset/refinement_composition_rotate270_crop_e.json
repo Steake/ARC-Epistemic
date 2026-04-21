@@ -1,0 +1,25 @@
+{
+  "task_id": "refinement_composition_rotate270_crop_e",
+  "train": [
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 7, 7, 7], [0, 0, 0, 7, 7]],
+      "output": [[0, 7], [7, 7], [7, 7]]
+    },
+    {
+      "input": [[0, 0, 0, 5, 5], [0, 0, 0, 3, 8], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 4, 0, 0, 0]],
+      "output": [[4, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 3, 5], [0, 0, 0, 8, 5]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 3, 4, 0], [0, 0, 3, 3, 3], [0, 0, 3, 3, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [[[3, 3, 3], [3, 3, 4], [0, 3, 0]]],
+    "ranking_prefix": [],
+    "notes": "Refinement-composition seed item: crop_to_content followed by rotate270 should beat either primitive in isolation.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

@@ -1,5 +1,97 @@
 {
   "frozen": {
+    "causal_disentanglement": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m3_vs_m2": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      }
+    },
     "control": {
       "m2_vs_m0": {
         "ci_lower": 0.0,
@@ -11,7 +103,7 @@
         "method_b": "M2",
         "name": "m2_vs_m0",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -29,7 +121,7 @@
         "method_b": "M2",
         "name": "m2_vs_m1",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -47,7 +139,7 @@
         "method_b": "M3",
         "name": "m3_vs_m2",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -65,7 +157,7 @@
         "method_b": "M4",
         "name": "m4_vs_anchor",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -83,7 +175,7 @@
         "method_b": "M4",
         "name": "m4_vs_m3",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -94,316 +186,40 @@
     },
     "diversity_sensitive": {
       "m2_vs_m0": {
-        "ci_lower": -1.0,
-        "ci_upper": -0.8,
-        "estimate": -0.9333,
-        "mcnemar_p": 0.000512,
-        "mcnemar_statistic": 12.071429,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
         "method_a": "M0",
         "method_b": "M2",
         "name": "m2_vs_m0",
         "paired_counts": {
-          "both": 1,
-          "neither": 0,
-          "only_a": 14,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.0667
-      },
-      "m2_vs_m1": {
-        "ci_lower": -1.0,
-        "ci_upper": -0.8,
-        "estimate": -0.9333,
-        "mcnemar_p": 0.000512,
-        "mcnemar_statistic": 12.071429,
-        "method_a": "M1",
-        "method_b": "M2",
-        "name": "m2_vs_m1",
-        "paired_counts": {
-          "both": 1,
-          "neither": 0,
-          "only_a": 14,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.0667
-      },
-      "m3_vs_m2": {
-        "ci_lower": 0.8,
-        "ci_upper": 1.0,
-        "estimate": 0.9333,
-        "mcnemar_p": 0.000512,
-        "mcnemar_statistic": 12.071429,
-        "method_a": "M2",
-        "method_b": "M3",
-        "name": "m3_vs_m2",
-        "paired_counts": {
-          "both": 1,
+          "both": 0,
           "neither": 0,
           "only_a": 0,
-          "only_b": 14
-        },
-        "solve_rate_a": 0.0667,
-        "solve_rate_b": 1.0
-      },
-      "m4_vs_anchor": {
-        "ci_lower": -0.9333,
-        "ci_upper": -0.5333,
-        "estimate": -0.7333,
-        "mcnemar_p": 0.002569,
-        "mcnemar_statistic": 9.090909,
-        "method_a": "R_anchor",
-        "method_b": "M4",
-        "name": "m4_vs_anchor",
-        "paired_counts": {
-          "both": 4,
-          "neither": 0,
-          "only_a": 11,
           "only_b": 0
         },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.2667
-      },
-      "m4_vs_m3": {
-        "ci_lower": -0.9333,
-        "ci_upper": -0.5333,
-        "estimate": -0.7333,
-        "mcnemar_p": 0.002569,
-        "mcnemar_statistic": 9.090909,
-        "method_a": "M3",
-        "method_b": "M4",
-        "name": "m4_vs_m3",
-        "paired_counts": {
-          "both": 4,
-          "neither": 0,
-          "only_a": 11,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.2667
-      }
-    },
-    "overall": {
-      "m2_vs_m0": {
-        "ci_lower": -0.3091,
-        "ci_upper": 0.0364,
-        "estimate": -0.1455,
-        "mcnemar_p": 0.153042,
-        "mcnemar_statistic": 2.041667,
-        "method_a": "M0",
-        "method_b": "M2",
-        "name": "m2_vs_m0",
-        "paired_counts": {
-          "both": 27,
-          "neither": 4,
-          "only_a": 16,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.7818,
-        "solve_rate_b": 0.6364
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
       },
       "m2_vs_m1": {
-        "ci_lower": -0.3091,
-        "ci_upper": 0.0364,
-        "estimate": -0.1455,
-        "mcnemar_p": 0.153042,
-        "mcnemar_statistic": 2.041667,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
         "method_a": "M1",
         "method_b": "M2",
         "name": "m2_vs_m1",
         "paired_counts": {
-          "both": 27,
-          "neither": 4,
-          "only_a": 16,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.7818,
-        "solve_rate_b": 0.6364
-      },
-      "m3_vs_m2": {
-        "ci_lower": -0.0364,
-        "ci_upper": 0.2909,
-        "estimate": 0.1273,
-        "mcnemar_p": 0.19043,
-        "mcnemar_statistic": 1.714286,
-        "method_a": "M2",
-        "method_b": "M3",
-        "name": "m3_vs_m2",
-        "paired_counts": {
-          "both": 28,
-          "neither": 6,
-          "only_a": 7,
-          "only_b": 14
-        },
-        "solve_rate_a": 0.6364,
-        "solve_rate_b": 0.7636
-      },
-      "m4_vs_anchor": {
-        "ci_lower": -0.2727,
-        "ci_upper": 0.0545,
-        "estimate": -0.1091,
-        "mcnemar_p": 0.263552,
-        "mcnemar_statistic": 1.25,
-        "method_a": "R_anchor",
-        "method_b": "M4",
-        "name": "m4_vs_anchor",
-        "paired_counts": {
-          "both": 30,
-          "neither": 5,
-          "only_a": 13,
-          "only_b": 7
-        },
-        "solve_rate_a": 0.7818,
-        "solve_rate_b": 0.6727
-      },
-      "m4_vs_m3": {
-        "ci_lower": -0.2364,
-        "ci_upper": 0.0727,
-        "estimate": -0.0909,
-        "mcnemar_p": 0.382733,
-        "mcnemar_statistic": 0.761905,
-        "method_a": "M3",
-        "method_b": "M4",
-        "name": "m4_vs_m3",
-        "paired_counts": {
-          "both": 29,
-          "neither": 5,
-          "only_a": 13,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.7636,
-        "solve_rate_b": 0.6727
-      }
-    },
-    "refinement_composition": {
-      "m2_vs_m0": {
-        "ci_lower": -0.2143,
-        "ci_upper": 0.0,
-        "estimate": -0.0714,
-        "mcnemar_p": 1.0,
-        "mcnemar_statistic": 0.0,
-        "method_a": "M0",
-        "method_b": "M2",
-        "name": "m2_vs_m0",
-        "paired_counts": {
-          "both": 13,
+          "both": 0,
           "neither": 0,
-          "only_a": 1,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.9286
-      },
-      "m2_vs_m1": {
-        "ci_lower": -0.2143,
-        "ci_upper": 0.0,
-        "estimate": -0.0714,
-        "mcnemar_p": 1.0,
-        "mcnemar_statistic": 0.0,
-        "method_a": "M1",
-        "method_b": "M2",
-        "name": "m2_vs_m1",
-        "paired_counts": {
-          "both": 13,
-          "neither": 0,
-          "only_a": 1,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.9286
-      },
-      "m3_vs_m2": {
-        "ci_lower": -0.7857,
-        "ci_upper": -0.2143,
-        "estimate": -0.5,
-        "mcnemar_p": 0.023342,
-        "mcnemar_statistic": 5.142857,
-        "method_a": "M2",
-        "method_b": "M3",
-        "name": "m3_vs_m2",
-        "paired_counts": {
-          "both": 6,
-          "neither": 1,
-          "only_a": 7,
-          "only_b": 0
-        },
-        "solve_rate_a": 0.9286,
-        "solve_rate_b": 0.4286
-      },
-      "m4_vs_anchor": {
-        "ci_lower": -0.3571,
-        "ci_upper": 0.0,
-        "estimate": -0.1429,
-        "mcnemar_p": 0.4795,
-        "mcnemar_statistic": 0.5,
-        "method_a": "R_anchor",
-        "method_b": "M4",
-        "name": "m4_vs_anchor",
-        "paired_counts": {
-          "both": 12,
-          "neither": 0,
-          "only_a": 2,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.8571
-      },
-      "m4_vs_m3": {
-        "ci_lower": 0.2143,
-        "ci_upper": 0.6429,
-        "estimate": 0.4286,
-        "mcnemar_p": 0.041227,
-        "mcnemar_statistic": 4.166667,
-        "method_a": "M3",
-        "method_b": "M4",
-        "name": "m4_vs_m3",
-        "paired_counts": {
-          "both": 6,
-          "neither": 2,
           "only_a": 0,
-          "only_b": 6
+          "only_b": 0
         },
-        "solve_rate_a": 0.4286,
-        "solve_rate_b": 0.8571
-      }
-    },
-    "selector_divergence": {
-      "m2_vs_m0": {
-        "ci_lower": 0.1429,
-        "ci_upper": 0.7857,
-        "estimate": 0.5,
-        "mcnemar_p": 0.0455,
-        "mcnemar_statistic": 4.0,
-        "method_a": "M0",
-        "method_b": "M2",
-        "name": "m2_vs_m0",
-        "paired_counts": {
-          "both": 1,
-          "neither": 4,
-          "only_a": 1,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.1429,
-        "solve_rate_b": 0.6429
-      },
-      "m2_vs_m1": {
-        "ci_lower": 0.1429,
-        "ci_upper": 0.7857,
-        "estimate": 0.5,
-        "mcnemar_p": 0.0455,
-        "mcnemar_statistic": 4.0,
-        "method_a": "M1",
-        "method_b": "M2",
-        "name": "m2_vs_m1",
-        "paired_counts": {
-          "both": 1,
-          "neither": 4,
-          "only_a": 1,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.1429,
-        "solve_rate_b": 0.6429
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
       },
       "m3_vs_m2": {
         "ci_lower": 0.0,
@@ -415,54 +231,514 @@
         "method_b": "M3",
         "name": "m3_vs_m2",
         "paired_counts": {
-          "both": 9,
-          "neither": 5,
+          "both": 0,
+          "neither": 0,
           "only_a": 0,
           "only_b": 0
         },
-        "solve_rate_a": 0.6429,
-        "solve_rate_b": 0.6429
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
       },
       "m4_vs_anchor": {
-        "ci_lower": 0.2143,
-        "ci_upper": 0.7143,
-        "estimate": 0.5,
-        "mcnemar_p": 0.023342,
-        "mcnemar_statistic": 5.142857,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
         "method_a": "R_anchor",
         "method_b": "M4",
         "name": "m4_vs_anchor",
         "paired_counts": {
-          "both": 2,
-          "neither": 5,
+          "both": 0,
+          "neither": 0,
           "only_a": 0,
-          "only_b": 7
+          "only_b": 0
         },
-        "solve_rate_a": 0.1429,
-        "solve_rate_b": 0.6429
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
       },
       "m4_vs_m3": {
-        "ci_lower": -0.2857,
-        "ci_upper": 0.2857,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
         "estimate": 0.0,
-        "mcnemar_p": 0.617075,
-        "mcnemar_statistic": 0.25,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
         "method_a": "M3",
         "method_b": "M4",
         "name": "m4_vs_m3",
         "paired_counts": {
-          "both": 7,
-          "neither": 3,
-          "only_a": 2,
-          "only_b": 2
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
         },
-        "solve_rate_a": 0.6429,
-        "solve_rate_b": 0.6429
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      }
+    },
+    "hypothesis_revision": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m3_vs_m2": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      }
+    },
+    "overall": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 3,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.375
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 3,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.375
+      },
+      "m3_vs_m2": {
+        "ci_lower": -0.375,
+        "ci_upper": 0.0,
+        "estimate": -0.125,
+        "mcnemar_p": 1.0,
+        "mcnemar_statistic": 0.0,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 2,
+          "neither": 5,
+          "only_a": 1,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.25
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 3,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.375
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.375,
+        "estimate": 0.125,
+        "mcnemar_p": 1.0,
+        "mcnemar_statistic": 0.0,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 2,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 1
+        },
+        "solve_rate_a": 0.25,
+        "solve_rate_b": 0.375
+      }
+    },
+    "refinement_composition": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m3_vs_m2": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      }
+    },
+    "selector_divergence": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 1,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.3333
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 1,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.3333
+      },
+      "m3_vs_m2": {
+        "ci_lower": -1.0,
+        "ci_upper": 0.0,
+        "estimate": -0.3333,
+        "mcnemar_p": 1.0,
+        "mcnemar_statistic": 0.0,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 1,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 1,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.3333
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 1.0,
+        "estimate": 0.3333,
+        "mcnemar_p": 1.0,
+        "mcnemar_statistic": 0.0,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 1
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.3333
       }
     }
   },
-  "generated_at_utc": "2026-03-19T12:14:25.182546+00:00",
+  "generated_at_utc": "2026-03-24T22:34:19.724331+00:00",
   "native": {
+    "causal_disentanglement": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m3_vs_m2": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 0,
+          "neither": 1,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      }
+    },
     "control": {
       "m2_vs_m0": {
         "ci_lower": 0.0,
@@ -474,7 +750,7 @@
         "method_b": "M2",
         "name": "m2_vs_m0",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -492,7 +768,7 @@
         "method_b": "M2",
         "name": "m2_vs_m1",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -510,7 +786,7 @@
         "method_b": "M3",
         "name": "m3_vs_m2",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -528,7 +804,7 @@
         "method_b": "M4",
         "name": "m4_vs_anchor",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -546,7 +822,7 @@
         "method_b": "M4",
         "name": "m4_vs_m3",
         "paired_counts": {
-          "both": 12,
+          "both": 2,
           "neither": 0,
           "only_a": 0,
           "only_b": 0
@@ -557,316 +833,40 @@
     },
     "diversity_sensitive": {
       "m2_vs_m0": {
-        "ci_lower": -1.0,
-        "ci_upper": -0.8,
-        "estimate": -0.9333,
-        "mcnemar_p": 0.000512,
-        "mcnemar_statistic": 12.071429,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
         "method_a": "M0",
         "method_b": "M2",
         "name": "m2_vs_m0",
         "paired_counts": {
-          "both": 1,
+          "both": 0,
           "neither": 0,
-          "only_a": 14,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.0667
-      },
-      "m2_vs_m1": {
-        "ci_lower": -1.0,
-        "ci_upper": -0.8,
-        "estimate": -0.9333,
-        "mcnemar_p": 0.000512,
-        "mcnemar_statistic": 12.071429,
-        "method_a": "M1",
-        "method_b": "M2",
-        "name": "m2_vs_m1",
-        "paired_counts": {
-          "both": 1,
-          "neither": 0,
-          "only_a": 14,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.0667
-      },
-      "m3_vs_m2": {
-        "ci_lower": 0.6667,
-        "ci_upper": 1.0,
-        "estimate": 0.8667,
-        "mcnemar_p": 0.000874,
-        "mcnemar_statistic": 11.076923,
-        "method_a": "M2",
-        "method_b": "M3",
-        "name": "m3_vs_m2",
-        "paired_counts": {
-          "both": 1,
-          "neither": 1,
           "only_a": 0,
-          "only_b": 13
-        },
-        "solve_rate_a": 0.0667,
-        "solve_rate_b": 0.9333
-      },
-      "m4_vs_anchor": {
-        "ci_lower": -1.0,
-        "ci_upper": -0.6,
-        "estimate": -0.8,
-        "mcnemar_p": 0.001496,
-        "mcnemar_statistic": 10.083333,
-        "method_a": "R_anchor",
-        "method_b": "M4",
-        "name": "m4_vs_anchor",
-        "paired_counts": {
-          "both": 3,
-          "neither": 0,
-          "only_a": 12,
           "only_b": 0
         },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.2
-      },
-      "m4_vs_m3": {
-        "ci_lower": -0.9333,
-        "ci_upper": -0.5333,
-        "estimate": -0.7333,
-        "mcnemar_p": 0.002569,
-        "mcnemar_statistic": 9.090909,
-        "method_a": "M3",
-        "method_b": "M4",
-        "name": "m4_vs_m3",
-        "paired_counts": {
-          "both": 3,
-          "neither": 1,
-          "only_a": 11,
-          "only_b": 0
-        },
-        "solve_rate_a": 0.9333,
-        "solve_rate_b": 0.2
-      }
-    },
-    "overall": {
-      "m2_vs_m0": {
-        "ci_lower": -0.3091,
-        "ci_upper": 0.0364,
-        "estimate": -0.1455,
-        "mcnemar_p": 0.153042,
-        "mcnemar_statistic": 2.041667,
-        "method_a": "M0",
-        "method_b": "M2",
-        "name": "m2_vs_m0",
-        "paired_counts": {
-          "both": 27,
-          "neither": 4,
-          "only_a": 16,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.7818,
-        "solve_rate_b": 0.6364
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
       },
       "m2_vs_m1": {
-        "ci_lower": -0.3091,
-        "ci_upper": 0.0364,
-        "estimate": -0.1455,
-        "mcnemar_p": 0.153042,
-        "mcnemar_statistic": 2.041667,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
         "method_a": "M1",
         "method_b": "M2",
         "name": "m2_vs_m1",
         "paired_counts": {
-          "both": 27,
-          "neither": 4,
-          "only_a": 16,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.7818,
-        "solve_rate_b": 0.6364
-      },
-      "m3_vs_m2": {
-        "ci_lower": -0.0545,
-        "ci_upper": 0.2727,
-        "estimate": 0.1091,
-        "mcnemar_p": 0.263552,
-        "mcnemar_statistic": 1.25,
-        "method_a": "M2",
-        "method_b": "M3",
-        "name": "m3_vs_m2",
-        "paired_counts": {
-          "both": 28,
-          "neither": 7,
-          "only_a": 7,
-          "only_b": 13
-        },
-        "solve_rate_a": 0.6364,
-        "solve_rate_b": 0.7455
-      },
-      "m4_vs_anchor": {
-        "ci_lower": -0.2727,
-        "ci_upper": 0.0364,
-        "estimate": -0.1273,
-        "mcnemar_p": 0.19043,
-        "mcnemar_statistic": 1.714286,
-        "method_a": "R_anchor",
-        "method_b": "M4",
-        "name": "m4_vs_anchor",
-        "paired_counts": {
-          "both": 29,
-          "neither": 5,
-          "only_a": 14,
-          "only_b": 7
-        },
-        "solve_rate_a": 0.7818,
-        "solve_rate_b": 0.6545
-      },
-      "m4_vs_m3": {
-        "ci_lower": -0.2364,
-        "ci_upper": 0.0727,
-        "estimate": -0.0909,
-        "mcnemar_p": 0.382733,
-        "mcnemar_statistic": 0.761905,
-        "method_a": "M3",
-        "method_b": "M4",
-        "name": "m4_vs_m3",
-        "paired_counts": {
-          "both": 28,
-          "neither": 6,
-          "only_a": 13,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.7455,
-        "solve_rate_b": 0.6545
-      }
-    },
-    "refinement_composition": {
-      "m2_vs_m0": {
-        "ci_lower": -0.2143,
-        "ci_upper": 0.0,
-        "estimate": -0.0714,
-        "mcnemar_p": 1.0,
-        "mcnemar_statistic": 0.0,
-        "method_a": "M0",
-        "method_b": "M2",
-        "name": "m2_vs_m0",
-        "paired_counts": {
-          "both": 13,
+          "both": 0,
           "neither": 0,
-          "only_a": 1,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.9286
-      },
-      "m2_vs_m1": {
-        "ci_lower": -0.2143,
-        "ci_upper": 0.0,
-        "estimate": -0.0714,
-        "mcnemar_p": 1.0,
-        "mcnemar_statistic": 0.0,
-        "method_a": "M1",
-        "method_b": "M2",
-        "name": "m2_vs_m1",
-        "paired_counts": {
-          "both": 13,
-          "neither": 0,
-          "only_a": 1,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.9286
-      },
-      "m3_vs_m2": {
-        "ci_lower": -0.7857,
-        "ci_upper": -0.2143,
-        "estimate": -0.5,
-        "mcnemar_p": 0.023342,
-        "mcnemar_statistic": 5.142857,
-        "method_a": "M2",
-        "method_b": "M3",
-        "name": "m3_vs_m2",
-        "paired_counts": {
-          "both": 6,
-          "neither": 1,
-          "only_a": 7,
-          "only_b": 0
-        },
-        "solve_rate_a": 0.9286,
-        "solve_rate_b": 0.4286
-      },
-      "m4_vs_anchor": {
-        "ci_lower": -0.3571,
-        "ci_upper": 0.0,
-        "estimate": -0.1429,
-        "mcnemar_p": 0.4795,
-        "mcnemar_statistic": 0.5,
-        "method_a": "R_anchor",
-        "method_b": "M4",
-        "name": "m4_vs_anchor",
-        "paired_counts": {
-          "both": 12,
-          "neither": 0,
-          "only_a": 2,
-          "only_b": 0
-        },
-        "solve_rate_a": 1.0,
-        "solve_rate_b": 0.8571
-      },
-      "m4_vs_m3": {
-        "ci_lower": 0.2143,
-        "ci_upper": 0.6429,
-        "estimate": 0.4286,
-        "mcnemar_p": 0.041227,
-        "mcnemar_statistic": 4.166667,
-        "method_a": "M3",
-        "method_b": "M4",
-        "name": "m4_vs_m3",
-        "paired_counts": {
-          "both": 6,
-          "neither": 2,
           "only_a": 0,
-          "only_b": 6
+          "only_b": 0
         },
-        "solve_rate_a": 0.4286,
-        "solve_rate_b": 0.8571
-      }
-    },
-    "selector_divergence": {
-      "m2_vs_m0": {
-        "ci_lower": 0.1429,
-        "ci_upper": 0.7857,
-        "estimate": 0.5,
-        "mcnemar_p": 0.0455,
-        "mcnemar_statistic": 4.0,
-        "method_a": "M0",
-        "method_b": "M2",
-        "name": "m2_vs_m0",
-        "paired_counts": {
-          "both": 1,
-          "neither": 4,
-          "only_a": 1,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.1429,
-        "solve_rate_b": 0.6429
-      },
-      "m2_vs_m1": {
-        "ci_lower": 0.1429,
-        "ci_upper": 0.7857,
-        "estimate": 0.5,
-        "mcnemar_p": 0.0455,
-        "mcnemar_statistic": 4.0,
-        "method_a": "M1",
-        "method_b": "M2",
-        "name": "m2_vs_m1",
-        "paired_counts": {
-          "both": 1,
-          "neither": 4,
-          "only_a": 1,
-          "only_b": 8
-        },
-        "solve_rate_a": 0.1429,
-        "solve_rate_b": 0.6429
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
       },
       "m3_vs_m2": {
         "ci_lower": 0.0,
@@ -878,49 +878,417 @@
         "method_b": "M3",
         "name": "m3_vs_m2",
         "paired_counts": {
-          "both": 9,
-          "neither": 5,
+          "both": 0,
+          "neither": 0,
           "only_a": 0,
           "only_b": 0
         },
-        "solve_rate_a": 0.6429,
-        "solve_rate_b": 0.6429
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
       },
       "m4_vs_anchor": {
-        "ci_lower": 0.2143,
-        "ci_upper": 0.7143,
-        "estimate": 0.5,
-        "mcnemar_p": 0.023342,
-        "mcnemar_statistic": 5.142857,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
         "method_a": "R_anchor",
         "method_b": "M4",
         "name": "m4_vs_anchor",
         "paired_counts": {
-          "both": 2,
-          "neither": 5,
+          "both": 0,
+          "neither": 0,
           "only_a": 0,
-          "only_b": 7
+          "only_b": 0
         },
-        "solve_rate_a": 0.1429,
-        "solve_rate_b": 0.6429
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
       },
       "m4_vs_m3": {
-        "ci_lower": -0.2857,
-        "ci_upper": 0.2857,
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
         "estimate": 0.0,
-        "mcnemar_p": 0.617075,
-        "mcnemar_statistic": 0.25,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
         "method_a": "M3",
         "method_b": "M4",
         "name": "m4_vs_m3",
         "paired_counts": {
-          "both": 7,
-          "neither": 3,
-          "only_a": 2,
-          "only_b": 2
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
         },
-        "solve_rate_a": 0.6429,
-        "solve_rate_b": 0.6429
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      }
+    },
+    "hypothesis_revision": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m3_vs_m2": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 0,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      }
+    },
+    "overall": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 3,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.375
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 3,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.375
+      },
+      "m3_vs_m2": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 3,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.375
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 3,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.375
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 3,
+          "neither": 5,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.375,
+        "solve_rate_b": 0.375
+      }
+    },
+    "refinement_composition": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m3_vs_m2": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 0,
+          "neither": 0,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.0,
+        "solve_rate_b": 0.0
+      }
+    },
+    "selector_divergence": {
+      "m2_vs_m0": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M0",
+        "method_b": "M2",
+        "name": "m2_vs_m0",
+        "paired_counts": {
+          "both": 1,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.3333
+      },
+      "m2_vs_m1": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M1",
+        "method_b": "M2",
+        "name": "m2_vs_m1",
+        "paired_counts": {
+          "both": 1,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.3333
+      },
+      "m3_vs_m2": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M2",
+        "method_b": "M3",
+        "name": "m3_vs_m2",
+        "paired_counts": {
+          "both": 1,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.3333
+      },
+      "m4_vs_anchor": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "R_anchor",
+        "method_b": "M4",
+        "name": "m4_vs_anchor",
+        "paired_counts": {
+          "both": 1,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.3333
+      },
+      "m4_vs_m3": {
+        "ci_lower": 0.0,
+        "ci_upper": 0.0,
+        "estimate": 0.0,
+        "mcnemar_p": null,
+        "mcnemar_statistic": null,
+        "method_a": "M3",
+        "method_b": "M4",
+        "name": "m4_vs_m3",
+        "paired_counts": {
+          "both": 1,
+          "neither": 2,
+          "only_a": 0,
+          "only_b": 0
+        },
+        "solve_rate_a": 0.3333,
+        "solve_rate_b": 0.3333
       }
     }
   }

@@ -1,0 +1,25 @@
+{
+  "task_id": "diversity_sensitive_crop_consensus_j",
+  "train": [
+    {
+      "input": [[0, 0, 0, 0, 0], [0, 0, 0, 7, 7], [0, 0, 0, 7, 7], [0, 0, 0, 7, 7], [0, 0, 0, 0, 0]],
+      "output": [[7, 7], [7, 7], [7, 7]]
+    },
+    {
+      "input": [[0, 0, 1, 0, 0], [0, 0, 1, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]],
+      "output": [[1], [1]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 6, 0, 9], [0, 2, 5, 5, 0], [0, 0, 5, 5, 0], [0, 0, 0, 0, 0], [0, 0, 0, 0, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [[[0, 6, 0, 9], [2, 5, 5, 0], [0, 5, 5, 0]]],
+    "ranking_prefix": [],
+    "notes": "Scaled diversity task: crop_to_content should defeat a misleading largest_object coalition once diversity-aware support is rewarded.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

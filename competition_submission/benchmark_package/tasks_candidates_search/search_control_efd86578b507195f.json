@@ -1,0 +1,123 @@
+{
+  "task_id": "search_control_efd86578b507195f",
+  "train": [
+    {
+      "input": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          2
+        ]
+      ],
+      "output": [
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          3,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "output": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          0
+        ]
+      ]
+    ],
+    "ranking_prefix": [],
+    "notes": "Control search candidate: identity transform with three supervised examples.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

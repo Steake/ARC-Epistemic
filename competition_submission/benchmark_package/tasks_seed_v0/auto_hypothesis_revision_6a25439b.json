@@ -1,0 +1,173 @@
+{
+  "task_id": "auto_hypothesis_revision_6a25439b",
+  "skill": "Hypothesis Revision Under Contradiction",
+  "philosophical_motivation": "This task is designed to test hypothesis revision under contradiction. In the first two training examples, the output coincides with the first row of the grid, inviting a simple positional hypothesis: always output the first row. However, the third training example explicitly violates this positional rule by selecting a lower row as the output. The deeper regularity, consistent across all three training examples, is that the chosen row is the one containing the maximum number of non-zero cells, with ties broken in favor of the topmost row. This forces a learner to abandon the initially plausible but incorrect rule when faced with contradictory evidence, and to adopt a more complex, global, content-sensitive rule. Applying this revised rule to a novel test grid demonstrates the learner's ability to generalize the corrected hypothesis rather than cling to an obsolete pattern. This mirrors Popperian falsificationism and metacognitive monitoring: the learner must notice the failure of an over-simplified theory and replace it with a better one that can accommodate the full body of evidence.",
+  "epistemic_chain_of_custody": "The task geometry ensures that the solver must exercise hypothesis revision. First, in the initial two training examples, the correct output is the first row of the grid. This underdetermines the true rule and makes the simple decoy hypothesis\u2014'always output the first row'\u2014entirely consistent with the observed data. Second, the third training example is constructed so that the first row is no longer the row with the maximal number of non-zero cells, and the provided output is a lower row. Any agent persisting with the decoy hypothesis predicts the wrong output for this example; the decoy is therefore refuted by direct contradiction. Third, the only low-complexity rule that fits all three training pairs is the true rule: output the row with the maximum count of non-zero cells, breaking ties by choosing the topmost such row. Simpler fixed-position rules (first row, last row, etc.) are logically incompatible with the third example, and purely local pattern-matching strategies cannot explain why different-looking rows are selected in each case. Finally, the test grid is structurally distinct from all training inputs; it cannot be matched by rote memorization of training pairs. The decoy and true rules yield different predictions on this test grid: the decoy again selects the first row, while the true rule selects the row with the highest non-zero count. Thus, only a system that has detected the contradiction, revised its hypothesis from the decoy to the true rule, and generalized this rule can produce the correct test output.",
+  "train": [
+    {
+      "input": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0
+        ]
+      ],
+      "output": [
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          9,
+          9,
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          7,
+          0,
+          7,
+          0,
+          0
+        ]
+      ],
+      "output": [
+        [
+          9,
+          9,
+          0,
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          3,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          4,
+          0,
+          4
+        ]
+      ],
+      "output": [
+        [
+          3,
+          3,
+          3,
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          7,
+          7,
+          0,
+          7,
+          0
+        ],
+        [
+          8,
+          8,
+          8,
+          8,
+          0
+        ],
+        [
+          9,
+          0,
+          9,
+          0,
+          9
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          8,
+          8,
+          8,
+          8,
+          0
+        ]
+      ]
+    ]
+  }
+}

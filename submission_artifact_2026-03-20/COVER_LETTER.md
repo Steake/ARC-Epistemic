@@ -34,7 +34,7 @@ Tasks are authored specification-first. The human author defines the intended ru
 
 This discipline is documented in full in [benchmark_package/AUTHORING_METHODOLOGY.md](benchmark_package/AUTHORING_METHODOLOGY.md). A reusable per-task checklist is at [benchmark_package/TASK_AUTHORING_TEMPLATE.md](benchmark_package/TASK_AUTHORING_TEMPLATE.md).
 
-The development process was a sustained collaboration between a human author and AI coding agents via GitHub Copilot, using multiple underlying models across sessions (including Claude, GPT-5.4, and Mixtral). That collaboration is not incidental to the submission — it is central to the methodology argument. See [EPISTEMIC_SOVEREIGNTY.md](EPISTEMIC_SOVEREIGNTY.md) for a full account of why this matters and how it worked.
+The development process was a sustained collaboration between a human author and AI coding agents via GitHub Copilot, using multiple underlying models across sessions (including Claude, GPT-5.4, and Mixtral). This process was rigorously documented to ensure the task structures were strictly specified beforehand and not reverse-fit to the solver's heuristics.
 
 ## Current state
 
@@ -52,9 +52,9 @@ The development process was a sustained collaboration between a human author and
 
 Honesty is part of the methodology. The following gaps remain:
 
-- **Scale**: Fifty-five tasks is a strong seed release, not a competition-grade benchmark. Scaling to 200+ tasks is the next milestone.
+- **Scale**: Fifty-five tasks is a mechanism-focused release rather than a broad benchmark by raw task count. Expanding to 200+ tasks is the clearest next scale milestone.
 - **Holdout depth**: The blind holdout is balanced but still seed-scale.
-- **License**: The repository does not yet carry a competition-suitable open-source license.
+- **License scope**: The repository now carries the MIT License, included in this artifact as `LICENSE`. If Kaggle requires separate treatment for benchmark data, that should be declared explicitly on the upload page.
 - **External replication**: No independent team has yet reproduced the results.
 
 These are gaps of completion, not of concept. The benchmark machinery, authoring discipline, and validation pipeline are all in place and working.

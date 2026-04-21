@@ -1,0 +1,122 @@
+{
+  "task_id": "auto_hypothesis_revision_27176ecb",
+  "skill": "Hypothesis Revision Under Contradiction",
+  "philosophical_motivation": "The cognitive skill targeted here is hypothesis revision under contradiction. The puzzle explicitly stages a small-scale version of scientific reasoning in the Popperian sense: form a hypothesis, confront it with data, encounter a falsifying observation, and revise the hypothesis instead of clinging to the original.\n\nAfter seeing the first two training examples, a simple and cognitively attractive hypothesis is that the task demands the color of the rightmost non-zero cell: the decoy rule D. It is local, greedy, and easy to compute. It also appears perfectly confirmed by the initial data, since D matches the outputs in both examples. From the solver\u2019s perspective, D is a very natural candidate model of the underlying process.\n\nHowever, the third example is designed as a deliberate counterexample to D. If the solver applies D, the predicted color (9) will not match the given output (8). This forces a metacognitive step: the agent must not merely notice that the prediction is wrong but must also infer that the underlying hypothesis about the rule is inadequate. The agent then has to search for a deeper pattern that still explains the earlier successes and also absorbs the new, conflicting observation. That deeper hypothesis is the true rule T, which appeals to the global notion of a uniquely singleton color.\n\nIn this way, the task draws on metacognitive monitoring (tracking consistency between prediction and feedback), Popperian falsificationism (treating a single clear counterexample as a reason to abandon a hypothesis), and cognitive flexibility (switching from a simple local heuristic to a more globally defined counting rule). Only a system that treats hypotheses as revisable mental objects, sensitive to contradiction, can robustly transition from D to T.\n\nThe test example then acts as a probe of whether the system has genuinely internalized T or is still using D. Because D and T diverge on this case, mere superficial association with early examples is not enough: successful performance requires that the system has actually executed the falsification-and-revision step. Conceptually, the task measures whether the agent behaves like a self-correcting reasoner rather than a rigid pattern reproducer.",
+  "epistemic_chain_of_custody": "The geometric structure of the inputs and outputs tightly enforces the need for hypothesis revision.\n\n1. Initial hypothesis space:\n   Given only training examples 1 and 2, there are many possible rules. However, within the space of simple local rules, the decoy D is especially natural: look at the rightmost non-zero cell and copy its color. Both examples are consistent with this rule, as verified by direct calculation. The true rule T, which identifies the unique singleton color, is also consistent with examples 1 and 2, but it is more complex: it requires counting occurrences of each color over the entire grid and reasoning about uniqueness.\n\n2. Built-in falsification:\n   Example 3 is constructed so that the color chosen by D (rightmost bottom-most non-zero) and the color chosen by T (unique singleton) are different. The training label implements T, not D. Therefore, if the solver had been using D, example 3 will lead to a prediction error that is not explainable by mere noise: the mismatch is systematic and deterministic. Any algorithm that continues to adhere to D after seeing example 3 will be inconsistent with the training data as a whole.\n\n3. Necessity of model revision:\n   In order to rationalize all three training examples simultaneously, the solver must identify a rule that: (a) yields [[3]] on example 1, (b) yields [[5]] on example 2, and (c) yields [[8]] on example 3. Any rule functionally equivalent to D will fail condition (c). The true rule T satisfies all three conditions and can be described compactly: select the color that appears exactly once in the grid. Crucially, T is not a minor tweak of D; it moves from a purely positional heuristic to a global counting-based property. The transition from D to T is a genuine change of hypothesis, not a small parameter update.\n\n4. Why simple pattern-matching is insufficient:\n   The grids differ in size (3\u00d73, 4\u00d74, 3\u00d74) and in their arrangement of non-zero entries. The singleton color appears in different locations: bottom-right corner in examples 1 and 2, but an interior cell in example 3. The rightmost column can contain either the singleton or a frequently repeated color. There is no single simple positional rule (e.g., bottom-right non-zero, last non-zero in raster order, majority color in last column) that matches all three training outputs. Any algorithm that depends only on local relationships (edges, corners, mirror symmetry, majority in a row/column, rightmost column) will fail on at least one of the three training examples because example 3 has been deliberately designed to break these simpler interpretations while preserving T.\n\n5. Enforcement on the test example:\n   The test grid is structurally similar to the third training example in the sense that there is exactly one singleton color, and the rightmost column houses a color that appears multiple times. Under D, the output would be [[2]]; under T, it is [[3]]. Since the provided golden output is [[3]], the task evaluates whether the solver has genuinely switched from D to T after encountering the contradiction in example 3. A solver that merely memorizes a local mapping from visible patterns in the first two examples will generalize incorrectly to the test, because the test\u2019s configuration of colors and positions does not match any earlier case but does follow the singleton principle.\n\n6. Why trivial memorization of the specific grids is not the intended solution:\n   From a theoretical standpoint, any finite task could be solved by storing a lookup table over seen inputs. However, the design of this task type assumes evaluation on families of structurally similar but numerically varied instances, where such memorization is infeasible. Within that family, the only concise description that unifies all training grids and correctly predicts the test is essentially equivalent to T (singleton color). The deliberate anti-alignment of D with training example 3 and the test ensures that a solver must abandon D to maintain global consistency. Thus, for any generalization-oriented solver, success is strongly diagnostic of the ability to notice a violated expectation and to revise its hypothesis to T, exercising metacognitive monitoring and Popperian falsification.",
+  "train": [
+    {
+      "input": [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      "output": [
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          4,
+          4
+        ],
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          5
+        ]
+      ],
+      "output": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "input": [
+        [
+          0,
+          9,
+          9,
+          0
+        ],
+        [
+          9,
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          9
+        ]
+      ],
+      "output": [
+        [
+          8
+        ]
+      ]
+    }
+  ],
+  "test": [
+    {
+      "input": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          3,
+          2
+        ]
+      ]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [
+        [
+          3
+        ]
+      ]
+    ]
+  }
+}

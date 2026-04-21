@@ -1,0 +1,985 @@
+Auditing 977 tasks for Topological Invariants...
+[PASS] search_selector_1e4afcead13e6871 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0e98275268834790 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_6dd6e5ecf625ebad | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_51f47a2591db61eb | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_49e0bcb8de26b990 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_22ced96ec51666c7 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1e2c7cc131ff84c2 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1a761d922b7f446f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_b44d9621d509b92a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1282d1114b3b42fb | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_fd38261323c046af | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_e412caf4776622f6 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ec4a8959595b11af | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_fddacc8b3ac9251e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_577346b660088b1c | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_83cd131e25a69017 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0cdc8669426b0d57 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_fd362dbcd1d92885 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1c7b7558260fcfed | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a1813c159fdfcc38 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8a3257228ad6ab8f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_95de513779c51a52 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_6985b7981e6b6671 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_47375b6658cc4c38 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_c768f579eea319f5 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_f5a2418b5f8dcf74 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_7c777eef435641d2 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ee27e2c592ebdf5b | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_04cab8ad1718cc47 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1a63f0503fd5c33d | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ad7c594321ddf5c1 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_498b12e78c98f4bc | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2ff9f9fa8596c1f2 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a341d13990ab2287 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_19af38031fb8d477 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ca568649101ee2ec | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8c0fbfa6ac36f26c | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1455354a77219eb2 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_14084b59b50ea270 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_44e036a2a005c20d | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a427bc1ca508e538 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_305dc9f907e4a2b0 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_5cf87500f7c00835 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_214da13bfecedd17 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_45d59312ba192337 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_c4ca8a0a123d36ac | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_3803ebf98cf7b1fb | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a68b40099e4a63be | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_e261a6f85294b3f9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_d87136787728d83f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ba05ca83e6c03b79 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0d14832d1ae7af6e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a7ac92d0060c1310 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8730e69279e132f9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2bc88806f2236a2e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_280232f6f1e18cdd | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_d817759baf705ba3 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_acf717ff4e0df597 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a51f6ffce8d5a4ec | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_4b07ed993e680b1f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_b74d9348c09a12f5 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_4c1eb60671e7310c | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_be8e86b4c70ff5eb | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ded8ab18c394bd15 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1f1ea9167a854e5d | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_853733343bd5150a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8e140aca4c81395f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_c6fe7b554ca9f1a0 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_fb84f88885a7c9e2 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_c50718be8058535b | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_14d02a3a6a8de1ec | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_17a10a925ccf88a2 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_727748c5220265dc | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_25c099a251cedf7a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a3114e63ac96acc6 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_55439510bca8916c | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_12b3ef40d725d673 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2dc810744dec94eb | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_cdbcb345afbcad7e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_4d5ce965b8f3cb95 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2992a0f63614338e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ad70318c356450fd | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_86c467da48854d21 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_fd476b58374b55f7 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_3f3019899bb21706 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_792787df6914f154 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0cc4477396838e2b | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1f93e52928049171 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_91749d111d7bff8f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0615f97edb30a816 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8f13a2d94b2fd768 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_cfd2b6121ab9e7f0 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_36ed7fb047dc705b | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2040855c316d0d46 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_07fd2f7b8966641e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1e969df2aafe7e0c | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_6174631a75f82e03 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_84c64cf2aa8f3b2f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_abcb3dad659d48bb | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a069907b34269bd9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ba02f1f4ce3ae579 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_d14d550b1b2d9711 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a8d3ebc0b6940abe | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8b8f0a9238d87189 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_439b776e0f590386 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_e8c33c654835a22f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1fc1ef0a9dde5ffb | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0dc5883bdaaddfba | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1f9c26472c087673 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_5c1439b97cfbe578 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_c8c9095f2e73fc2a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_7ea43c18a10a5f78 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_6cb87f780f9f448b | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_3e34cc759ead2374 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_868daf76ad08ad63 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2f12f94c9b52017a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_b6f38bbc8a48df6c | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_7bba26785c55b299 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_cdb8040d94ab881d | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_b0c64307c18763c9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_36bc525f902fdfc1 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_02f2c8bc6adb89ed | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a05f21e9edec5ff7 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_06864c5ee8b0b66c | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a411f3a3731728f5 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_dd707d9403ba4ee4 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0b18f5d64ad395c9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_e49bfa528a25775a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8d624240b0fdba6e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_252569221b92ec83 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_4495d7f206bef394 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_19a11a060b64baba | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2508e4db211ec756 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_53debf6421e37de0 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_50fed23563ce81d5 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_84d43b82e6d1f3b9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2ebe5f58beb93c80 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_01f90de368001606 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1634e982242dd045 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_c48906b6332338c1 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_6fc9d85f4933c87e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_737eb72ef094e207 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_72ae562dc3406788 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a6ed082e1c4378f9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_b329be060b7f85a1 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_3af73a2599ff1108 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_167beb272800524b | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_826da746047cbc12 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0cb5a38151a16301 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_b909e54d64531a7f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_e8e849ef9e5e42a5 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2c94da5224d63155 | Family: selector_divergence  | Invariant: OK
+[PASS] selector_divergence_translate_origin_coalition_a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_06c5c6b29d87e81b | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_7082af40fa005f89 | Family: selector_divergence  | Invariant: OK
+[PASS] selector_divergence_rotate180_coalition_a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_3e6ce634ccda98c8 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_1d28195ad157c447 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_96bae3da94f26a80 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_25202e5e218e4216 | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_078c9def | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_77d03fdde82b965a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_54db971f7659678b | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_1e2d6ff0 | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_9e82dd2f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_c1b85ee544eb8c01 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_33a19414be7d709e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_aef4db540630fa11 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a7b4fff89cff59a4 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a2c5457b71b675b9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_f34abd3ffdf60b13 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_11a8bf9113d317b8 | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_66198e1e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_af74ce4021e42681 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_6c27621fc6be6d08 | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_78d69f84 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_99913503a027e2b4 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8931ec470e10df75 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_d3d9ac42a27b995d | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_708d8e3d | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_646915bd281a5657 | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_c500603f | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_83971689d7979ed1 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_518ea3bb5f40ef28 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_671cc2edd12c32f0 | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_d070df0c | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_16f50d39e4585d26 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_5cc4e4da0efca8b1 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_43e33312ae3c5255 | Family: selector_divergence  | Invariant: OK
+[PASS] selector_divergence_crop_coalition_e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_84f42f39cc848b39 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_063d0ae8f4f2b50e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_acdb2064792d5166 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_fc7e546378103e54 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_2ba8be314c26db05 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_eb50d0ba4d72c6ce | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_00ea99cc16769a81 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_0f6762ff7a93a7ec | Family: selector_divergence  | Invariant: OK
+[PASS] selector_divergence_crop_coalition_b | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_9daf76e16664cdd6 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_a763ca004a80b4bf | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_c5a16c244b66d862 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_b518abed0e926f45 | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_1e4cf123 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_71cec990d0b60eb8 | Family: selector_divergence  | Invariant: OK
+[PASS] selector_divergence_crop_coalition_a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_197d4dedd80616a1 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_17bbd596e8e984b1 | Family: selector_divergence  | Invariant: OK
+[PASS] selector_divergence_symmetry_trap_a | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_3ecb76ee7136a966 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_57d6c6077f9b6060 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ca29a50fb0f31090 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_4c8483e0c1271085 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_4ca0eb2ce18bf250 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ef4d07c5120cd301 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_3b46bb52f28aaadb | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_751a122d54237601 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_7024e430e61123fb | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_9735f5a9 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_d931b0249f653242 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_ae78be5eb6926ca0 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_7a17f192638dedbf | Family: selector_divergence  | Invariant: OK
+[PASS] auto_selector_divergence_cec30c5e | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_97adf2c06411b451 | Family: selector_divergence  | Invariant: OK
+[PASS] search_selector_8733e142ecdbf425 | Family: selector_divergence  | Invariant: OK
+[PASS] search_control_e3fc899740b4ecf9 | Family: control              | Invariant: OK
+[FAIL] search_control_19a29a0902b4087f | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_c6e94d78b0327483 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_4e066fa16a3e5941 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_fa74567b9daeae5c | Family: control              | Invariant: OK
+[PASS] search_control_a560e7aa72812778 | Family: control              | Invariant: OK
+[FAIL] search_control_38edbfb989b78dab | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_145585f7927be920 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_d7a2ce7c90c747e9 | Family: control              | Invariant: OK
+[FAIL] search_control_b0c88ec0e11905e5 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_8585bd58ce6049e9 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_ad9d2731fcc155ae | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_3edeffc25c62b9d6 | Family: control              | Invariant: OK
+[PASS] search_control_4b96d165eeb6e9e2 | Family: control              | Invariant: OK
+[PASS] search_control_d1b88e6f82ca2df2 | Family: control              | Invariant: OK
+[FAIL] search_control_85e6a7571bb5d679 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_05fe6dc06628d5b9 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_76c5bc19d36ecb93 | Family: control              | Invariant: OK
+[FAIL] search_control_727eccffd4c3287d | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_b994130c3bd138bb | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_08b2156a0c7b030e | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_bf1d14ebccd3e143 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_3a6c5617567ea6a0 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_c26e1e8c92c578d1 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_2d8c75c35045c90a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_cf45d9a6f32d439c | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_1617142e13f7eee3 | Family: control              | Invariant: OK
+[FAIL] search_control_d43732bec861a168 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_907300974c7ce6ba | Family: control              | Invariant: OK
+[FAIL] search_control_604c8385f407c0fd | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_455cb0eac89e30e9 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_0a1b1cdc71ac7ccc | Family: control              | Invariant: OK
+[PASS] search_control_4046e0bbc059a84d | Family: control              | Invariant: OK
+[PASS] search_control_0ceb6f4093b45494 | Family: control              | Invariant: OK
+[FAIL] search_control_1e486a4956324ee2 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_cbb07e16edf05544 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_921c223d94241b06 | Family: control              | Invariant: OK
+[FAIL] search_control_07d66b1d3026f217 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_7a4c2f87b6e6c807 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_61c5b2f4c49eb9b8 | Family: control              | Invariant: OK
+[PASS] search_control_970bb461a37f0550 | Family: control              | Invariant: OK
+[PASS] search_control_a8a1ad8f9b077325 | Family: control              | Invariant: OK
+[PASS] search_control_016a0d8c4d614edf | Family: control              | Invariant: OK
+[FAIL] search_control_07e4afcd10adebdb | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_68393c71622d2ce2 | Family: control              | Invariant: OK
+[PASS] search_control_da9b7d952776860e | Family: control              | Invariant: OK
+[PASS] search_control_73cb28db1e336d31 | Family: control              | Invariant: OK
+[FAIL] search_control_08d90b2e3dedd5a1 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_f575d2fc37df94f5 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_15dfd6add494d9fa | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_667bbdea47c96770 | Family: control              | Invariant: OK
+[FAIL] search_control_4cd80af62cd603bf | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_d1421cfa78678725 | Family: control              | Invariant: OK
+[PASS] search_control_a45615ecf635150c | Family: control              | Invariant: OK
+[FAIL] search_control_029a722d4d6c07c2 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_cecf0f8fbdd13395 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_9972bae2b21518ee | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_5378ba7c752d87c7 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_1fc235d585f905e5 | Family: control              | Invariant: OK
+[FAIL] search_control_bd69f48915030c3a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_15f0386e70e85e1a | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_fc7df4ca290d7393 | Family: control              | Invariant: OK
+[FAIL] search_control_ff705db88e649e73 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_6221cc82621d28dd | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_65381a037fafef0c | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_2e82419811cb5fa4 | Family: control              | Invariant: OK
+[PASS] search_control_376e10e03a56b065 | Family: control              | Invariant: OK
+[FAIL] search_control_e7a0fec42fd5e985 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_20614c5200f4f544 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_0a224daa6a5b8356 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_03950b898e21d461 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_1ffd7294d468af5a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_7055864c8eb1c9ba | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_0c6e590f6f10d3c7 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_5c179e9a0400fd85 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_0f712f489f984b27 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_0e3231fc7e4ea483 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_ca355110d241649a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_d3c3eeaa448d2d08 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_e054f8fd60fa75a2 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_2f0810a32efc3690 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_fd0241460b9b4209 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_d5220c270f81a82e | Family: control              | Invariant: OK
+[FAIL] search_control_1c0fea9301efe9e3 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_3753ccba4622ea80 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_1112d8690c62d3ae | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_f8a74969008a1481 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_8058747109dfda40 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_aae562356174b666 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_2b6a953075f31ff8 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_3c0b82504d46c905 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_e84521b838ef6be9 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_ac695b6fd9d3c728 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_67e166d11325ffc7 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_c51bce3409c5f75e | Family: control              | Invariant: OK
+[FAIL] search_control_68e9369a52b2d679 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_6956afcc98ed84dc | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_03fbf21bfd71aa98 | Family: control              | Invariant: OK
+[PASS] search_control_6c149d8e57866851 | Family: control              | Invariant: OK
+[FAIL] search_control_0cc2572b05a549da | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_3c2e3f545240a319 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_7b5525da1f0556a6 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_a834070a9af9ac1c | Family: control              | Invariant: OK
+[PASS] search_control_ad703c012ebcae2b | Family: control              | Invariant: OK
+[FAIL] search_control_52655503877c100a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_eeb9989f972dd35f | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_2ca29a04890fad12 | Family: control              | Invariant: OK
+[FAIL] search_control_26a1c0d7c8a2e5a6 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_852bbf382bf6adf8 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_f970043c9783670f | Family: control              | Invariant: OK
+[FAIL] search_control_cf34b3bd822dc690 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_c4115799fb38514e | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_d2af313b32a16a44 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_2e54ab483236a3bc | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_4583b67d45be9113 | Family: control              | Invariant: OK
+[FAIL] search_control_79ffea235c7b02ad | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_0937f05beaa0b886 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_00cbb3a92741a193 | Family: control              | Invariant: OK
+[PASS] search_control_611729716472553c | Family: control              | Invariant: OK
+[FAIL] search_control_8acaa7f9ac2f24e3 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_2db21ec8820a221d | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_05a44b613c9eb219 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_9b494117e3af7410 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_2d9860cae480acae | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_fb44339be8673c8e | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_996f331166ae3dc8 | Family: control              | Invariant: OK
+[PASS] search_control_927e534eb6388799 | Family: control              | Invariant: OK
+[FAIL] search_control_88d4165c160ca973 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_1e8195580ec5216a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_3e1fc7893bb78625 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_b868068f9b4c6162 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_30db9fec4c02f0c7 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_1504034cc8442edb | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_9930b214557fb3fb | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_27881fb2f145de94 | Family: control              | Invariant: OK
+[FAIL] search_control_928667e4cd009a1b | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_f6a311312440061d | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_4a198f67733a8c79 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_324ad78a6c2f2b6a | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_95d93d0ec852f5b0 | Family: control              | Invariant: OK
+[FAIL] search_control_727472b387f84806 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_4d863a5d366e470a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_204ce233821ef370 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_3bb0dccb9643dbc4 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_dd87b9f5126275dc | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_01d6fe115d0f8009 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_54acf64054606a46 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_9d6a26e787cdeaa7 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_3fe5538c68443471 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_49159052a2c7b4a0 | Family: control              | Invariant: OK
+[FAIL] search_control_3cb84549c299556a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_4a255511234f72c8 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_20f4b56bdadf46cc | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_581134e061d3eae1 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_e720b402e8b39b43 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_3b7150f7efff96ae | Family: control              | Invariant: OK
+[FAIL] search_control_b06af3c0ec11e72b | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_a7c50cda09baa017 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_3ac2bb75cbdbfff6 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] auto_control_904968d7     | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_01ff4b157fb72ef2 | Family: control              | Invariant: OK
+[FAIL] search_control_830d424159384ea2 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_828a626e9cb4c8a3 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_08c63a82d069f9e5 | Family: control              | Invariant: OK
+[FAIL] auto_control_4660c09f     | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] auto_control_10a8c371     | Family: control              | Invariant: OK
+[FAIL] search_control_151020c4b13473aa | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_76aabbc3f92bc42b | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] auto_control_b670a1ff     | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_5425f75c3288edd1 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_037654f2b1ee949b | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] control_tile_2x2_a        | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_71df902f68b4c7f8 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_279eb4c7fcebe430 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_42878aa8b3239725 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_6429f7776926e283 | Family: control              | Invariant: OK
+[PASS] search_control_21012e3d41e79ea3 | Family: control              | Invariant: OK
+[FAIL] search_control_7abfb747c4722a93 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_a2e0b8494bc95aa9 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] auto_control_a728fb56     | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] auto_control_78fdae13     | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] control_color_map_a       | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_fe9b79c36699e09b | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_a51402714d2ecea4 | Family: control              | Invariant: OK
+[FAIL] search_control_1e8a282c285d736b | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_4bb86bada9844c0d | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_7da231069da29d71 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_e71d8505371b22cc | Family: control              | Invariant: OK
+[FAIL] search_control_730d7e93028cf4e4 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_9abaa71aee0908aa | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_55645f9eaabce93d | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_0b36bdd77d2f9aab | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_8e0769f4f7bd23b2 | Family: control              | Invariant: OK
+[FAIL] search_control_55d40a9246e3635e | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_7d413b3acbe2bfee | Family: control              | Invariant: OK
+[FAIL] search_control_e0432a537ba58335 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_b532647d9dc22484 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_a1baaabeed14e9ce | Family: control              | Invariant: OK
+[PASS] search_control_9f8144360eff903c | Family: control              | Invariant: OK
+[FAIL] search_control_ee092f23a5ec901c | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] auto_control_763ad77d     | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_2bd37deb84f4f43d | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_a5ffe59dca205def | Family: control              | Invariant: OK
+[FAIL] search_control_021779479861522b | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_e31a6f16762c0a66 | Family: control              | Invariant: OK
+[FAIL] search_control_59808ff56ec3a745 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_e46c272cfee93548 | Family: control              | Invariant: OK
+[FAIL] auto_control_7b9cb3b2     | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_1a5fea0ed8fb7546 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_1eee370e7d7c6e70 | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_6795a8d448ca3b7a | Family: control              | Invariant: Presence of aliasing in control task
+[FAIL] search_control_319c67f997335154 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_be5c673461279f71 | Family: control              | Invariant: OK
+[FAIL] search_control_aa29d7d41e3dd3b6 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_2e25aacd6de8035b | Family: control              | Invariant: OK
+[FAIL] search_control_1eac963ac557419b | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_140d1af09e18b83a | Family: control              | Invariant: OK
+[PASS] search_control_02b3b99acdfda6e0 | Family: control              | Invariant: OK
+[FAIL] search_control_ce383ef1b634fcd5 | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_02081858aacb590f | Family: control              | Invariant: OK
+[FAIL] search_control_021880f2b44d776e | Family: control              | Invariant: Presence of aliasing in control task
+[PASS] search_control_5395bc104cf3b06a | Family: control              | Invariant: OK
+[PASS] search_control_5194a5eaeb557e13 | Family: control              | Invariant: OK
+[PASS] auto_control_2670f740     | Family: control              | Invariant: OK
+[PASS] search_control_0a45290f233f13a5 | Family: control              | Invariant: OK
+[SKIPPED] search_refineme_5000a163d50a968d | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_bca1790063f43ca7 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8969d385dc1ba994 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_79c237c8620503c1 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_52b77b1e5e8fa3ff | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_526f7721cb08e77c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_09bf2a521a08fc3f | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4ee5eb2ba787c559 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_9a1a275f0e0aa983 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_82a7656fef706c96 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_67a16dd1bb3df1f3 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_1b84d0d9e7c34f39 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d1a0e8ed05850251 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_98bb8a45eed16ae2 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_3c11d9e3f6522843 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4680b916ed063658 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_7ed7868ca45fce18 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_61b9d16e3cd1c6c0 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_fee500e48a64dfe0 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8408eea179a3b5b9 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ad89aa8fc670aba3 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_6461f7ad8678496f | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4651d1c721a037a1 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_0655ef295a6505b8 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_15ac4d82227b60fb | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_33dc32d1508bf0f0 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_21cc85e08fcb54a6 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_77ccc3ce63af907c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d4367f8968e3b035 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_076035b4e8be9405 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_118f9efb63477581 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_78f530a6b0fcdfbf | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_512e9706bdfe1418 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_c88ec0304e6ff28c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_45550fe9939de997 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ea53bff2e4320781 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_b20aa56ae288a455 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ba8090c2a9e39354 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_98f5ff1093febbd9 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f407db795605f36d | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_2a4e38b9539d2a6d | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_907f4bc9bd000267 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8999b40f09d01209 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f65be42794831995 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_01966cec12ed4645 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_632279db01224bfd | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_b20c6e24eb05b4e3 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_cafd9380c2cba37e | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a89408d8c512d857 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4866b61dc4d05985 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f53b48a78b05b2a8 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e01ad20c0f779f3e | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_51104405c087d516 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f6f82ed71d063f7c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_94c6e6cb33dee1e5 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_2ab530271a812014 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_913d9d61d46868ad | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_2199bb63aed9b489 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_58c3c19cd079f891 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f52a69f808106db7 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_7db3b6c78fa97db2 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_0bb74545a98c550a | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d951d0d6fd6ce401 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_42c73292f4614858 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f58ee9667b4a19c5 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f7fdb06c7694018e | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_0d5f28db444a9546 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_1c3b09138fd87f8e | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ade4f58c8c98caf6 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_3df03037d3b0d0de | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_311a1b3a9e5a49cd | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f2c93d928ccbc8d9 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_531799afe71996fe | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_31baeb5b7d6f1011 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_6c9f6b2a8d81db93 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_59d0cd9fc1f009a6 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_eb57ea83a6179a10 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_9a182ba1e95d9847 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_bcf1088c1f99a12d | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e5287f66cd7b15b1 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_025f32caad9978e2 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f1765e53e5c976a8 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8f775f209066e803 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_6ca5337f61895b73 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ca3e6ffbc9b8ea45 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a06f93e10db5e323 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d302b16273b2b103 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_74e2bada641b41fc | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d9f49864ac4efeac | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a709a18f01e43737 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_3cbd67754a49f71d | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_89dcdedf378ed92a | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_84c6867981ec523b | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_bce205807fc74a6d | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_cb92c3210719694d | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_b23cb54b3ff67734 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_25775d319c6d54de | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a6d75579e24659ae | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_0f95b1e2ab6fe394 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_50ed4c1618a57ea0 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d2fe7e4ac55d3ecd | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_c183cd43be37c257 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_9ddba86bbda109de | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_9d6d0e42a720b625 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_57cf1c3a720d5122 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ea265bee0d9d5bfd | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4780e1e51f6f3f8b | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_5320845d2d6a9ceb | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_44cac76c90fda054 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_3231bba9d94a4b08 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_216e29841a55d149 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_044bca9a8a6f3bf3 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_06147627544388db | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d65e34e195208257 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d08291a78fdf2ac7 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_0747180ee2b12c87 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_7a55b66c25797acb | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e20915470915fb23 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_c69f75f3fd0e0b72 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_fda97ee20dceb01f | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8f5a892271a16e86 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_88ca479a2edb8f97 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e2bb77b7990be12d | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d6821aadd112fb9b | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_144e2fdb5f16ac3c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8bb5734ff66cb1d9 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_575ca7aadbe28555 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8b189fe715bac75a | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e4813bc3e79ac35c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_074553beb69e2697 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_da3672ec550db5de | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_635d1c1baae31995 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ac0cb597e3cc2e7b | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4c895cd62ce36210 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_df0d27c7199af8e9 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ae19d0b17342b90c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_19b8751c06571cce | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_5ca969d1ab823c19 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e35423e2e6a3f83c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e1c264ba69e999b3 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_97dc80dfe01ef625 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_c1ace618efe9a542 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_50af483e171cfb89 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_109afbf8075603b9 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_b42ddd0657e4a57f | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_5dfa08d462e13e6f | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_b40a3f6bbe58ab7f | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_b16542b1a172e42a | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_2922c10be3be7ad7 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_6fcbf0d795f23512 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_c372f4e3bc6b8729 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_abba08bf532ef971 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_5331092d8e813ccf | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4c0fc9781253e3eb | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_67c67a8acbe89dca | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d6c5bd6410eeb5b7 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_c661ab5811c3eb1b | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4a9777ec3afb0f04 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e918293a115c6c78 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a8f6b09cac120fef | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_ce8d25af | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_6b3cd98710c0f120 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_0fc217d4f7d8ce1a | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_15cc77c48dc8abb6 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_3593d5703b0d1a78 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_2af3a37f17920fee | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f6c959814d7c00cd | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_5e1eafae4654f231 | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_86d51a6f | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_c154dbde | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_ca66c9bbef2c9aa4 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_0e870e1936e2f797 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_39b31986c444fec7 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_905bd0a962e85627 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a88e8f33f7733928 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_921d09866c29d6a4 | Family: refinement_composition | Invariant: OK
+[SKIPPED] refinement_composition_rotate180_crop_g | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_80a2167e | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_3cf62861c3375236 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_9253db7c920bbd7e | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_fe7fd2e44c050e0e | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_af45d9678b45dac2 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_48265d1bf7280cd8 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_97707c3252470834 | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_78f717af | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_95d2efc78f6454af | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8a398111722ec781 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a6852bb3a6a2be3d | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_4da2fe3a | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_6eaf0ea21117e915 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_db3296c975a22c5f | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_2012f8de | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_37ffc5871d342094 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_1e90864bb153f0d7 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_e3062312464a5cf1 | Family: refinement_composition | Invariant: OK
+[SKIPPED] refinement_composition_rotate180_crop_c | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_41052c11c0c8fa42 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_708640dfa7f41808 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_73b84a0948067d57 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_c4539731d923ea83 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_39334e89b765d2ff | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8f57ef5a4e2d69eb | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_3b522d11a11d5c45 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f1cd37e56b3f3657 | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_c1045472 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_de6e3f924eb4e337 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_b012d17098916bd6 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a8e90786f719cf11 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_4429602490b1ccbe | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_9e3111fcae658730 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_f6b4b57b52b6cc4b | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_9e67d9b7 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_d31512bdc08ca871 | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_de3922b5 | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_fbcc27d5 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_0fe5578e7e0bff6f | Family: refinement_composition | Invariant: OK
+[SKIPPED] auto_refinement_composition_53903c59 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_17c63ee26e430c75 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_c680fc24b1a6531e | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_954cb8087a5f9e80 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_8e30374b42b62814 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_a841ca6edf5e2745 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_9b5b1d2a296a13b2 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_75e2b7c33d1a6b94 | Family: refinement_composition | Invariant: OK
+[SKIPPED] search_refineme_512ed5085228c45b | Family: refinement_composition | Invariant: OK
+[PASS] search_diversit_c25b88f0188d7dc5 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_43d0c4e111659a33 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_d1ea5b2405cabca1 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_52fc89ba8398d20e | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_1f968a969e95355b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_6f6f67b8daf84386 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_aa877344706c1c33 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_8a19ba17e22ecf95 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_60535f3b18c8ad2a | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_ce8c36f5edcf0cba | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e68318b02d087683 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_94130a741550e870 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e8494477f9ddef9a | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_c9f1f9022eed0299 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_5488ed63dda9adc9 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_f6622ff4dcd3f957 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_de238362b6ea6d92 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_be740dda5876872b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_5d86edaa8dff5f85 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_43b7f7c3ce5c763f | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_cd1cbb71182aa26a | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_1b42cb437c56a8ba | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_67c0ca827abdddb5 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_03b3899c2481499a | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_a6d9ccab2dc4c14a | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_73a21191518fcb45 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_143576e941d9cc37 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_4ed29790faf706df | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_4220492e70885f28 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_dffe4ec5550a9be5 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_1a229e9e60e626af | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_a0c60aa9f164efac | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_0ea37922bc92f228 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_af00d07c3127caca | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_42af6af7ebe3bfd2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_401fbb6b195c78d0 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_dfb0a6d1b2921b38 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_2c3e9116bee8efe2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_8427518cb09ace02 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_2a7dd11bf6087de6 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_b13247b9602e4708 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_28c9f61a19de1204 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_405a483a9c79b21b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_6594b8f3df70262a | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_ae2701d5f4e67db7 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_76d7b0b714e7c46b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_db122f7df3b1f222 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_356a78754206c12b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_f937cbf01c782db1 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_49bbb7b00b629337 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_5613ea676243e5c2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_f21d028f4d4a09a7 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_ad386fe4ce5af8f2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e4754c3c296428c2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_dbe6e5970f3da5c1 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7c53909c86f1a287 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_4bee8553c44740cf | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_0139ab589c5ef2cb | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_615edb604a2c57c8 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_83ca6d4056d9ae82 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e8ba5dbdb1049ca8 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e5d594c4b76b3fe0 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_45ec88ac6db3fcc8 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7d2e870e1d8ce360 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_c624ab035e03cb45 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7a7d419d2f398d00 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_6a75c5cfd6129cb5 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_97699c6cefc77798 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_a28aa8d2e86f0d03 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_4b1d40581c1b7df6 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e893f4d65c0a97a7 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_f48d39bf81cfeabe | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_908a58aeb3f63d00 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_33954e3fdc74bbce | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_697f11ab52536207 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_fc2560948ecbbde1 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_6cfe51ccc66adb9e | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_168afacd6c0948ff | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_ce52489598b88776 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_9fa875dad08b115e | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_6adff572d48cd160 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e19d38a747d0b0dc | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_499d2993f143d69d | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7a92c99f581f5cf5 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_b5b23e0c57d09b09 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_bb099a95070e8ea2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_3fa6c29fd092c5f1 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_361bce2f50053f18 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_daf314f85fde9f77 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_10eebf9a9362f05b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_16dcc7daba4da1fd | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_42bdb4f7f2756228 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_3e790edb434f11ba | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_690baec19885ed5b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_a4baaf176bf73b10 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_077b49ec0c00b8c8 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_19ff6b530e130ae2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_cf0f92f2b7781aa7 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_9c51a5bb7520312f | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_b87c59807d33061c | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_dff4c9060b3fa4ab | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_5ed9a84d3f742f95 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_419164d1628d1722 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_dd21f27819ab4ae6 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_856db79727e9424b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_704c797fc81cfb83 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_0fbc2c180a5234cf | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_5f246c077cba5b06 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_4c4e3020f03d9b8b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_33bac78ac34917be | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_fff06e1d3550ec11 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e26c447eb516b135 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_8b487ae2c7de19a3 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_20afb5a9354f2960 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_aa6d7baa4dfa2bfe | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_0e3fff48a4a06cfe | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_2932c9e8eb8cffdb | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_5c164940787c44f1 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_033f8d38f3c99e47 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_c0b2e79ee7bbd9ce | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_1db1b91c04c65bb3 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_bb38d8290eea756d | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_8baee200af31692d | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_d8e02c7cf4f7da67 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_fa585573431a45bc | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_bfa48f8c91a62e9d | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7ddd0e1320a1c060 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_dfae9cd66bc5abff | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_a0e2fb49e305333f | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_82a2a003f9e893b5 | Family: diversity_sensitive  | Invariant: OK
+[PASS] diversity_sensitive_crop_consensus_l | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_c9ca8315a4ea77e6 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7b8c19c796a761fa | Family: diversity_sensitive  | Invariant: OK
+[PASS] auto_diversity_sensitive_1152c977 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_a015689970439535 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_bdc379ad53c41aca | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_0b7fb66b0b281f63 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_a7709fd1bf612747 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_80a920308da5269d | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7062925fb57f67d4 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_b003b617e2a5f527 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_de0136ecee5d73cf | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_3d1226845e8f3bf2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7d3d050198b07af8 | Family: diversity_sensitive  | Invariant: OK
+[PASS] diversity_sensitive_translate_origin_consensus_a | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_3500444d5d497fe3 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_091baaa2fb917118 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_bf1a0ca594c69be4 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_549a078cd9debfe7 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_73f4ca339c9ec310 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_13d93127fc17d869 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_703c5211f9795876 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_59a645ac1bc01321 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_3f870c7a67106720 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_b32b2a61c8484cda | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_a7fecb608a1dbb83 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_665f442e671e9539 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_8fdf0f93461c3736 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_19c70c4efcdf0807 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_108336150986a010 | Family: diversity_sensitive  | Invariant: OK
+[PASS] auto_diversity_sensitive_c55f25ea | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_7c844d06668a6a6c | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_38360c0925c33fff | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_741169e6c12461f9 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_eef78a95fbc31eac | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_6368191a7d56d1f0 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_27a45d111f9ad3c2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_1e9cf357a1de1a4f | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_f2fdbc6dfb41c37a | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_4100b45ad146a3a6 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e2a27edc339d2f91 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_929d378810d6069d | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_6e79fc2e37eea8a2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] auto_diversity_sensitive_df0d8f59 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e5a0e0023831fd01 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_2ee836e015713185 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_e95646eb1a890ad0 | Family: diversity_sensitive  | Invariant: OK
+[PASS] diversity_sensitive_translate_origin_consensus_b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_31d6efe36798d7ae | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_1721a392e1836096 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_212f13de28ca5501 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_d82ccd556dff9af4 | Family: diversity_sensitive  | Invariant: OK
+[PASS] auto_diversity_sensitive_038c9007 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_118f9fe80a963003 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_8dc31aefad55f74e | Family: diversity_sensitive  | Invariant: OK
+[PASS] auto_diversity_sensitive_18d4664f | Family: diversity_sensitive  | Invariant: OK
+[PASS] diversity_sensitive_crop_consensus_k | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_f2ab000e1507f5bf | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_4afe82aea4a0eabd | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_b0a02f2114ac8619 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_83bb127639e33fd6 | Family: diversity_sensitive  | Invariant: OK
+[PASS] auto_diversity_sensitive_bce14b55 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_0a4559a5836967d0 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_bbf6673a0849cf17 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_0c31acff034b4f2e | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_cff64466097bd5c2 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_1f8a2a90e821dec4 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_82b26f8bd77d7d72 | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_14949921b53b15c6 | Family: diversity_sensitive  | Invariant: OK
+[PASS] auto_diversity_sensitive_c2a1b20b | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_b90dc0dd9dd93cad | Family: diversity_sensitive  | Invariant: OK
+[PASS] search_diversit_5da3d275d3c21627 | Family: diversity_sensitive  | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_5fd8cf1e | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_e3d62d16 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_cb71b422 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_70598662 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_a8eef22f | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_c5431201 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_bcf8c9c2 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_6b8933b6 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_9c298114 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_e9009d5b | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_689db40e | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_f3e06cd7 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_a800db64 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_5bcde3d8 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_fb3b2e18 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_56d2cd57 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_443c08e1 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_21063713 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_3e7de0be | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_30afec2a | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_0ae56eb3 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_ee7bfe6b | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_c7ae2b6d | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_7076f1e6 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_cbea55b8 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_14da1c74 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_1a3de289 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_9e5cbcbc | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_474856e8 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_22aa4b86 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_5e7a4f2c | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_bf7c54be | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_23afbb49 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_f18d69f9 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_731bc6b9 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_1067e171 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_d8df6155 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_88c2d88b | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_07bae3a3 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_e7b4468b | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_00485b1e | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_6652fccb | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_33eb590c | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_b0782fe0 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_db4099bb | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_ad88d996 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_cfc8e71d | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_41fb1cbb | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_e978a45a | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_causal_disentanglement_04f4e548 | Family: causal_disentanglement | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_17a08bec | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_0486b2f8 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_9c53aa30 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_64ea6966 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_8ba96b99 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_e6fd72e2 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_85ec3503 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_6f63093b | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_27176ecb | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_0b32d4ce | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_4fcfa5b9 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_dc13e699 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_22e160ed | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_0cd15cdc | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_7e7021bb | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_8c2a3857 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_effc1537 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_b7f3eacd | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_25ad0837 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_900a0977 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_98e35552 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_e840b621 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_97570e57 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_09d5cf02 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_9f3ab545 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_8c346c52 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_598798da | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_380cff1e | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_682528e4 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_c503e267 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_6a25439b | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_8b9e4005 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_afc47659 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_373068e6 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_3a54d6b9 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_4a10e016 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_d81b8dbb | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_aa075035 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_84ffb917 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_fac8a0b3 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_7b36d8db | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_f2bfe6f2 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_04db4a39 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_25afb3d5 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_722b4998 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_0ddd6d6e | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_82b2b897 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_7b48a536 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_231f6137 | Family: hypothesis_revision  | Invariant: OK
+[SKIPPED] auto_hypothesis_revision_c051f842 | Family: hypothesis_revision  | Invariant: OK
+
+=== Audit Summary ===
+Total Tasks: 977
+Pass Rate:   50.7%
+Failures:    157
+
+Review FAILURES in REPORTS/TOPOLOGICAL_AUDIT.json

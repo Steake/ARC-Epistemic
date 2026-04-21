@@ -1,0 +1,27 @@
+{
+  "task_id": "selector_divergence_rotate180_coalition_a",
+  "train": [
+    {
+      "input": [[3, 0, 0], [2, 0, 0], [3, 0, 0]],
+      "output": [[0, 0, 3], [0, 0, 2], [0, 0, 3]]
+    },
+    {
+      "input": [[0, 0, 0], [1, 4, 3], [0, 0, 0]],
+      "output": [[0, 0, 0], [3, 4, 1], [0, 0, 0]]
+    }
+  ],
+  "test": [
+    {
+      "input": [[0, 0, 2], [3, 0, 2], [4, 0, 0]]
+    }
+  ],
+  "golden": {
+    "expected_test_outputs": [
+      [[0, 0, 4], [2, 0, 3], [2, 0, 0]]
+    ],
+    "ranking_prefix": [],
+    "notes": "Selector-divergence task: the exact latent rule is rotate180, but the first-pass hypothesis pool leaves enough competing outputs alive that output-mass aggregation must overrule the single-best selector.",
+    "expect_exact": true,
+    "failure_tags": []
+  }
+}

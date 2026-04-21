@@ -1,5 +1,30 @@
 {
   "frozen": {
+    "causal_disentanglement": {
+      "checks": {
+        "min_multiple_hypotheses": false,
+        "min_nonzero_output_entropy": false
+      },
+      "metrics": {
+        "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
+        "margin_gate_beats_anchor": 0,
+        "multiple_hypotheses": 1,
+        "multiple_output_classes": 1,
+        "nonzero_output_entropy": 1,
+        "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 0,
+        "small_margin": 1
+      },
+      "task_count": 1,
+      "thresholds": {
+        "min_multiple_hypotheses": 4,
+        "min_nonzero_output_entropy": 4
+      },
+      "valid": false
+    },
     "control": {
       "checks": {
         "max_selector_disagreement_m0_m2": true,
@@ -7,16 +32,18 @@
       },
       "metrics": {
         "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
         "margin_gate_beats_anchor": 0,
-        "multiple_hypotheses": 12,
-        "multiple_output_classes": 12,
-        "nonzero_output_entropy": 11,
+        "multiple_hypotheses": 2,
+        "multiple_output_classes": 2,
+        "nonzero_output_entropy": 2,
         "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
         "selector_disagreement_m0_m2": 0,
         "selector_disagreement_m2_m3": 0,
-        "small_margin": 2
+        "small_margin": 0
       },
-      "task_count": 12,
+      "task_count": 2,
       "thresholds": {
         "max_selector_disagreement_m0_m2": 0,
         "max_selector_disagreement_m2_m3": 0
@@ -25,24 +52,26 @@
     },
     "diversity_sensitive": {
       "checks": {
-        "min_diversity_improves_correctness": true,
-        "min_multiple_hypotheses": true,
-        "min_multiple_output_classes": true,
-        "min_selector_disagreement_m2_m3": true,
-        "min_small_margin": true
+        "min_diversity_improves_correctness": false,
+        "min_multiple_hypotheses": false,
+        "min_multiple_output_classes": false,
+        "min_selector_disagreement_m2_m3": false,
+        "min_small_margin": false
       },
       "metrics": {
-        "diversity_improves_correctness": 14,
+        "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
         "margin_gate_beats_anchor": 0,
-        "multiple_hypotheses": 15,
-        "multiple_output_classes": 15,
-        "nonzero_output_entropy": 15,
+        "multiple_hypotheses": 0,
+        "multiple_output_classes": 0,
+        "nonzero_output_entropy": 0,
         "output_selection_improves_correctness": 0,
-        "selector_disagreement_m0_m2": 14,
-        "selector_disagreement_m2_m3": 14,
-        "small_margin": 14
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 0,
+        "small_margin": 0
       },
-      "task_count": 15,
+      "task_count": 0,
       "thresholds": {
         "min_diversity_improves_correctness": 4,
         "min_multiple_hypotheses": 6,
@@ -50,28 +79,57 @@
         "min_selector_disagreement_m2_m3": 5,
         "min_small_margin": 5
       },
-      "valid": true
+      "valid": false
+    },
+    "hypothesis_revision": {
+      "checks": {
+        "min_epistemic_scoring_improves_correctness": false,
+        "min_multiple_hypotheses": false,
+        "min_selector_disagreement_m0_m1_or_m2": false
+      },
+      "metrics": {
+        "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
+        "margin_gate_beats_anchor": 0,
+        "multiple_hypotheses": 2,
+        "multiple_output_classes": 2,
+        "nonzero_output_entropy": 1,
+        "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 1,
+        "small_margin": 1
+      },
+      "task_count": 2,
+      "thresholds": {
+        "min_epistemic_scoring_improves_correctness": 4,
+        "min_multiple_hypotheses": 4,
+        "min_selector_disagreement_m0_m1_or_m2": 4
+      },
+      "valid": false
     },
     "overall": {
       "checks": {
-        "min_diversity_improves_correctness": true,
-        "min_nonzero_output_entropy": true,
-        "min_output_selection_improves_correctness": true,
-        "min_selector_disagreement_m0_m2": true,
-        "min_selector_disagreement_m2_m3": true
+        "min_diversity_improves_correctness": false,
+        "min_nonzero_output_entropy": false,
+        "min_output_selection_improves_correctness": false,
+        "min_selector_disagreement_m0_m2": false,
+        "min_selector_disagreement_m2_m3": false
       },
       "metrics": {
-        "diversity_improves_correctness": 14,
-        "margin_gate_beats_anchor": 7,
-        "multiple_hypotheses": 55,
-        "multiple_output_classes": 55,
-        "nonzero_output_entropy": 54,
-        "output_selection_improves_correctness": 8,
-        "selector_disagreement_m0_m2": 24,
-        "selector_disagreement_m2_m3": 22,
-        "small_margin": 39
+        "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
+        "margin_gate_beats_anchor": 0,
+        "multiple_hypotheses": 8,
+        "multiple_output_classes": 8,
+        "nonzero_output_entropy": 7,
+        "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 2,
+        "small_margin": 5
       },
-      "task_count": 55,
+      "task_count": 8,
       "thresholds": {
         "min_diversity_improves_correctness": 4,
         "min_nonzero_output_entropy": 24,
@@ -79,51 +137,55 @@
         "min_selector_disagreement_m0_m2": 8,
         "min_selector_disagreement_m2_m3": 5
       },
-      "valid": true
+      "valid": false
     },
     "refinement_composition": {
       "checks": {
-        "min_multiple_hypotheses": true,
-        "min_multiple_output_classes": true
+        "min_multiple_hypotheses": false,
+        "min_multiple_output_classes": false
       },
       "metrics": {
         "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
         "margin_gate_beats_anchor": 0,
-        "multiple_hypotheses": 14,
-        "multiple_output_classes": 14,
-        "nonzero_output_entropy": 14,
+        "multiple_hypotheses": 0,
+        "multiple_output_classes": 0,
+        "nonzero_output_entropy": 0,
         "output_selection_improves_correctness": 0,
-        "selector_disagreement_m0_m2": 1,
-        "selector_disagreement_m2_m3": 7,
-        "small_margin": 9
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 0,
+        "small_margin": 0
       },
-      "task_count": 14,
+      "task_count": 0,
       "thresholds": {
         "min_multiple_hypotheses": 6,
         "min_multiple_output_classes": 6
       },
-      "valid": true
+      "valid": false
     },
     "selector_divergence": {
       "checks": {
-        "min_multiple_hypotheses": true,
-        "min_multiple_output_classes": true,
-        "min_output_selection_improves_correctness": true,
-        "min_selector_disagreement_m0_m2": true,
-        "min_small_margin": true
+        "min_multiple_hypotheses": false,
+        "min_multiple_output_classes": false,
+        "min_output_selection_improves_correctness": false,
+        "min_selector_disagreement_m0_m2": false,
+        "min_small_margin": false
       },
       "metrics": {
         "diversity_improves_correctness": 0,
-        "margin_gate_beats_anchor": 7,
-        "multiple_hypotheses": 14,
-        "multiple_output_classes": 14,
-        "nonzero_output_entropy": 14,
-        "output_selection_improves_correctness": 8,
-        "selector_disagreement_m0_m2": 9,
+        "epistemic_scoring_improves_correctness": 0,
+        "margin_gate_beats_anchor": 0,
+        "multiple_hypotheses": 3,
+        "multiple_output_classes": 3,
+        "nonzero_output_entropy": 3,
+        "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
         "selector_disagreement_m2_m3": 1,
-        "small_margin": 14
+        "small_margin": 3
       },
-      "task_count": 14,
+      "task_count": 3,
       "thresholds": {
         "min_multiple_hypotheses": 10,
         "min_multiple_output_classes": 10,
@@ -131,13 +193,38 @@
         "min_selector_disagreement_m0_m2": 8,
         "min_small_margin": 8
       },
-      "valid": true
+      "valid": false
     }
   },
-  "generated_at_utc": "2026-03-19T12:14:25.544202+00:00",
-  "methodology_status": "valid",
-  "methodology_valid": true,
+  "generated_at_utc": "2026-03-24T22:34:19.789675+00:00",
+  "methodology_status": "methodologically_inconclusive",
+  "methodology_valid": false,
   "native": {
+    "causal_disentanglement": {
+      "checks": {
+        "min_multiple_hypotheses": false,
+        "min_nonzero_output_entropy": false
+      },
+      "metrics": {
+        "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
+        "margin_gate_beats_anchor": 0,
+        "multiple_hypotheses": 1,
+        "multiple_output_classes": 0,
+        "nonzero_output_entropy": 0,
+        "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 0,
+        "small_margin": 0
+      },
+      "task_count": 1,
+      "thresholds": {
+        "min_multiple_hypotheses": 4,
+        "min_nonzero_output_entropy": 4
+      },
+      "valid": false
+    },
     "control": {
       "checks": {
         "max_selector_disagreement_m0_m2": true,
@@ -145,16 +232,18 @@
       },
       "metrics": {
         "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
         "margin_gate_beats_anchor": 0,
-        "multiple_hypotheses": 12,
-        "multiple_output_classes": 11,
-        "nonzero_output_entropy": 11,
+        "multiple_hypotheses": 2,
+        "multiple_output_classes": 2,
+        "nonzero_output_entropy": 2,
         "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
         "selector_disagreement_m0_m2": 0,
         "selector_disagreement_m2_m3": 0,
-        "small_margin": 2
+        "small_margin": 0
       },
-      "task_count": 12,
+      "task_count": 2,
       "thresholds": {
         "max_selector_disagreement_m0_m2": 0,
         "max_selector_disagreement_m2_m3": 0
@@ -163,24 +252,26 @@
     },
     "diversity_sensitive": {
       "checks": {
-        "min_diversity_improves_correctness": true,
-        "min_multiple_hypotheses": true,
-        "min_multiple_output_classes": true,
-        "min_selector_disagreement_m2_m3": true,
-        "min_small_margin": true
+        "min_diversity_improves_correctness": false,
+        "min_multiple_hypotheses": false,
+        "min_multiple_output_classes": false,
+        "min_selector_disagreement_m2_m3": false,
+        "min_small_margin": false
       },
       "metrics": {
-        "diversity_improves_correctness": 13,
+        "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
         "margin_gate_beats_anchor": 0,
-        "multiple_hypotheses": 15,
-        "multiple_output_classes": 15,
-        "nonzero_output_entropy": 15,
+        "multiple_hypotheses": 0,
+        "multiple_output_classes": 0,
+        "nonzero_output_entropy": 0,
         "output_selection_improves_correctness": 0,
-        "selector_disagreement_m0_m2": 14,
-        "selector_disagreement_m2_m3": 13,
-        "small_margin": 14
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 0,
+        "small_margin": 0
       },
-      "task_count": 15,
+      "task_count": 0,
       "thresholds": {
         "min_diversity_improves_correctness": 4,
         "min_multiple_hypotheses": 6,
@@ -188,28 +279,57 @@
         "min_selector_disagreement_m2_m3": 5,
         "min_small_margin": 5
       },
-      "valid": true
+      "valid": false
+    },
+    "hypothesis_revision": {
+      "checks": {
+        "min_epistemic_scoring_improves_correctness": false,
+        "min_multiple_hypotheses": false,
+        "min_selector_disagreement_m0_m1_or_m2": false
+      },
+      "metrics": {
+        "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
+        "margin_gate_beats_anchor": 0,
+        "multiple_hypotheses": 2,
+        "multiple_output_classes": 1,
+        "nonzero_output_entropy": 1,
+        "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 1,
+        "small_margin": 1
+      },
+      "task_count": 2,
+      "thresholds": {
+        "min_epistemic_scoring_improves_correctness": 4,
+        "min_multiple_hypotheses": 4,
+        "min_selector_disagreement_m0_m1_or_m2": 4
+      },
+      "valid": false
     },
     "overall": {
       "checks": {
-        "min_diversity_improves_correctness": true,
-        "min_nonzero_output_entropy": true,
-        "min_output_selection_improves_correctness": true,
-        "min_selector_disagreement_m0_m2": true,
-        "min_selector_disagreement_m2_m3": true
+        "min_diversity_improves_correctness": false,
+        "min_nonzero_output_entropy": false,
+        "min_output_selection_improves_correctness": false,
+        "min_selector_disagreement_m0_m2": false,
+        "min_selector_disagreement_m2_m3": false
       },
       "metrics": {
-        "diversity_improves_correctness": 13,
-        "margin_gate_beats_anchor": 7,
-        "multiple_hypotheses": 55,
-        "multiple_output_classes": 54,
-        "nonzero_output_entropy": 54,
-        "output_selection_improves_correctness": 8,
-        "selector_disagreement_m0_m2": 24,
-        "selector_disagreement_m2_m3": 20,
-        "small_margin": 37
+        "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
+        "margin_gate_beats_anchor": 0,
+        "multiple_hypotheses": 8,
+        "multiple_output_classes": 6,
+        "nonzero_output_entropy": 6,
+        "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 1,
+        "small_margin": 4
       },
-      "task_count": 55,
+      "task_count": 8,
       "thresholds": {
         "min_diversity_improves_correctness": 4,
         "min_nonzero_output_entropy": 24,
@@ -217,51 +337,55 @@
         "min_selector_disagreement_m0_m2": 8,
         "min_selector_disagreement_m2_m3": 5
       },
-      "valid": true
+      "valid": false
     },
     "refinement_composition": {
       "checks": {
-        "min_multiple_hypotheses": true,
-        "min_multiple_output_classes": true
+        "min_multiple_hypotheses": false,
+        "min_multiple_output_classes": false
       },
       "metrics": {
         "diversity_improves_correctness": 0,
+        "epistemic_scoring_improves_correctness": 0,
         "margin_gate_beats_anchor": 0,
-        "multiple_hypotheses": 14,
-        "multiple_output_classes": 14,
-        "nonzero_output_entropy": 14,
+        "multiple_hypotheses": 0,
+        "multiple_output_classes": 0,
+        "nonzero_output_entropy": 0,
         "output_selection_improves_correctness": 0,
-        "selector_disagreement_m0_m2": 1,
-        "selector_disagreement_m2_m3": 7,
-        "small_margin": 9
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
+        "selector_disagreement_m2_m3": 0,
+        "small_margin": 0
       },
-      "task_count": 14,
+      "task_count": 0,
       "thresholds": {
         "min_multiple_hypotheses": 6,
         "min_multiple_output_classes": 6
       },
-      "valid": true
+      "valid": false
     },
     "selector_divergence": {
       "checks": {
-        "min_multiple_hypotheses": true,
-        "min_multiple_output_classes": true,
-        "min_output_selection_improves_correctness": true,
-        "min_selector_disagreement_m0_m2": true,
-        "min_small_margin": true
+        "min_multiple_hypotheses": false,
+        "min_multiple_output_classes": false,
+        "min_output_selection_improves_correctness": false,
+        "min_selector_disagreement_m0_m2": false,
+        "min_small_margin": false
       },
       "metrics": {
         "diversity_improves_correctness": 0,
-        "margin_gate_beats_anchor": 7,
-        "multiple_hypotheses": 14,
-        "multiple_output_classes": 14,
-        "nonzero_output_entropy": 14,
-        "output_selection_improves_correctness": 8,
-        "selector_disagreement_m0_m2": 9,
+        "epistemic_scoring_improves_correctness": 0,
+        "margin_gate_beats_anchor": 0,
+        "multiple_hypotheses": 3,
+        "multiple_output_classes": 3,
+        "nonzero_output_entropy": 3,
+        "output_selection_improves_correctness": 0,
+        "selector_disagreement_m0_m1_or_m2": 0,
+        "selector_disagreement_m0_m2": 0,
         "selector_disagreement_m2_m3": 0,
-        "small_margin": 12
+        "small_margin": 3
       },
-      "task_count": 14,
+      "task_count": 3,
       "thresholds": {
         "min_multiple_hypotheses": 10,
         "min_multiple_output_classes": 10,
@@ -269,7 +393,7 @@
         "min_selector_disagreement_m0_m2": 8,
         "min_small_margin": 8
       },
-      "valid": true
+      "valid": false
     }
   }
 }

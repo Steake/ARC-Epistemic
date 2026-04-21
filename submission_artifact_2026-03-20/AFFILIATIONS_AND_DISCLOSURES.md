@@ -2,17 +2,11 @@
 
 ## Authors
 
-Fill in the actual submitting author names on Kaggle.
+Oliver C. Hirst
 
 ## Organizational affiliation
 
-No checked-in affiliation statement was present in the repository. Use one of the following on the competition submission page:
-
-- independent researcher
-- company name
-- lab or university name
-
-but ensure it matches the real submitting party.
+Independent researcher.
 
 ## Repository disclosure
 
@@ -24,8 +18,8 @@ The repository is licensed under the **MIT License** (see `LICENSE` at repositor
 
 ## Financial or organizational conflicts
 
-No conflict disclosures are available from the repository itself. Add any required disclosures directly in the Kaggle writeup if relevant.
+No financial or organizational conflicts are declared in this submission artifact.
 
 ## Submission-status disclosure
 
-The benchmark is methodologically complete with real empirical findings. The remaining submission gaps are licensing and Kaggle formatting, not methodology or results.
+The benchmark is methodologically complete with real empirical findings. The remaining submission gap is Kaggle live-page formatting and upload verification, not methodology, results, or licensing.

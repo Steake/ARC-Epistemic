@@ -127,49 +127,39 @@ If a search script finds an interesting candidate:
 
 This keeps the benchmark from becoming a disguised regression suite for one implementation.
 
-## Family-specific authoring guidance
+## Family-specific authoring guidance: Skill-Grounded Definitions
 
-### `control`
+To ensure the benchmark measures AGI-necessitated metacognitive skills rather than reverse-engineered solver heuristics, family labels are assigned based on a formal chain of custody: a specific **Cognitive Skill** is necessitated by a strict, observable **Topological Invariant** of the grid transformations. A task's family is a property of the cognitive work structurally required to solve it, not of any solver's intermediate hypothesis state.
 
-Controls should be simple, exact, and selector-stable.
+### `control` (Skill: Baseline Calibration)
 
-Desired properties:
+**Topological Invariant**: The transformation involves exactly one unambiguous mapping from input to output objects, colors, or spatial relations. The topological structure contains no aliasing (e.g., rigid translation without occlusion, strict 1:1 color mapping).
+**Purpose**: To verify that the baseline selection mechanism is stable when structural ambiguity is zero. Evaluates that adding metacognitive machinery causes no harm to basic competence.
 
-- low ambiguity
-- no intended `M0→M2` disagreement
-- no intended `M2→M3` disagreement
-- easy human verification of the rule
+### `selector_divergence` (Skill: Uncertainty Quantification)
 
-### `selector_divergence`
+**Topological Invariant**: The grid transformation contains *structural aliasing*. The input grids lack sufficient constraints to uniquely define a single valid output geometry. For example, a shape could be logically interpreted as either rotating 90 degrees or reflecting across an axis, both satisfying the training examples, but resulting in divergent test outputs.
+**Purpose**: To create a task where raw latent-rule ranking (M0) is fragile because multiple structurally valid interpretations exist. Requires output-level coalition voting (M2) to quantify uncertainty and aggregate evidence across aliased rules before committing to a singular interpretation.
 
-These tasks should create cases where output-level coalition support matters.
+### `diversity_sensitive` (Skill: Redundancy Detection)
 
-Desired properties:
+**Topological Invariant**: The grid transformation contains *asymmetric structural aliasing*. One wrong test output can be reached via multiple procedurally distinct but structurally redundant rules. The correct test output requires a highly constrained, non-redundant structural manipulation (e.g., ray-casting or geometric intersection).
+**Purpose**: To defeat pure output-mass voting (M2), which becomes trapped in the redundant "wrong" echo chamber. Requires diversity-aware selection (M3) to detect that the dominant hypothesis cluster is structurally trivial, and weight structural independence over raw mass.
 
-- multiple plausible latent hypotheses
-- at least two plausible output classes
-- a realistic path for `M0` and `M2` to disagree
-- correctness gain attributable to output-level selection rather than arbitrary noise
+### `refinement_composition` (Skill: Compositional Generalisation)
 
-### `diversity_sensitive`
+**Topological Invariant**: The transformation requires *nested or sequential topological operations* (e.g., extract enclosed shapes, *then* tile them). The intermediate manifold state is not provided in the training examples.
+**Purpose**: Requires combining known primitive operations into novel sequences never demonstrated. Serves as an adversarial stress-test where early output-level selection (M3) often fragments, demonstrating the limits of epistemic selection when structural search depth exceeds a single composition layer. 
 
-These tasks should create cases where output-mass alone is brittle and diversity-aware selection improves the decision.
+### `hypothesis_revision` (Skill: Hypothesis Revision Under Contradiction)
 
-Desired properties:
+**Topological Invariant**: Training examples 1 and 2 are consistent with a greedy, structurally simple 'decoy rule' D. Training example 3 is *inconsistent* with D but consistent with a deeper, less obvious 'true rule' T. Both D and T are consistent with 1 and 2. The test case produces divergent outputs under D and T.
+**Purpose**: A narrow system will commit to D early and fail. A general system must actively monitor its confidence, detect when its current model is falsified by example 3, discard D, and discover T. Measures cognitive flexibility and the ability to escape a garden path.
 
-- several hypotheses supporting a wrong but redundant output cluster
-- a correct output supported by more diverse evidence
-- reproducible `M2→M3` disagreement
+### `causal_disentanglement` (Skill: Causal Disentanglement)
 
-### `refinement_composition`
-
-These tasks should require additional composition pressure without being mere search explosions.
-
-Desired properties:
-
-- clear compositional structure
-- credible contestation before refinement
-- refinement pressure that is targeted rather than unlimited
+**Topological Invariant**: The grid contains salient "distractor structures" (large, colourful) that vary across training examples but have zero mutual information with the output. The actual causal features driving the transformation are structurally subtle (small, low-contrast, position-dependent).
+**Purpose**: Measures the ability to inhibit attention to perceptually dominating but causally irrelevant structures. Requires the solver to separate causal features from co-occurring noise in a domain without pre-trained semantic priors.
 
 ## Audit rules for future expansions
 
